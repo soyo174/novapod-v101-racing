@@ -37,6 +37,8 @@ cd novapod-v101-racing
 
 ## 数据和开发入口
 
+继续开发可从三份独立的完整研究源码入手。它们分别修改第三种对手应对的搜索名额、到时后的候选保留方式和价值头的预计到达时间差系数。正式提交源码固定在 `v101` 标签。[后续工作交接及三个研究版](HANDOFF.md)
+
 - `baselines/` 放有原始 V90、V100。`versions/` 放有四个参赛车手和正式提交的 V101。V101 的 SHA-256 为 `f27f8844ec45151a39d52077741bd89a1764323b052072d2e26647439ba6bc6a`。
 - `research/v90_challenge/resident_results/` 包含逐局成绩、双方起点、最终过点数、时间记录、裁判审计和四个完整录像归档。每个录像包含实际执行的四车指令。[手调版 50 场记录](research/v90_challenge/resident_results/gain125/matches.json) · [手调版录像](research/v90_challenge/resident_results/gain125/replays.zip)
 - `data/development_replays.zip` 保留开发阶段的本地指令录像。`data/previous_runner_replays.zip` 保留切换裁判时已有的录像。`data/calibration/` 包含按种子划分的标签、世界状态、特征和探针原始输出。40 张开发图与正式比赛的 25 张图种子互不重叠。[校准标签](data/calibration/labels.json) · [权重及推理核验](research/v90_challenge/weight_integrity.json)
