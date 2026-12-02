@@ -1,0 +1,108 @@
+{
+  "release": "V101",
+  "arm": "gain125",
+  "source": "versions/novapod_submit_v101_candidate.cpp",
+  "original_tested_source": "versions/novapod_joint_response_v100_gain125.cpp",
+  "sha256": "f27f8844ec45151a39d52077741bd89a1764323b052072d2e26647439ba6bc6a",
+  "utf16_units": 99951,
+  "compiled_exe_sha256": "1fc877e5ded128e30b52887be9b736910f68c03c7b79f2e87ada3957e0e4849f",
+  "compiler": "15.2.0",
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-mavx2",
+    "-mfma",
+    "-DNDEBUG",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8"
+  ],
+  "same_bytes_as_match_source": true,
+  "selection_order": [
+    "max genuine race wins out of 50",
+    "fewest own program faults",
+    "max wins in weaker starting seat",
+    "stable tie order: v90_control, native, direct, gain125"
+  ],
+  "ranking": [
+    {
+      "arm": "gain125",
+      "race_wins": 38,
+      "own_faults": 1,
+      "race_losses": 10,
+      "race_draws": 0,
+      "program_faults": {
+        "own_only": 0,
+        "opponent_only": 1,
+        "both": 1,
+        "unknown": 0
+      },
+      "wins_by_seat": [
+        21,
+        17
+      ],
+      "weaker_seat_wins": 17
+    },
+    {
+      "arm": "v90_control",
+      "race_wins": 37,
+      "own_faults": 0,
+      "race_losses": 13,
+      "race_draws": 0,
+      "program_faults": {
+        "own_only": 0,
+        "opponent_only": 0,
+        "both": 0,
+        "unknown": 0
+      },
+      "wins_by_seat": [
+        21,
+        16
+      ],
+      "weaker_seat_wins": 16
+    },
+    {
+      "arm": "native",
+      "race_wins": 34,
+      "own_faults": 2,
+      "race_losses": 14,
+      "race_draws": 0,
+      "program_faults": {
+        "own_only": 2,
+        "opponent_only": 0,
+        "both": 0,
+        "unknown": 0
+      },
+      "wins_by_seat": [
+        19,
+        15
+      ],
+      "weaker_seat_wins": 15
+    },
+    {
+      "arm": "direct",
+      "race_wins": 30,
+      "own_faults": 3,
+      "race_losses": 16,
+      "race_draws": 0,
+      "program_faults": {
+        "own_only": 2,
+        "opponent_only": 1,
+        "both": 1,
+        "unknown": 0
+      },
+      "wins_by_seat": [
+        17,
+        13
+      ],
+      "weaker_seat_wins": 13
+    }
+  ],
+  "match_evidence_sha256": "79d69381c78b17d09cd73f8c77713e044efc7cea26121a93fd93b1c252595fd7",
+  "referee_sha256": "bf0e2c0a356bf6b141d946abdf25df3df17f513bccc57d598fac11efd8678982",
+  "standalone_check": {
+    "turns": 135,
+    "valid_pod_commands": 270,
+    "input_sha256": "c1416131ff4fe24c66496ef0d67b3a1666c635e1c7f055403769da3fe84f9c78",
+    "returncode": 0
+  }
+}

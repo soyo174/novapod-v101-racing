@@ -1,0 +1,586 @@
+{
+  "target_source_sha256": "48624a21c0f1f66591382231a6e7f1ca9be902b46ade68cc93cc6c6432c34169",
+  "seats": [
+    0,
+    1
+  ],
+  "turn_ms": 75,
+  "first_ms": 1000,
+  "withheld_families": [
+    3,
+    7,
+    10
+  ],
+  "gate": {
+    "games": 200,
+    "race_wins": 160,
+    "minimum_race_wins_each_seat": 75,
+    "max_candidate_program_faults": 0,
+    "scoring": "A draw is not a win. A checkpoint-clock win is a race win. An opponent program forfeit is not a race win."
+  },
+  "independent_test_policy": "Freeze one candidate binary and source before opening holdout. A failed test retires the panel for tuning.",
+  "development": [
+    {
+      "seed": 856007198,
+      "family": 0
+    },
+    {
+      "seed": 1814751441,
+      "family": 6
+    },
+    {
+      "seed": 1597881062,
+      "family": 9
+    },
+    {
+      "seed": 1081002582,
+      "family": 11
+    },
+    {
+      "seed": 384462952,
+      "family": 4
+    },
+    {
+      "seed": 2143169062,
+      "family": 12
+    },
+    {
+      "seed": 2001758096,
+      "family": 5
+    },
+    {
+      "seed": 961886302,
+      "family": 1
+    },
+    {
+      "seed": 446063806,
+      "family": 8
+    },
+    {
+      "seed": 1157739817,
+      "family": 2
+    },
+    {
+      "seed": 1823538658,
+      "family": 11
+    },
+    {
+      "seed": 1359017838,
+      "family": 1
+    },
+    {
+      "seed": 37751406,
+      "family": 6
+    },
+    {
+      "seed": 1528402535,
+      "family": 8
+    },
+    {
+      "seed": 1940205290,
+      "family": 12
+    },
+    {
+      "seed": 1333961431,
+      "family": 2
+    },
+    {
+      "seed": 522531447,
+      "family": 4
+    },
+    {
+      "seed": 872516454,
+      "family": 9
+    },
+    {
+      "seed": 738508290,
+      "family": 5
+    },
+    {
+      "seed": 65609941,
+      "family": 0
+    },
+    {
+      "seed": 514040436,
+      "family": 12
+    },
+    {
+      "seed": 1505390170,
+      "family": 6
+    },
+    {
+      "seed": 538066959,
+      "family": 0
+    },
+    {
+      "seed": 717032858,
+      "family": 1
+    },
+    {
+      "seed": 462293300,
+      "family": 8
+    },
+    {
+      "seed": 1649012027,
+      "family": 11
+    },
+    {
+      "seed": 525201926,
+      "family": 5
+    },
+    {
+      "seed": 23879660,
+      "family": 4
+    },
+    {
+      "seed": 1364989688,
+      "family": 9
+    },
+    {
+      "seed": 247266335,
+      "family": 2
+    },
+    {
+      "seed": 1534330005,
+      "family": 1
+    },
+    {
+      "seed": 706309494,
+      "family": 11
+    },
+    {
+      "seed": 782404477,
+      "family": 12
+    },
+    {
+      "seed": 1752427989,
+      "family": 0
+    },
+    {
+      "seed": 733206927,
+      "family": 4
+    },
+    {
+      "seed": 1901872308,
+      "family": 2
+    },
+    {
+      "seed": 2021784380,
+      "family": 9
+    },
+    {
+      "seed": 1176394923,
+      "family": 6
+    },
+    {
+      "seed": 1967818915,
+      "family": 8
+    },
+    {
+      "seed": 1901466122,
+      "family": 5
+    }
+  ],
+  "holdout": [
+    {
+      "seed": 779330967,
+      "family": 2
+    },
+    {
+      "seed": 1039356392,
+      "family": 9
+    },
+    {
+      "seed": 529931212,
+      "family": 6
+    },
+    {
+      "seed": 1744679015,
+      "family": 0
+    },
+    {
+      "seed": 337536617,
+      "family": 0
+    },
+    {
+      "seed": 1171103503,
+      "family": 1
+    },
+    {
+      "seed": 1097345557,
+      "family": 1
+    },
+    {
+      "seed": 740125426,
+      "family": 6
+    },
+    {
+      "seed": 1812685307,
+      "family": 6
+    },
+    {
+      "seed": 1028638961,
+      "family": 9
+    },
+    {
+      "seed": 916247903,
+      "family": 0
+    },
+    {
+      "seed": 1327573873,
+      "family": 9
+    },
+    {
+      "seed": 1611543940,
+      "family": 5
+    },
+    {
+      "seed": 1514124178,
+      "family": 2
+    },
+    {
+      "seed": 1475979020,
+      "family": 3
+    },
+    {
+      "seed": 1650984643,
+      "family": 11
+    },
+    {
+      "seed": 1647335847,
+      "family": 11
+    },
+    {
+      "seed": 53771536,
+      "family": 10
+    },
+    {
+      "seed": 1256346334,
+      "family": 6
+    },
+    {
+      "seed": 823118650,
+      "family": 11
+    },
+    {
+      "seed": 2061671063,
+      "family": 4
+    },
+    {
+      "seed": 1640696647,
+      "family": 5
+    },
+    {
+      "seed": 1056234726,
+      "family": 10
+    },
+    {
+      "seed": 961793399,
+      "family": 6
+    },
+    {
+      "seed": 1389872905,
+      "family": 8
+    },
+    {
+      "seed": 1220459883,
+      "family": 10
+    },
+    {
+      "seed": 1710369618,
+      "family": 1
+    },
+    {
+      "seed": 1894502605,
+      "family": 6
+    },
+    {
+      "seed": 1834453177,
+      "family": 9
+    },
+    {
+      "seed": 265835232,
+      "family": 7
+    },
+    {
+      "seed": 1903631932,
+      "family": 0
+    },
+    {
+      "seed": 1233244372,
+      "family": 2
+    },
+    {
+      "seed": 1310232669,
+      "family": 10
+    },
+    {
+      "seed": 906983433,
+      "family": 3
+    },
+    {
+      "seed": 94983125,
+      "family": 11
+    },
+    {
+      "seed": 19215277,
+      "family": 8
+    },
+    {
+      "seed": 803382712,
+      "family": 11
+    },
+    {
+      "seed": 1653281035,
+      "family": 8
+    },
+    {
+      "seed": 1398682103,
+      "family": 8
+    },
+    {
+      "seed": 1280415564,
+      "family": 11
+    },
+    {
+      "seed": 1758945037,
+      "family": 8
+    },
+    {
+      "seed": 2084147361,
+      "family": 0
+    },
+    {
+      "seed": 635274373,
+      "family": 0
+    },
+    {
+      "seed": 526247597,
+      "family": 6
+    },
+    {
+      "seed": 1740413710,
+      "family": 9
+    },
+    {
+      "seed": 944142174,
+      "family": 9
+    },
+    {
+      "seed": 380659415,
+      "family": 7
+    },
+    {
+      "seed": 969700258,
+      "family": 6
+    },
+    {
+      "seed": 1948901835,
+      "family": 1
+    },
+    {
+      "seed": 1756706633,
+      "family": 9
+    },
+    {
+      "seed": 1917430382,
+      "family": 7
+    },
+    {
+      "seed": 722830151,
+      "family": 4
+    },
+    {
+      "seed": 241400223,
+      "family": 8
+    },
+    {
+      "seed": 100894176,
+      "family": 3
+    },
+    {
+      "seed": 396851964,
+      "family": 4
+    },
+    {
+      "seed": 158674506,
+      "family": 1
+    },
+    {
+      "seed": 903878791,
+      "family": 2
+    },
+    {
+      "seed": 230263764,
+      "family": 0
+    },
+    {
+      "seed": 874316318,
+      "family": 4
+    },
+    {
+      "seed": 1634303280,
+      "family": 0
+    },
+    {
+      "seed": 11210275,
+      "family": 10
+    },
+    {
+      "seed": 216710211,
+      "family": 8
+    },
+    {
+      "seed": 1778934549,
+      "family": 7
+    },
+    {
+      "seed": 506858463,
+      "family": 5
+    },
+    {
+      "seed": 94046451,
+      "family": 12
+    },
+    {
+      "seed": 1845807073,
+      "family": 8
+    },
+    {
+      "seed": 2135177960,
+      "family": 11
+    },
+    {
+      "seed": 512676632,
+      "family": 7
+    },
+    {
+      "seed": 1963506895,
+      "family": 12
+    },
+    {
+      "seed": 76627420,
+      "family": 5
+    },
+    {
+      "seed": 421897280,
+      "family": 7
+    },
+    {
+      "seed": 5860888,
+      "family": 2
+    },
+    {
+      "seed": 1276902191,
+      "family": 7
+    },
+    {
+      "seed": 875736381,
+      "family": 1
+    },
+    {
+      "seed": 552358737,
+      "family": 1
+    },
+    {
+      "seed": 1658797639,
+      "family": 10
+    },
+    {
+      "seed": 1792560354,
+      "family": 4
+    },
+    {
+      "seed": 1045479946,
+      "family": 1
+    },
+    {
+      "seed": 1439349819,
+      "family": 7
+    },
+    {
+      "seed": 1196510203,
+      "family": 10
+    },
+    {
+      "seed": 50126382,
+      "family": 12
+    },
+    {
+      "seed": 1605974381,
+      "family": 4
+    },
+    {
+      "seed": 229158880,
+      "family": 2
+    },
+    {
+      "seed": 1423286700,
+      "family": 4
+    },
+    {
+      "seed": 1951400351,
+      "family": 4
+    },
+    {
+      "seed": 156438214,
+      "family": 5
+    },
+    {
+      "seed": 1688209144,
+      "family": 2
+    },
+    {
+      "seed": 276995873,
+      "family": 5
+    },
+    {
+      "seed": 1312238053,
+      "family": 3
+    },
+    {
+      "seed": 883445120,
+      "family": 3
+    },
+    {
+      "seed": 1011608240,
+      "family": 5
+    },
+    {
+      "seed": 1643564051,
+      "family": 2
+    },
+    {
+      "seed": 931939349,
+      "family": 3
+    },
+    {
+      "seed": 2114749430,
+      "family": 5
+    },
+    {
+      "seed": 1872065798,
+      "family": 3
+    },
+    {
+      "seed": 363123649,
+      "family": 12
+    },
+    {
+      "seed": 7858861,
+      "family": 12
+    },
+    {
+      "seed": 690969854,
+      "family": 3
+    },
+    {
+      "seed": 298454797,
+      "family": 12
+    },
+    {
+      "seed": 1266576109,
+      "family": 12
+    }
+  ]
+}

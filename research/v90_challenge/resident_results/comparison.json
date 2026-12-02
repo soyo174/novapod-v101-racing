@@ -1,0 +1,419 @@
+{
+  "maps": 25,
+  "fixtures_per_arm": 50,
+  "same_fault_free_fixtures": 42,
+  "arms": {
+    "v90_control": {
+      "result": {
+        "played": 50,
+        "planned": 50,
+        "race_wins": 37,
+        "by_seat": [
+          {
+            "race_win": 21,
+            "race_loss": 4,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          },
+          {
+            "race_win": 16,
+            "race_loss": 9,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          }
+        ],
+        "complete": true,
+        "passed": false
+      },
+      "endings": {
+        "loss_checkpoint_timeout": 2,
+        "loss_finish": 11,
+        "win_checkpoint_timeout": 7,
+        "win_finish": 27,
+        "win_turn_limit": 3
+      },
+      "faults_by_timing": {},
+      "replays_verified": 50,
+      "race_turns": 16220,
+      "wins_on_common_fault_free_fixtures": 31,
+      "process": {
+        "played": 22,
+        "planned": 22,
+        "race_wins": 16,
+        "by_seat": [
+          {
+            "race_win": 9,
+            "race_loss": 2,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          },
+          {
+            "race_win": 7,
+            "race_loss": 4,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          }
+        ],
+        "complete": true,
+        "passed": false
+      },
+      "resident": {
+        "played": 28,
+        "planned": 28,
+        "race_wins": 21,
+        "by_seat": [
+          {
+            "race_win": 12,
+            "race_loss": 2,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          },
+          {
+            "race_win": 9,
+            "race_loss": 5,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          }
+        ],
+        "complete": true,
+        "passed": false
+      }
+    },
+    "direct": {
+      "result": {
+        "played": 50,
+        "planned": 50,
+        "race_wins": 30,
+        "by_seat": [
+          {
+            "race_win": 17,
+            "race_loss": 7,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 1,
+            "unclassified": 0
+          },
+          {
+            "race_win": 13,
+            "race_loss": 9,
+            "draw": 0,
+            "candidate_fault": 2,
+            "opponent_fault": 0,
+            "unclassified": 1
+          }
+        ],
+        "complete": true,
+        "passed": false
+      },
+      "endings": {
+        "candidate_timeout": 2,
+        "loss_checkpoint_timeout": 1,
+        "loss_finish": 15,
+        "opponent_timeout": 1,
+        "unknown_timeout": 1,
+        "win_finish": 30
+      },
+      "faults_by_timing": {
+        "later_turn": 4
+      },
+      "replays_verified": 46,
+      "race_turns": 13360,
+      "wins_on_common_fault_free_fixtures": 29,
+      "process": {
+        "played": 22,
+        "planned": 22,
+        "race_wins": 16,
+        "by_seat": [
+          {
+            "race_win": 9,
+            "race_loss": 2,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          },
+          {
+            "race_win": 7,
+            "race_loss": 4,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          }
+        ],
+        "complete": true,
+        "passed": false
+      },
+      "resident": {
+        "played": 28,
+        "planned": 28,
+        "race_wins": 14,
+        "by_seat": [
+          {
+            "race_win": 8,
+            "race_loss": 5,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 1,
+            "unclassified": 0
+          },
+          {
+            "race_win": 6,
+            "race_loss": 5,
+            "draw": 0,
+            "candidate_fault": 2,
+            "opponent_fault": 0,
+            "unclassified": 1
+          }
+        ],
+        "complete": true,
+        "passed": false
+      }
+    },
+    "native": {
+      "result": {
+        "played": 50,
+        "planned": 50,
+        "race_wins": 34,
+        "by_seat": [
+          {
+            "race_win": 19,
+            "race_loss": 5,
+            "draw": 0,
+            "candidate_fault": 1,
+            "opponent_fault": 0,
+            "unclassified": 0
+          },
+          {
+            "race_win": 15,
+            "race_loss": 9,
+            "draw": 0,
+            "candidate_fault": 1,
+            "opponent_fault": 0,
+            "unclassified": 0
+          }
+        ],
+        "complete": true,
+        "passed": false
+      },
+      "endings": {
+        "candidate_timeout": 2,
+        "loss_checkpoint_timeout": 1,
+        "loss_finish": 13,
+        "win_checkpoint_timeout": 3,
+        "win_finish": 31
+      },
+      "faults_by_timing": {
+        "first_turn": 2
+      },
+      "replays_verified": 48,
+      "race_turns": 14299,
+      "wins_on_common_fault_free_fixtures": 30,
+      "process": {
+        "played": 22,
+        "planned": 22,
+        "race_wins": 16,
+        "by_seat": [
+          {
+            "race_win": 9,
+            "race_loss": 1,
+            "draw": 0,
+            "candidate_fault": 1,
+            "opponent_fault": 0,
+            "unclassified": 0
+          },
+          {
+            "race_win": 7,
+            "race_loss": 3,
+            "draw": 0,
+            "candidate_fault": 1,
+            "opponent_fault": 0,
+            "unclassified": 0
+          }
+        ],
+        "complete": true,
+        "passed": false
+      },
+      "resident": {
+        "played": 28,
+        "planned": 28,
+        "race_wins": 18,
+        "by_seat": [
+          {
+            "race_win": 10,
+            "race_loss": 4,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          },
+          {
+            "race_win": 8,
+            "race_loss": 6,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          }
+        ],
+        "complete": true,
+        "passed": false
+      }
+    },
+    "gain125": {
+      "result": {
+        "played": 50,
+        "planned": 50,
+        "race_wins": 38,
+        "by_seat": [
+          {
+            "race_win": 21,
+            "race_loss": 3,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 1,
+            "unclassified": 0
+          },
+          {
+            "race_win": 17,
+            "race_loss": 7,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 1
+          }
+        ],
+        "complete": true,
+        "passed": false
+      },
+      "endings": {
+        "loss_checkpoint_timeout": 1,
+        "loss_finish": 9,
+        "opponent_timeout": 1,
+        "unknown_timeout": 1,
+        "win_checkpoint_timeout": 4,
+        "win_finish": 34
+      },
+      "faults_by_timing": {
+        "later_turn": 2
+      },
+      "replays_verified": 48,
+      "race_turns": 14060,
+      "wins_on_common_fault_free_fixtures": 32,
+      "process": {
+        "played": 22,
+        "planned": 22,
+        "race_wins": 17,
+        "by_seat": [
+          {
+            "race_win": 10,
+            "race_loss": 1,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          },
+          {
+            "race_win": 7,
+            "race_loss": 4,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 0
+          }
+        ],
+        "complete": true,
+        "passed": false
+      },
+      "resident": {
+        "played": 28,
+        "planned": 28,
+        "race_wins": 21,
+        "by_seat": [
+          {
+            "race_win": 11,
+            "race_loss": 2,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 1,
+            "unclassified": 0
+          },
+          {
+            "race_win": 10,
+            "race_loss": 3,
+            "draw": 0,
+            "candidate_fault": 0,
+            "opponent_fault": 0,
+            "unclassified": 1
+          }
+        ],
+        "complete": true,
+        "passed": false
+      }
+    }
+  },
+  "paired_differences": {
+    "direct_minus_v90_control": {
+      "gained": 9,
+      "lost": 16,
+      "win_delta": -7,
+      "win_rate_delta": -0.14,
+      "map_paired_stratified_95": [
+        -0.24,
+        0.0
+      ]
+    },
+    "native_minus_direct": {
+      "gained": 11,
+      "lost": 7,
+      "win_delta": 4,
+      "win_rate_delta": 0.08,
+      "map_paired_stratified_95": [
+        0.02,
+        0.16
+      ]
+    },
+    "gain125_minus_native": {
+      "gained": 12,
+      "lost": 8,
+      "win_delta": 4,
+      "win_rate_delta": 0.08,
+      "map_paired_stratified_95": [
+        -0.02,
+        0.18
+      ]
+    },
+    "native_minus_v90_control": {
+      "gained": 6,
+      "lost": 9,
+      "win_delta": -3,
+      "win_rate_delta": -0.06,
+      "map_paired_stratified_95": [
+        -0.18,
+        0.08
+      ]
+    },
+    "gain125_minus_v90_control": {
+      "gained": 8,
+      "lost": 7,
+      "win_delta": 1,
+      "win_rate_delta": 0.02,
+      "map_paired_stratified_95": [
+        -0.08,
+        0.12
+      ]
+    }
+  }
+}

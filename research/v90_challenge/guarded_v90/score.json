@@ -1,0 +1,25 @@
+{
+  "played": 161,
+  "planned": 200,
+  "race_wins": 144,
+  "by_seat": [
+    {
+      "race_win": 76,
+      "race_loss": 5,
+      "draw": 0,
+      "candidate_fault": 0,
+      "opponent_fault": 0,
+      "unclassified": 0
+    },
+    {
+      "race_win": 68,
+      "race_loss": 12,
+      "draw": 0,
+      "candidate_fault": 0,
+      "opponent_fault": 0,
+      "unclassified": 0
+    }
+  ],
+  "complete": false,
+  "passed": false
+}

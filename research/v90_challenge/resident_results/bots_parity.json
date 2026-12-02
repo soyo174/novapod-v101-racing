@@ -1,0 +1,47 @@
+{
+  "v90_control": {
+    "matched_pod_commands": 256,
+    "seats": 2,
+    "turns_per_seat": 64,
+    "command_sha256": [
+      "ca7839755438f09a4347f560bb707b58b118bba95405d2fdcf0def265df3dd8a",
+      "e7a684eac8ea824c0402dc37308b75949f7e9f2cdd35d37e28e82425356549fa"
+    ]
+  },
+  "direct": {
+    "matched_pod_commands": 256,
+    "seats": 2,
+    "turns_per_seat": 64,
+    "command_sha256": [
+      "844bdc028d2ea9239e7ba3590569038330abd1bee4501499682fdd6de72ea056",
+      "ca87770fbed39caf100fd888323099de0e67680bc5d43f38eaed62ad0c0490ca"
+    ]
+  },
+  "native": {
+    "matched_pod_commands": 256,
+    "seats": 2,
+    "turns_per_seat": 64,
+    "command_sha256": [
+      "f98269ed1ac069b53121178a17cebdb7a41b75afdc2e67be148685221a6f6197",
+      "0d35514c7cc1253a4c4a8dc0493abe5b955297a7518266393e3ebbec4ab712d8"
+    ]
+  },
+  "gain125": {
+    "matched_pod_commands": 256,
+    "seats": 2,
+    "turns_per_seat": 64,
+    "command_sha256": [
+      "95232d45c3cebe55231c4f9f86d1e810343f77e5124f1b947b49296f7657f81f",
+      "00656c8ccb79e8022ed130aa06f3917fe6ba7087d584a1a0ff4cd9a9727a11e1"
+    ]
+  },
+  "v100": {
+    "matched_pod_commands": 256,
+    "seats": 2,
+    "turns_per_seat": 64,
+    "command_sha256": [
+      "9a245e1ffedbaff3b13bac179ebbe587383b903eb36159a60c8d55769de5cb94",
+      "c81c73f56b6b344e57d2bdd49c395b0b0f2fd7f3acb60ee4aa82084d9b2d599d"
+    ]
+  }
+}

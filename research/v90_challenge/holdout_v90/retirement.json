@@ -1,0 +1,10 @@
+{
+  "retired": true,
+  "race_wins": 23,
+  "race_losses": 3,
+  "completed_fixtures": 26,
+  "qualifies": false,
+  "reason": "A development replay demonstrated an empty-root out-of-bounds read on turn 135 under GCC bounds checking. The current holdout was stopped before the fix. All 100 seeds are retired from final verification.",
+  "regression_development_fixture": [1649012027, 0],
+  "successor_panel_sha256": "2a0aa9c62221b76d386b22be7526bd6ba1d2d8e37dceef7086129870fff57d32"
+}

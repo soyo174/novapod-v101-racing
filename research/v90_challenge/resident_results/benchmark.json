@@ -1,0 +1,62 @@
+{
+  "fixtures": [
+    {
+      "mode": "process",
+      "seed": 856007198,
+      "seat": 0,
+      "turns": 291,
+      "end": "referee",
+      "reason": "finish",
+      "seconds": 31.872786199994152,
+      "ms_per_turn": 109.52847491406925
+    },
+    {
+      "mode": "resident",
+      "seed": 856007198,
+      "seat": 0,
+      "turns": 223,
+      "end": "referee",
+      "reason": "finish",
+      "seconds": 13.062065899997833,
+      "ms_per_turn": 58.57428654707549
+    },
+    {
+      "mode": "resident",
+      "seed": 1814751441,
+      "seat": 1,
+      "turns": 113,
+      "end": "referee",
+      "reason": "checkpoint_timeout",
+      "seconds": 6.680737100003171,
+      "ms_per_turn": 59.12156725666523
+    },
+    {
+      "mode": "process",
+      "seed": 1814751441,
+      "seat": 1,
+      "turns": 332,
+      "end": "referee",
+      "reason": "finish",
+      "seconds": 36.04885780000768,
+      "ms_per_turn": 108.58089698797494
+    }
+  ],
+  "totals": {
+    "process": {
+      "games": 2,
+      "turns": 623,
+      "seconds": 67.92164400000183,
+      "ms_per_turn": 109.02350561798048
+    },
+    "resident": {
+      "games": 2,
+      "turns": 336,
+      "seconds": 19.742803000001004,
+      "ms_per_turn": 58.75834226190775
+    }
+  },
+  "live_turn_speedup": 1.8554557773604679,
+  "first_ms": 1000,
+  "turn_ms": 75,
+  "comparison": "One complete race at a time on both runners."
+}

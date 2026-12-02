@@ -1,0 +1,8 @@
+* text=auto eol=lf
+baselines/** -text
+versions/** -text
+experiments/*.cpp -text
+data/** -text
+*.zip binary
+*.json -text
+local/referee/referee.go -text

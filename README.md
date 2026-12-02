@@ -1,0 +1,46 @@
+# NovaPod V101 · Mad Pod Racing
+
+**正式候选 V101 对原版 V100 取得 38/50 场实战胜，胜率 76%。** 它在 25 张地图上交换起点，内侧 21/25 胜，外侧 17/25 胜。余下的 12 场包括 10 场实战负、1 场仅 V100 程序超时和 1 场双方程序超时。CodinGame Legend 已接收该版本，提交编号为 **41876343**。平台读回的源码与定版文件逐字节相同。[完整 C++ 源码](versions/novapod_submit_v101_candidate.cpp) · [定版记录](research/v90_challenge/resident_results/release.json) · [线上回执](research/v90_challenge/resident_results/codingame_submission.json)
+
+V101 把原版 V100 的量化网络和原生 8 位推理接入候选的四车搜索。先估计对手两车的联合动作，再搜索我方两车的应对。手调把价值输出层的 32 个系数、偏置和预计到达时间差的直接系数乘以 1.25。文件自带模型、`O3`、`AVX2` 和 `FMA` 编译指令，可直接在 CodinGame 选择 C++ 提交。源码长度为 99,951 个 UTF-16 单元。
+
+## 同图对照
+
+| 候选，均使用同一套联合搜索 | 对 V100 实战胜 | 内侧 / 外侧胜场 | 旧方式 22 场 | 内存方式 28 场 |
+| --- | ---: | ---: | ---: | ---: |
+| V100 原生推理，价值层 ×1.25，即 V101 | **38/50** | 21 / 17 | 17 | 21 |
+| V90 权重及推理 | 37/50 | 21 / 16 | 16 | 21 |
+| V100 权重及原生推理 | 34/50 | 19 / 15 | 16 | 18 |
+| 直接把 V100 权重装入 V90 推理 | 30/50 | 17 / 13 | 16 | 14 |
+
+全部 200 场采用同一批 25 张图。四版都先完成 11 张图的双起点比赛，再切换常驻内存裁判跑剩余 14 张。每一张图的八场都使用同一种运行方式。手调比未手调原生版净多 4 胜，逐起点比较为得到 12 个原先没赢的起点、丢掉 8 个原先赢的起点。与 V90 权重版比较为得到 8 个、丢掉 7 个。这个面板上的第一名领先一场。[两两对照](research/v90_challenge/resident_results/comparison.json) · [赛程和程序身份](research/v90_challenge/resident_results/study.json)
+
+## 获取与复现
+
+~~~sh
+git clone https://github.com/soyo174/novapod-v101-racing.git
+cd novapod-v101-racing
+~~~
+
+历史工具链为 Windows x86-64、Python 3.12.8、GCC 15.2.0 和 Go 1.27.4。将 `python`、`g++`、`go` 放到 PATH，也可用 `CXX`、`GO` 指定编译器。赛车需要支持 AVX2 和 FMA 的 x86-64 CPU。只有重算权重校准需要 NumPy。以下入口均在仓库根目录运行。
+
+| 想完成的工作 | 命令 |
+| --- | --- |
+| 从仓库内的两份原始源码重新生成 V101、比较源码哈希并编译 | `python reproduce.py rebuild` |
+| 用原 Go 裁判重放四版正式成绩 | `python reproduce.py replay` |
+| 连同早期的 V90、V100 和直接移植预试一起重放 | `python reproduce.py replay --history` |
+| 用归档的 13,606 个双视角样本重新计算校准损失 | `python -m pip install -r requirements-calibration.txt` 后运行 `python reproduce.py calibration` |
+| 在 Windows 上开一场双起点内存对战 | `python reproduce.py resident --arm gain125 --seed 856007198` |
+| 将自己的完整候选送进双起点对局 | `python reproduce.py race --candidate my_bot.cpp --seed 856007198` |
+
+新比赛输出写入 `bin/v90challenge/fresh/` 下独立目录。把 `--seed` 换成 `--panel` 可运行原 50 个起点。原始对战使用墙钟截止，重新实战时每回合搜索次数会随机器负载变化。重放固定指令可以核对胜负、回合数、结束原因和四车过点数。已完成的四版比赛有 192 个正常裁判终局，共 57,939 回合；其中 106 个内存终局还与原裁判核对了双方逐回合共 62,032 份公开观测。[逐回合核验记录](research/v90_challenge/resident_results/competition_parity.json)
+
+## 数据和开发入口
+
+- `baselines/` 放有原始 V90、V100。`versions/` 放有四个参赛车手和正式提交的 V101。V101 的 SHA-256 为 `f27f8844ec45151a39d52077741bd89a1764323b052072d2e26647439ba6bc6a`。
+- `research/v90_challenge/resident_results/` 包含逐局成绩、双方起点、最终过点数、时间记录、裁判审计和四个完整录像归档。每个录像包含实际执行的四车指令。[手调版 50 场记录](research/v90_challenge/resident_results/gain125/matches.json) · [手调版录像](research/v90_challenge/resident_results/gain125/replays.zip)
+- `data/development_replays.zip` 保留开发阶段的本地指令录像。`data/previous_runner_replays.zip` 保留切换裁判时已有的录像。`data/calibration/` 包含按种子划分的标签、世界状态、特征和探针原始输出。40 张开发图与正式比赛的 25 张图种子互不重叠。[校准标签](data/calibration/labels.json) · [权重及推理核验](research/v90_challenge/weight_integrity.json)
+- 原 V90 权重候选曾在较大面板对原版 V90 取得 144/161 胜，按当时决定提前结束。该成绩属于旧候选。[V90 比赛记录](research/v90_challenge/guarded_v90/score.json)
+- 内存裁判与两套真实 C++ 搜索常驻同一进程，每回合并行决策。两张开发图测得旧方式 109.02 毫秒/回合、内存方式 58.76 毫秒/回合，约快 1.86 倍。[测速记录](research/v90_challenge/resident_results/benchmark.json)
+
+修改搜索时从可读的生成器入手。`response_search.py` 设置对手动作的预测与采样，`matrix_search.py` 和 `reply_matrix.inc` 构建根节点的应对动作，`augmented_matrix.py` 与 `extra_pairs.inc` 添加双车候选，`transplant.py` 处理权重。`local/referee/` 保留裁判源码及其上游许可。[搜索入口](research/v90_challenge/response_search.py) · [权重入口](research/v90_challenge/transplant.py) · [裁判许可](local/referee/LICENSE)

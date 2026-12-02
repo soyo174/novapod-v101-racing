@@ -1,0 +1,10 @@
+{
+  "reason": "User accepted the V90 evidence and requested an immediate switch to 50 games against V100. The 200-game holdout was stopped.",
+  "planned": 200,
+  "completed": 161,
+  "fully_paired_maps": 80,
+  "partially_paired_maps": 1,
+  "matches_sha256": "914126d832ea0f4681b5cda63dc7dfc231dfccd2bd46c90c7c4e80a99dcc4573",
+  "next_series": "v100_first50",
+  "next_fixtures": "First 25 precommitted holdout seeds, both starting seats"
+}

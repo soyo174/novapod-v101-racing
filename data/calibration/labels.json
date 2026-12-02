@@ -1,0 +1,704 @@
+[
+  {
+    "seed": 856007198,
+    "family": 0,
+    "seat": 0,
+    "winner": 1,
+    "split": "selection",
+    "start": 0,
+    "size": 184
+  },
+  {
+    "seed": 856007198,
+    "family": 0,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 184,
+    "size": 202
+  },
+  {
+    "seed": 1814751441,
+    "family": 6,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 386,
+    "size": 166
+  },
+  {
+    "seed": 1814751441,
+    "family": 6,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 552,
+    "size": 256
+  },
+  {
+    "seed": 1597881062,
+    "family": 9,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 808,
+    "size": 130
+  },
+  {
+    "seed": 1597881062,
+    "family": 9,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 938,
+    "size": 120
+  },
+  {
+    "seed": 1081002582,
+    "family": 11,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 1058,
+    "size": 200
+  },
+  {
+    "seed": 1081002582,
+    "family": 11,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 1258,
+    "size": 274
+  },
+  {
+    "seed": 384462952,
+    "family": 4,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 1532,
+    "size": 148
+  },
+  {
+    "seed": 384462952,
+    "family": 4,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 1680,
+    "size": 152
+  },
+  {
+    "seed": 2143169062,
+    "family": 12,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 1832,
+    "size": 130
+  },
+  {
+    "seed": 2143169062,
+    "family": 12,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 1962,
+    "size": 132
+  },
+  {
+    "seed": 2001758096,
+    "family": 5,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 2094,
+    "size": 132
+  },
+  {
+    "seed": 2001758096,
+    "family": 5,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 2226,
+    "size": 168
+  },
+  {
+    "seed": 961886302,
+    "family": 1,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 2394,
+    "size": 202
+  },
+  {
+    "seed": 961886302,
+    "family": 1,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 2596,
+    "size": 228
+  },
+  {
+    "seed": 446063806,
+    "family": 8,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 2824,
+    "size": 152
+  },
+  {
+    "seed": 446063806,
+    "family": 8,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 2976,
+    "size": 134
+  },
+  {
+    "seed": 1157739817,
+    "family": 2,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 3110,
+    "size": 210
+  },
+  {
+    "seed": 1157739817,
+    "family": 2,
+    "seat": 1,
+    "winner": 0,
+    "split": "selection",
+    "start": 3320,
+    "size": 272
+  },
+  {
+    "seed": 1823538658,
+    "family": 11,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 3592,
+    "size": 178
+  },
+  {
+    "seed": 1359017838,
+    "family": 1,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 3770,
+    "size": 212
+  },
+  {
+    "seed": 37751406,
+    "family": 6,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 3982,
+    "size": 160
+  },
+  {
+    "seed": 37751406,
+    "family": 6,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 4142,
+    "size": 180
+  },
+  {
+    "seed": 1528402535,
+    "family": 8,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 4322,
+    "size": 196
+  },
+  {
+    "seed": 1528402535,
+    "family": 8,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 4518,
+    "size": 154
+  },
+  {
+    "seed": 1940205290,
+    "family": 12,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 4672,
+    "size": 106
+  },
+  {
+    "seed": 1940205290,
+    "family": 12,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 4778,
+    "size": 160
+  },
+  {
+    "seed": 1333961431,
+    "family": 2,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 4938,
+    "size": 240
+  },
+  {
+    "seed": 1333961431,
+    "family": 2,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 5178,
+    "size": 310
+  },
+  {
+    "seed": 522531447,
+    "family": 4,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 5488,
+    "size": 200
+  },
+  {
+    "seed": 522531447,
+    "family": 4,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 5688,
+    "size": 192
+  },
+  {
+    "seed": 872516454,
+    "family": 9,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 5880,
+    "size": 124
+  },
+  {
+    "seed": 872516454,
+    "family": 9,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 6004,
+    "size": 68
+  },
+  {
+    "seed": 738508290,
+    "family": 5,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 6072,
+    "size": 124
+  },
+  {
+    "seed": 738508290,
+    "family": 5,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 6196,
+    "size": 140
+  },
+  {
+    "seed": 65609941,
+    "family": 0,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 6336,
+    "size": 176
+  },
+  {
+    "seed": 65609941,
+    "family": 0,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 6512,
+    "size": 212
+  },
+  {
+    "seed": 514040436,
+    "family": 12,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 6724,
+    "size": 68
+  },
+  {
+    "seed": 514040436,
+    "family": 12,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 6792,
+    "size": 96
+  },
+  {
+    "seed": 1505390170,
+    "family": 6,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 6888,
+    "size": 182
+  },
+  {
+    "seed": 1505390170,
+    "family": 6,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 7070,
+    "size": 130
+  },
+  {
+    "seed": 538066959,
+    "family": 0,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 7200,
+    "size": 148
+  },
+  {
+    "seed": 538066959,
+    "family": 0,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 7348,
+    "size": 146
+  },
+  {
+    "seed": 717032858,
+    "family": 1,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 7494,
+    "size": 232
+  },
+  {
+    "seed": 717032858,
+    "family": 1,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 7726,
+    "size": 176
+  },
+  {
+    "seed": 462293300,
+    "family": 8,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 7902,
+    "size": 148
+  },
+  {
+    "seed": 462293300,
+    "family": 8,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 8050,
+    "size": 226
+  },
+  {
+    "seed": 1649012027,
+    "family": 11,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 8276,
+    "size": 90
+  },
+  {
+    "seed": 1649012027,
+    "family": 11,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 8366,
+    "size": 250
+  },
+  {
+    "seed": 525201926,
+    "family": 5,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 8616,
+    "size": 170
+  },
+  {
+    "seed": 525201926,
+    "family": 5,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 8786,
+    "size": 108
+  },
+  {
+    "seed": 23879660,
+    "family": 4,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 8894,
+    "size": 146
+  },
+  {
+    "seed": 23879660,
+    "family": 4,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 9040,
+    "size": 160
+  },
+  {
+    "seed": 1364989688,
+    "family": 9,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 9200,
+    "size": 128
+  },
+  {
+    "seed": 1364989688,
+    "family": 9,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 9328,
+    "size": 134
+  },
+  {
+    "seed": 247266335,
+    "family": 2,
+    "seat": 0,
+    "winner": 0,
+    "split": "selection",
+    "start": 9462,
+    "size": 282
+  },
+  {
+    "seed": 247266335,
+    "family": 2,
+    "seat": 1,
+    "winner": 1,
+    "split": "selection",
+    "start": 9744,
+    "size": 256
+  },
+  {
+    "seed": 1534330005,
+    "family": 1,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 10000,
+    "size": 190
+  },
+  {
+    "seed": 1534330005,
+    "family": 1,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 10190,
+    "size": 214
+  },
+  {
+    "seed": 706309494,
+    "family": 11,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 10404,
+    "size": 290
+  },
+  {
+    "seed": 706309494,
+    "family": 11,
+    "seat": 1,
+    "winner": 0,
+    "split": "validation",
+    "start": 10694,
+    "size": 222
+  },
+  {
+    "seed": 782404477,
+    "family": 12,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 10916,
+    "size": 94
+  },
+  {
+    "seed": 782404477,
+    "family": 12,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 11010,
+    "size": 146
+  },
+  {
+    "seed": 1752427989,
+    "family": 0,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 11156,
+    "size": 162
+  },
+  {
+    "seed": 1752427989,
+    "family": 0,
+    "seat": 1,
+    "winner": 0,
+    "split": "validation",
+    "start": 11318,
+    "size": 176
+  },
+  {
+    "seed": 733206927,
+    "family": 4,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 11494,
+    "size": 218
+  },
+  {
+    "seed": 733206927,
+    "family": 4,
+    "seat": 1,
+    "winner": 0,
+    "split": "validation",
+    "start": 11712,
+    "size": 174
+  },
+  {
+    "seed": 1901872308,
+    "family": 2,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 11886,
+    "size": 278
+  },
+  {
+    "seed": 1901872308,
+    "family": 2,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 12164,
+    "size": 282
+  },
+  {
+    "seed": 2021784380,
+    "family": 9,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 12446,
+    "size": 78
+  },
+  {
+    "seed": 2021784380,
+    "family": 9,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 12524,
+    "size": 122
+  },
+  {
+    "seed": 1176394923,
+    "family": 6,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 12646,
+    "size": 164
+  },
+  {
+    "seed": 1176394923,
+    "family": 6,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 12810,
+    "size": 178
+  },
+  {
+    "seed": 1967818915,
+    "family": 8,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 12988,
+    "size": 128
+  },
+  {
+    "seed": 1967818915,
+    "family": 8,
+    "seat": 1,
+    "winner": 0,
+    "split": "validation",
+    "start": 13116,
+    "size": 200
+  },
+  {
+    "seed": 1901466122,
+    "family": 5,
+    "seat": 0,
+    "winner": 0,
+    "split": "validation",
+    "start": 13316,
+    "size": 156
+  },
+  {
+    "seed": 1901466122,
+    "family": 5,
+    "seat": 1,
+    "winner": 1,
+    "split": "validation",
+    "start": 13472,
+    "size": 134
+  }
+]

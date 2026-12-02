@@ -1,0 +1,266 @@
+{
+  "replays": 50,
+  "turns": 15717,
+  "commands": {
+    "boost": 193,
+    "shield": 2584,
+    "numeric": 60091
+  },
+  "public_snapshots": 31434,
+  "reference_seconds": 0.9310196000005817,
+  "resident_replay_seconds": 0.10892150008294266,
+  "reference_sha256": "bf0e2c0a356bf6b141d946abdf25df3df17f513bccc57d598fac11efd8678982",
+  "worker_sha256": "d47a0125b96ccde5280e953a80d379e4567450cdb4581d5b3569961bef0c10b7",
+  "traces": [
+    {
+      "game": "8460476-0.json",
+      "turns": 296,
+      "state_sha256": "201544f5310f2fd9460621dcda9ec114a510bc58235acccb438779430fcd8b86"
+    },
+    {
+      "game": "8460476-1.json",
+      "turns": 264,
+      "state_sha256": "2f4ebb975e7b2c96d768121ea8f57c7db9f68a0db3c355799088375132408b4a"
+    },
+    {
+      "game": "128512858-0.json",
+      "turns": 168,
+      "state_sha256": "ccfd90a1b891d734194761f9fc46c03ee219b65b2ed83f594e70ab5c9da86750"
+    },
+    {
+      "game": "1649070376-0.json",
+      "turns": 428,
+      "state_sha256": "8dd119c531ede492468326d04f7d53dd911bbfb8da790d20584d65524e45c46b"
+    },
+    {
+      "game": "1649070376-1.json",
+      "turns": 500,
+      "state_sha256": "b9aebae7065d2cf7548601eed07ee5098b5388156b2e1f0c5dea0190df5a76b4"
+    },
+    {
+      "game": "128512858-1.json",
+      "turns": 222,
+      "state_sha256": "3167ad5b5289e769e6df7ea3445699471a75461b0eae489eb23020bc3353681a"
+    },
+    {
+      "game": "1129258585-0.json",
+      "turns": 343,
+      "state_sha256": "2eef7f64c10ec5ebcff51b1c72643ddbaab4c141408483c986dd860be3a64cfc"
+    },
+    {
+      "game": "1129258585-1.json",
+      "turns": 356,
+      "state_sha256": "d40f5de1f972e3e617916ee00254995f8c5a6b8539fd36ae5e6f04d8ade1f9a3"
+    },
+    {
+      "game": "1919998038-0.json",
+      "turns": 394,
+      "state_sha256": "9d36f0fed6d59e5336b73d212b38026ec0f6867edb2a88ce5cbc56366d755c5f"
+    },
+    {
+      "game": "1919998038-1.json",
+      "turns": 133,
+      "state_sha256": "8513741d7a92f4d07b7f1ff852a210bd2e5a40872896e7b1f3261b1f74228c7f"
+    },
+    {
+      "game": "936383965-1.json",
+      "turns": 222,
+      "state_sha256": "ad964e24d405fd033bba0d575bf07f388a94d36b813837c2f02025749fee5c31"
+    },
+    {
+      "game": "936383965-0.json",
+      "turns": 362,
+      "state_sha256": "cbeaa959158612fc7275f2d6bc36ecd30b1001a10325e25cb08fbd43a60bf540"
+    },
+    {
+      "game": "1723290663-0.json",
+      "turns": 358,
+      "state_sha256": "8398199068cee29a1c8ee8f32b50acc865436d576021167ca476e2296efcc78f"
+    },
+    {
+      "game": "2092580094-0.json",
+      "turns": 278,
+      "state_sha256": "d7a7ed890c0a8c91e83932cbf8705aad8bfd19f4ccd1851266621d54dc3347c3"
+    },
+    {
+      "game": "1723290663-1.json",
+      "turns": 376,
+      "state_sha256": "346996e30c20c4cdd9774178b4f302b7e05eb3094f96c3750e01498f2a1a1b78"
+    },
+    {
+      "game": "2092580094-1.json",
+      "turns": 212,
+      "state_sha256": "406b65da7f55feedf6c97d3d9ef8b599348148195b78f8aa29f5e7dea85a4e1d"
+    },
+    {
+      "game": "476205338-1.json",
+      "turns": 355,
+      "state_sha256": "f629cc825db77164718f4952e82ffaa7b7822df2827c8b3eb297243fc0f67aa8"
+    },
+    {
+      "game": "476205338-0.json",
+      "turns": 370,
+      "state_sha256": "a2065ee5bba5847c722b577a2f3175ec2ed1abcfa0d5ecd90313babed7bafbb5"
+    },
+    {
+      "game": "1191770261-0.json",
+      "turns": 362,
+      "state_sha256": "a1c90ec3db4ed675da6f0517b2a3724a9cb36ecd3826d5b8dbae37464dd5d51d"
+    },
+    {
+      "game": "1253966055-0.json",
+      "turns": 340,
+      "state_sha256": "248960f5a2edb57c5eb82347c7c3d450ac79700933da0a3c2176d0d8fcaaf4b7"
+    },
+    {
+      "game": "1191770261-1.json",
+      "turns": 342,
+      "state_sha256": "a39efe7667baf0bcdf3980a91df6a9b8ba29faf1f2af8c7866c26d8c8a4e07bd"
+    },
+    {
+      "game": "1253966055-1.json",
+      "turns": 410,
+      "state_sha256": "5c178d93ac337891d7cd4d5150db4709a3daf22e20ecd28383f0407c197bf51e"
+    },
+    {
+      "game": "1377685005-1.json",
+      "turns": 297,
+      "state_sha256": "c2e4ddeef7d3b0766594fa56bebaa6976eb0717df017fee5e61cf3a1ae81f576"
+    },
+    {
+      "game": "1377685005-0.json",
+      "turns": 339,
+      "state_sha256": "ad2b14490cc94b367bbeb4dc1580da16134861f3f44516fe0e02193cbc1d603b"
+    },
+    {
+      "game": "317205822-0.json",
+      "turns": 250,
+      "state_sha256": "abba0d203eaf4ad30dbbbde32093f102d3a14aa0f13268f781e43c9a51a7157b"
+    },
+    {
+      "game": "317205822-1.json",
+      "turns": 387,
+      "state_sha256": "3fe9ec542e3d5eee3d4ebc1a67c54a01c82d2df398e7d0a128021c50595caf92"
+    },
+    {
+      "game": "1136585872-0.json",
+      "turns": 422,
+      "state_sha256": "dbbc0104eb064c7e79f2e288fc43cf7d2ae0ec77d8a98055d57de4393c1609a2"
+    },
+    {
+      "game": "1136585872-1.json",
+      "turns": 383,
+      "state_sha256": "54f3136736c58d9740db1defc237f27670f2f0bf1fe5e671492e4a8c33b8cbdb"
+    },
+    {
+      "game": "419246313-0.json",
+      "turns": 165,
+      "state_sha256": "c11a77040dd4f835214d4873daad0628f75f2d04b1a1b2de2217840b1d661f90"
+    },
+    {
+      "game": "1336458180-0.json",
+      "turns": 314,
+      "state_sha256": "6f2a963e3e1e1670e0ddb7bb9df72e7adfc9ae900b278f027842da83583d5119"
+    },
+    {
+      "game": "1336458180-1.json",
+      "turns": 264,
+      "state_sha256": "376025e1a402de62c4ba3d6bc3f9b0ade87976e1af1843c032d570834348c3da"
+    },
+    {
+      "game": "1574417575-1.json",
+      "turns": 182,
+      "state_sha256": "f507f2fb3598b0c661a25eca40cec5e66162e6d4c040ebc76e8a51ca410bb0af"
+    },
+    {
+      "game": "419246313-1.json",
+      "turns": 283,
+      "state_sha256": "077b9aa367ba1f0062403967c42808092dac0a8fe8b02d19ba15b8f6db708674"
+    },
+    {
+      "game": "1574417575-0.json",
+      "turns": 221,
+      "state_sha256": "2f198231961d9d832090ff348f3c09aac903200aed262b6a806f1e1719f03750"
+    },
+    {
+      "game": "1041636866-0.json",
+      "turns": 218,
+      "state_sha256": "e3cb09f7cd2ca55a9dd4879f641d340cbc09a9a4f536f5ee8d31b92534e3717d"
+    },
+    {
+      "game": "937187192-0.json",
+      "turns": 183,
+      "state_sha256": "6bb326d85af252b3fbcabf901ae044255eb856b8d5b8e38a6f19c02d3fea99c6"
+    },
+    {
+      "game": "1448311379-0.json",
+      "turns": 182,
+      "state_sha256": "ba69d498bc92ef2b9647ecfe0f92a15451f3d4f66c9ec8ba5ea88306bea3fde8"
+    },
+    {
+      "game": "1041636866-1.json",
+      "turns": 413,
+      "state_sha256": "8030b94570eec4f16184fa75cf71ffab49ccf4ede30bb1b16a5e1216e478747c"
+    },
+    {
+      "game": "1448311379-1.json",
+      "turns": 199,
+      "state_sha256": "3d326794b6405d4a9ed36ad4c0edf95f4d96da4d6fff6e3d53318c6013718c25"
+    },
+    {
+      "game": "937187192-1.json",
+      "turns": 415,
+      "state_sha256": "17ff4628994493723ba1f06555b381d0adcca0901f919b1859c294411c545b92"
+    },
+    {
+      "game": "61988186-0.json",
+      "turns": 429,
+      "state_sha256": "507c0894b76a9a4a764123dc0d190482a2ef8e8c14995bce933a959b46449a8f"
+    },
+    {
+      "game": "2136067577-0.json",
+      "turns": 234,
+      "state_sha256": "cc1c0730c5a13a61c4968baa4528210229c7c85ee1474103f514a5088e3e1d7c"
+    },
+    {
+      "game": "61988186-1.json",
+      "turns": 478,
+      "state_sha256": "48bb223d2b3325bacdb3aa077b48e8a46ccff417a6137f361483ce0fd2112542"
+    },
+    {
+      "game": "656063440-0.json",
+      "turns": 226,
+      "state_sha256": "e800bd3914a3d915d2102c6bb278c1036e65e71727eec9af0ea7de658a8fcd95"
+    },
+    {
+      "game": "2136067577-1.json",
+      "turns": 500,
+      "state_sha256": "b898268cfc759ea16ef224be3a87cb3195fae885179e2c0d67291762c75fde2f"
+    },
+    {
+      "game": "656063440-1.json",
+      "turns": 275,
+      "state_sha256": "3f6fcb23c8146a8ef042dd5fd97449ac461db2fb8da585f13ec0853b3313fcbc"
+    },
+    {
+      "game": "1979044369-0.json",
+      "turns": 336,
+      "state_sha256": "4e74f53ac5dbbabfe32534cc9ddcd0eadf174d4fbe8634484fb1ebf7b8ef1fb2"
+    },
+    {
+      "game": "1979044369-1.json",
+      "turns": 288,
+      "state_sha256": "2b49bb6972720a4c2a4b7b788fce310ca4e4deaf880dc473ecd110bcd5987378"
+    },
+    {
+      "game": "1218713038-0.json",
+      "turns": 439,
+      "state_sha256": "dea8dc9a1c19d43576b36156e7d2a1b9f91e6a15f53ebb14a7332dece24ef131"
+    },
+    {
+      "game": "1218713038-1.json",
+      "turns": 304,
+      "state_sha256": "3b379a5e727bbf90cc0b747cc25ad21fd55300514853071944af47c09c6132c7"
+    }
+  ]
+}

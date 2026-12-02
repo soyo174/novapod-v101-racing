@@ -1,0 +1,556 @@
+{
+  "hash": "SHA-256",
+  "files": [
+    {
+      "path": "baselines/novapod_submit_v100_c055_safe.cpp",
+      "bytes": 227615,
+      "sha256": "a3e9d909425559c393a657d9915f71e7d478ce7f0f120637cc7d6932838ef99e"
+    },
+    {
+      "path": "baselines/novapod_submit_v90.cpp",
+      "bytes": 227345,
+      "sha256": "48624a21c0f1f66591382231a6e7f1ca9be902b46ade68cc93cc6c6432c34169"
+    },
+    {
+      "path": "data/calibration/labels.json",
+      "bytes": 11172,
+      "sha256": "94a95886ddcb22f05ec56587477a36e6d90845997308610904446210658f70d8"
+    },
+    {
+      "path": "data/calibration/probe_arrays.zip",
+      "bytes": 23154738,
+      "sha256": "7b271cd74ee8176f2f4fa6681ffdc138fd4e9a7ab7dd65755eba020c3760a340",
+      "entries": 9
+    },
+    {
+      "path": "data/calibration/worlds.txt",
+      "bytes": 897219,
+      "sha256": "91a5c94e58f529053f9ed0a52a8509a7ac52217146dd469cef30528342bd6413"
+    },
+    {
+      "path": "data/development_replays.zip",
+      "bytes": 2012777,
+      "sha256": "9f97c4e46467b7bc86f9094271a4a2f468a4349cf9f428ff0cbabb49800990ce",
+      "entries": 255
+    },
+    {
+      "path": "data/previous_runner_replays.zip",
+      "bytes": 809097,
+      "sha256": "a3bdcd0152d11649fee1f36b0e60b535deffbc1f046ae609048d509c3043075c",
+      "entries": 88
+    },
+    {
+      "path": "local/referee/referee.go",
+      "bytes": 35658,
+      "sha256": "d044be3891d32abe77bfe0b15126947d02a80b27858209e088c14f4883c68786"
+    },
+    {
+      "path": "local/referee/referee_test.go",
+      "bytes": 6332,
+      "sha256": "ca458a4189a5dc01be556363090ca09b6e6441cfa9b0681033485b3a5089b547"
+    },
+    {
+      "path": "research/v90_challenge/augmented_fresh/frozen.json",
+      "bytes": 2824,
+      "sha256": "36b9a1754e5521894ac8c359e2a16bc635aa6cff1b434208e0f1d7f9557d04fc"
+    },
+    {
+      "path": "research/v90_challenge/augmented_fresh/matches.json",
+      "bytes": 4441,
+      "sha256": "6a6673db323d30800af0e265e7a6b5779de4b9e5fabfcd37e518f63c1b6c1ead"
+    },
+    {
+      "path": "research/v90_challenge/augmented_fresh/score.json",
+      "bytes": 417,
+      "sha256": "5b8611ebeafdcdfabf472fe8a8a5f06394e067bb19751db2b86529f6c119e6e4"
+    },
+    {
+      "path": "research/v90_challenge/augmented_shared/audit.json",
+      "bytes": 3428,
+      "sha256": "eb1d1eb0badc2ccb3e544b0d24c07b747614083263b916ee9cad966e1965a29f"
+    },
+    {
+      "path": "research/v90_challenge/augmented_shared/frozen.json",
+      "bytes": 2751,
+      "sha256": "473260a9b503814549f2fd892dcfdecd098e0aa0dbe7f5271381a72851e35229"
+    },
+    {
+      "path": "research/v90_challenge/augmented_shared/matches.json",
+      "bytes": 19171,
+      "sha256": "85511f6271d0ebfa0a8b07d5155e7d93028473d264b8371688b2c616e5d532d5"
+    },
+    {
+      "path": "research/v90_challenge/augmented_shared/replays.zip",
+      "bytes": 351422,
+      "sha256": "979db18322860038c771ebe218a22e57a089be21e88743c4e1996a653ae51264",
+      "entries": 48
+    },
+    {
+      "path": "research/v90_challenge/augmented_shared/score.json",
+      "bytes": 419,
+      "sha256": "ece11391684486353e61938486cacb1432be9c5dc45433c72b41a7873da6e3f2"
+    },
+    {
+      "path": "research/v90_challenge/comparison_first50.json",
+      "bytes": 1557,
+      "sha256": "569a1cbb67fac0c1b3be6ef9d44cf51a09a34d96e3b8c97126eb327508ac92a2"
+    },
+    {
+      "path": "research/v90_challenge/dev_augmented.json",
+      "bytes": 8371,
+      "sha256": "accfdd8675c5dec827110030525230daee331d600a111c0974cfc76cf8f75945"
+    },
+    {
+      "path": "research/v90_challenge/dev_matrix.json",
+      "bytes": 8807,
+      "sha256": "b7793e5b8a58c5171ee463680b29632f1c037e0140b1d67c67512d803bd72aa1"
+    },
+    {
+      "path": "research/v90_challenge/dev_matrix_fresh.json",
+      "bytes": 25080,
+      "sha256": "75dc5fe40b6d4f82daf95b748b0ad76dfb1809b804122c9776208839561843b6"
+    },
+    {
+      "path": "research/v90_challenge/dev_replica.json",
+      "bytes": 8778,
+      "sha256": "1b76bb4b576b911d23b190153e1b057139396d4c6ed0f1dc16754eb1f4bd6dee"
+    },
+    {
+      "path": "research/v90_challenge/dev_reply_safe.json",
+      "bytes": 17131,
+      "sha256": "9adf7f7f79e74fc77dabd7c800064202691ce069cdffba23b50437701a920efc"
+    },
+    {
+      "path": "research/v90_challenge/dev_steering.json",
+      "bytes": 8584,
+      "sha256": "1091146296814fc59d815139972bdedb2c53595f6a0e73c1f7689a349cbadf6d"
+    },
+    {
+      "path": "research/v90_challenge/guarded_v90/audit.json",
+      "bytes": 3650,
+      "sha256": "00095592403e5eb5b5054f670c73f201c85c173e8b91d9228ca1518870d12bcc"
+    },
+    {
+      "path": "research/v90_challenge/guarded_v90/frozen.json",
+      "bytes": 8629,
+      "sha256": "1bf3b8906e21be85f55b0cfe1156782be858e23f2584eca7976264ae2c814db1"
+    },
+    {
+      "path": "research/v90_challenge/guarded_v90/matches.json",
+      "bytes": 64343,
+      "sha256": "914126d832ea0f4681b5cda63dc7dfc231dfccd2bd46c90c7c4e80a99dcc4573"
+    },
+    {
+      "path": "research/v90_challenge/guarded_v90/replays.zip",
+      "bytes": 1252293,
+      "sha256": "69dfcff919d65aebf8307eb576cffa804ab161a9af4395de2ab363923adbb780",
+      "entries": 161
+    },
+    {
+      "path": "research/v90_challenge/guarded_v90/score.json",
+      "bytes": 424,
+      "sha256": "d79b1ed91ca1659addf703fba316698d41457a3cf0d5389ea7d02afc42a34ab3"
+    },
+    {
+      "path": "research/v90_challenge/guarded_v90/stop.json",
+      "bytes": 438,
+      "sha256": "bfc00411fc870f1a22d048c291144a4490a29b03626c31efcb071661d7f52c57"
+    },
+    {
+      "path": "research/v90_challenge/holdout_v90/frozen.json",
+      "bytes": 8593,
+      "sha256": "8aa6faa18ad0e4616449db7b25db64c6a55dde84902cbf44126f3470ba5ea75a"
+    },
+    {
+      "path": "research/v90_challenge/holdout_v90/matches.json",
+      "bytes": 10398,
+      "sha256": "7ac37bf4f8f0c658742d8d1dd491bb0e572386839a9d87c918429a5e30d733ae"
+    },
+    {
+      "path": "research/v90_challenge/holdout_v90/retirement.json",
+      "bytes": 480,
+      "sha256": "c5643b9e99e9dd5cf3b6be6acd6be7c06cc5b3699d46930adb077615dd7ac9c0"
+    },
+    {
+      "path": "research/v90_challenge/holdout_v90/score.json",
+      "bytes": 421,
+      "sha256": "0d257551a0277d78c2a4be4c61ef3cec21b90c5618ae1f886d3d8788f9f21439"
+    },
+    {
+      "path": "research/v90_challenge/kernel_probe.json",
+      "bytes": 533,
+      "sha256": "0a5b992cfa2445cafec80a750808dca4422a0bfe82041e3bb0d3dffdc570b6eb"
+    },
+    {
+      "path": "research/v90_challenge/matrix_gates.json",
+      "bytes": 11532,
+      "sha256": "5118dee0f4aa26901232a2fee88be64aadce265ff5fe20e365ecb9b493619a84"
+    },
+    {
+      "path": "research/v90_challenge/network_probe.cpp",
+      "bytes": 2009,
+      "sha256": "4d9fb0b2af8d5966e105acae04b8461c49911d08521ad089ef5615546ed9d83d"
+    },
+    {
+      "path": "research/v90_challenge/next_opponent.json",
+      "bytes": 409,
+      "sha256": "2380b898bdf61309d4b0697e89ea83f1c40af8a8dee489811954a503695f10c4"
+    },
+    {
+      "path": "research/v90_challenge/panel.json",
+      "bytes": 8585,
+      "sha256": "d3b1eea8946dde1db71f9d6c36bc87d7d1a395987dd99524eac8fb3c82d795c6"
+    },
+    {
+      "path": "research/v90_challenge/panel_guarded.json",
+      "bytes": 9001,
+      "sha256": "2a0aa9c62221b76d386b22be7526bd6ba1d2d8e37dceef7086129870fff57d32"
+    },
+    {
+      "path": "research/v90_challenge/pilot_maneuver.json",
+      "bytes": 3800,
+      "sha256": "3f562e035228dfa3693e429bb255001402e97ed08f68ebe51e468a5b41919112"
+    },
+    {
+      "path": "research/v90_challenge/pilot_opening.json",
+      "bytes": 4629,
+      "sha256": "c5e970b47991945b0d8f6ef92d80e42630f5979558b73d2eecc1ded50a208d77"
+    },
+    {
+      "path": "research/v90_challenge/pilot_predicted_reply.json",
+      "bytes": 7088,
+      "sha256": "3d0d960c35d9d7eb87c31de7c338d8f7e118ee95f64f15e7e34f0e0d63851975"
+    },
+    {
+      "path": "research/v90_challenge/pilot_prediction_audit.json",
+      "bytes": 6926,
+      "sha256": "8bd6977ffeba34f4366fc8df29808e818e5f1fa6947bd370f3a66beb473f3850"
+    },
+    {
+      "path": "research/v90_challenge/pilot_response.json",
+      "bytes": 8781,
+      "sha256": "c31108e945db1c0bac95e4a91ed71bed9579113bc9b8243d8c7a75eb21eb6fdd"
+    },
+    {
+      "path": "research/v90_challenge/pilot_response_gates.json",
+      "bytes": 10937,
+      "sha256": "58c3bc286c118e2b7a824f8ab0a9fe4f576170e5a430d516383b0ca78a97cff5"
+    },
+    {
+      "path": "research/v90_challenge/resident/bot.in.cpp",
+      "bytes": 1815,
+      "sha256": "af15c03f3acdf49d53de89f35ff7032f32cb2cd8651ff6ef5f18d7ecac5a1f0e"
+    },
+    {
+      "path": "research/v90_challenge/resident/host_windows.go",
+      "bytes": 5922,
+      "sha256": "3981af869d9fd6f0098d5640c7c6580cfb8777ec78765c36ab0bcaaaef10cb22"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/benchmark.json",
+      "bytes": 1382,
+      "sha256": "6bf0c480eb543d0154dc8bb54f053cd5a269660f50ddcb0f8db3c4529ddcb10e"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/bots_parity.json",
+      "bytes": 1362,
+      "sha256": "315e6b6c57118d080692550356dd0b36de20bd8f8f38c964e148e764a67f1643"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/codingame_submission.json",
+      "bytes": 1314,
+      "sha256": "0bf8be3589ce7913b055f7724c212c7cd374a53801ea2c029a153a894fb3bf5e"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/comparison.json",
+      "bytes": 9610,
+      "sha256": "79d69381c78b17d09cd73f8c77713e044efc7cea26121a93fd93b1c252595fd7"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/competition_parity.json",
+      "bytes": 566,
+      "sha256": "835b7eac1aa25ef50afba23743c2339e44a94b285633caef766befd92853a04f"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/direct/audit.json",
+      "bytes": 3703,
+      "sha256": "fda1af9b263dab57039f57e2c26e6a08d68d51c232f7c7e67f121ed43a87d18f"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/direct/frozen.json",
+      "bytes": 3193,
+      "sha256": "8b30acf38b8270109beff450eff1d41b163c02e94a330bd2880a719ec875e5c0"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/direct/matches.json",
+      "bytes": 28130,
+      "sha256": "90341311d243264bc1a5b450489d5a1f1717fb9e98ac708be9805a06afd948ed"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/direct/replays.zip",
+      "bytes": 384295,
+      "sha256": "a3619f38d410129000a06b908c3235a61b409c66b7c007c9afc20dd90b20ab33",
+      "entries": 46
+    },
+    {
+      "path": "research/v90_challenge/resident_results/direct/score.json",
+      "bytes": 419,
+      "sha256": "bd309f71b05d3dbd31608bd09e05d61ff1e1c22c881686c4770818c1bb6f8a7f"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/gain125/audit.json",
+      "bytes": 3702,
+      "sha256": "94f1935a1fc5994733fc659616aca4d46fc6cf063e157e02863a1f0eb52578d1"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/gain125/frozen.json",
+      "bytes": 3193,
+      "sha256": "239b193ab983194378fa3927b823ced60b9443c06acb2bcc4a8cb9634ac5c4c0"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/gain125/matches.json",
+      "bytes": 28447,
+      "sha256": "76364e617a0e9812d366c98e93463d39a42e41321054f50c8fc5308ef2534f44"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/gain125/replays.zip",
+      "bytes": 404605,
+      "sha256": "10b18f2b4a257b44ee21924455b4513b212d95dd7c688a1b72bd34dfd44bc487",
+      "entries": 48
+    },
+    {
+      "path": "research/v90_challenge/resident_results/gain125/score.json",
+      "bytes": 419,
+      "sha256": "77430fca351f73bbabeefd9ed592786183a1f474da3bf2a01ac5cf28ee771e9c"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/native/audit.json",
+      "bytes": 3609,
+      "sha256": "03d7bc74291426777f8d538ee471e254099489749da71fdcd9129b1b1d1c843c"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/native/frozen.json",
+      "bytes": 3193,
+      "sha256": "c18d7634bbb5dc445eea02c4b6506d455367729d5314d51cfa6902c1c8bc5c64"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/native/matches.json",
+      "bytes": 28409,
+      "sha256": "63dc04cb7f78b3f39ff1be280337e701dcfc2dc4f0ae16dcf147382385efc52a"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/native/replays.zip",
+      "bytes": 409853,
+      "sha256": "ad298922014c47702c2471c8c693740d6c328c045db75b9cb5baaff61b9472bc",
+      "entries": 48
+    },
+    {
+      "path": "research/v90_challenge/resident_results/native/score.json",
+      "bytes": 419,
+      "sha256": "15d1a153e1f9a36822d57c0182addd65f714fed03c8f62b12aae2d5eeabd16a6"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/referee_parity.json",
+      "bytes": 8261,
+      "sha256": "06cbb48fab30b92ae5686dc8c5f5d2408d88583dde3c6cad86058b7fe241a28d"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/release.json",
+      "bytes": 2546,
+      "sha256": "9385d3e279b04231cb17a0de88406ebc760353a0743e83b8d8526d33a1698d22"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/study.json",
+      "bytes": 9478,
+      "sha256": "32d57d20289fd90e3598aae70b41246fbcbc57bf79ebde964392af042000c519"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/v90_control/audit.json",
+      "bytes": 3676,
+      "sha256": "bdabbb3dcc8bf4ecdc06ffd886cb455e11f2a0a92ec7ff51ad1e1adfa3c73769"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/v90_control/frozen.json",
+      "bytes": 3193,
+      "sha256": "a1f44bbb014ad0f38864d8f2f069f0a9c65f2bcfc0ea6154814aa20b2fc86fd5"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/v90_control/matches.json",
+      "bytes": 28857,
+      "sha256": "402abaf820e38c38af3d7b58b01dfd6f884d0ecaa0ad3301e099698b5b5cf2ba"
+    },
+    {
+      "path": "research/v90_challenge/resident_results/v90_control/replays.zip",
+      "bytes": 460583,
+      "sha256": "aa7b5fa183d699d0bf212a40c27b5c7bcc082ce0a78b424efd6689277a1cab85",
+      "entries": 50
+    },
+    {
+      "path": "research/v90_challenge/resident_results/v90_control/score.json",
+      "bytes": 419,
+      "sha256": "da016c60a478da5cd0c55b36a69a5e3247032665923a783e55047a286a1742a0"
+    },
+    {
+      "path": "research/v90_challenge/v100_first50/audit.json",
+      "bytes": 3646,
+      "sha256": "2e5d3b01acd0fe8b5d1a5a8ae0e543c686eb0a0a2452187b246957540d4bd78b"
+    },
+    {
+      "path": "research/v90_challenge/v100_first50/frozen.json",
+      "bytes": 3518,
+      "sha256": "f53d625b7af80213395cb18d51164f404951fa00027b29cc98e4703ea74a2915"
+    },
+    {
+      "path": "research/v90_challenge/v100_first50/matches.json",
+      "bytes": 20070,
+      "sha256": "dbd8091ee5b4a2f82977c8ff8270c35ee352b3ac111038a95fdc29e42a02815d"
+    },
+    {
+      "path": "research/v90_challenge/v100_first50/replays.zip",
+      "bytes": 448424,
+      "sha256": "3d9ab22057a8c3e986e7bd62ffc3e0d44cb41dd24a0157355fbac77e08592c8f",
+      "entries": 50
+    },
+    {
+      "path": "research/v90_challenge/v100_first50/score.json",
+      "bytes": 419,
+      "sha256": "6b1d10f4eecf73f30737d59e157cbb1d57870555c3ecff5fa2dd3bf7807caaf8"
+    },
+    {
+      "path": "research/v90_challenge/weight_diagnostics.json",
+      "bytes": 3164,
+      "sha256": "0015f39f51b86f13f81f096321b97a2bbb4aef6d4f37800d9ae34618b25b2801"
+    },
+    {
+      "path": "research/v90_challenge/weight_integrity.json",
+      "bytes": 1786,
+      "sha256": "1827655b4cb829fea60902deda57edf31fd879e053a8aa247f52dcf6e933e996"
+    },
+    {
+      "path": "research/v90_challenge/weight_probe.cpp",
+      "bytes": 2663,
+      "sha256": "dbe32452d6ef242046de92f2f856457dc84ccc4ca7f7a256882122af64ba65c1"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/direct/frozen.json",
+      "bytes": 2838,
+      "sha256": "60b28495cb4f2430647ab2f1e099be5a7ac6bda114aa58eb003904ac5fbae5bd"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/direct/matches.json",
+      "bytes": 8760,
+      "sha256": "6018977d44d48c50113ede03056bbdf86426428c0766416a6cccfdc0d22ed3a3"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/direct/score.json",
+      "bytes": 418,
+      "sha256": "596efa42aa59e65d7de32ac2d820802355a902673a1b7ed1261ed9ae74e0cc87"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/first_turn_smoke_ms.json",
+      "bytes": 112,
+      "sha256": "9ba374d81660f430f1b2ff963bb525379e74adf91b690bb88364792c676974e3"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/gain125/frozen.json",
+      "bytes": 2838,
+      "sha256": "84841e0b3c096488750d3dc83c1611b4a415039b4381adb35cc80fc5329c3621"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/gain125/matches.json",
+      "bytes": 9203,
+      "sha256": "bbf98c6c585e377fafa9160c0d40f0706f300e91b7accb2742a98e0fa57d1cda"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/gain125/score.json",
+      "bytes": 419,
+      "sha256": "4cbe0987b06d891f3cd4d3314e818fb1e2e28a8bbeb6508cc83757eaa9d2229b"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/native/frozen.json",
+      "bytes": 2838,
+      "sha256": "89ba2da123d939e973d7d7ba83a03bde4dfd864b8e7512ac33fefc1c0b685649"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/native/matches.json",
+      "bytes": 8834,
+      "sha256": "70be2073ce37cc238c071e95fe9344b6187275b2c5f9f98c69cf4cd3feebb394"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/native/score.json",
+      "bytes": 419,
+      "sha256": "79a099631fa132ecc6daa6a7292674cef4603846a2f4c537b5564790f2f25023"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/study.json",
+      "bytes": 4126,
+      "sha256": "851c62a227cbb2cfeb4503479e3efff1a7446afc913b88474fe54cc163e1ce17"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/v90_control/frozen.json",
+      "bytes": 2838,
+      "sha256": "04e0377f16b5b19cd5131d4fff443e02ef87319949c74ac24b096470f88b9d02"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/v90_control/matches.json",
+      "bytes": 9041,
+      "sha256": "f042718057c572813884386f78a0584219a3250fbb692012f4bd44e983bd90bb"
+    },
+    {
+      "path": "research/v90_challenge/weight_study_results/v90_control/score.json",
+      "bytes": 418,
+      "sha256": "3cff7e8aae12a71c661c0401e59df1ad66eb6b2126a300521d3c79c53d22a0ca"
+    },
+    {
+      "path": "research/v90_challenge/weights_direct50/audit.json",
+      "bytes": 3642,
+      "sha256": "8f4023976a0fce6de418b0fed72ea351658e6dd9103ad3086b781bb9a5a2a421"
+    },
+    {
+      "path": "research/v90_challenge/weights_direct50/frozen.json",
+      "bytes": 2838,
+      "sha256": "0a387b30c2554787c0515228afe3565086f7271824304ccc34f039db3b3c59c9"
+    },
+    {
+      "path": "research/v90_challenge/weights_direct50/matches.json",
+      "bytes": 17707,
+      "sha256": "630a0d79b631e84c8b9ab40ccf18cd1ff66f0b38ffaf1ab77f341fc556afb9b0"
+    },
+    {
+      "path": "research/v90_challenge/weights_direct50/replays.zip",
+      "bytes": 300814,
+      "sha256": "97c9d502d755122e9a0349722934817f1a038083ac1e49b64c0c9d010945fb7a",
+      "entries": 37
+    },
+    {
+      "path": "research/v90_challenge/weights_direct50/score.json",
+      "bytes": 419,
+      "sha256": "9b3953552518e044990cd16b47b5970a40647a569d8c797c0dd5212db0cdcb32"
+    },
+    {
+      "path": "versions/novapod_joint_response_v100_gain125.cpp",
+      "bytes": 214746,
+      "sha256": "f27f8844ec45151a39d52077741bd89a1764323b052072d2e26647439ba6bc6a"
+    },
+    {
+      "path": "versions/novapod_joint_response_v100_native.cpp",
+      "bytes": 214637,
+      "sha256": "469c9606928c58d4a7a7b8d2b9305c86513d67b69932a273a68dd8518d0b53df"
+    },
+    {
+      "path": "versions/novapod_joint_response_v100_weights.cpp",
+      "bytes": 213849,
+      "sha256": "6ff46758caaa924d4987b71b8d7e5751072c48051cfce9e6908fa8de1b996df0"
+    },
+    {
+      "path": "versions/novapod_submit_v101_candidate.cpp",
+      "bytes": 214746,
+      "sha256": "f27f8844ec45151a39d52077741bd89a1764323b052072d2e26647439ba6bc6a"
+    },
+    {
+      "path": "versions/novapod_v90_joint_response.cpp",
+      "bytes": 214280,
+      "sha256": "7fdb96fa6807694d8e4ceeafed32a8c8289fc93fa06cb76acca97bfc42c7f79a"
+    }
+  ]
+}

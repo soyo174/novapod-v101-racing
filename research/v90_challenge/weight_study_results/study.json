@@ -1,0 +1,239 @@
+{
+  "arms": {
+    "v90_control": {
+      "source": "7fdb96fa6807694d8e4ceeafed32a8c8289fc93fa06cb76acca97bfc42c7f79a",
+      "candidate": "c92df6c368f8d0854521bdf58349c9f3ed7b42ddad07bfd6ee9156aba3bcc208",
+      "target_source": "a3e9d909425559c393a657d9915f71e7d478ce7f0f120637cc7d6932838ef99e",
+      "opponent": "0f6a52368729d67d7ca298c9a2e7be3614b96d39c718be047866c383852ae0f2",
+      "referee": "bf0e2c0a356bf6b141d946abdf25df3df17f513bccc57d598fac11efd8678982"
+    },
+    "direct": {
+      "source": "6ff46758caaa924d4987b71b8d7e5751072c48051cfce9e6908fa8de1b996df0",
+      "candidate": "b4e0cfed96488b6886f12e11ee32719afbe4ad6a83118a4b426503e8b0021ce5",
+      "target_source": "a3e9d909425559c393a657d9915f71e7d478ce7f0f120637cc7d6932838ef99e",
+      "opponent": "0f6a52368729d67d7ca298c9a2e7be3614b96d39c718be047866c383852ae0f2",
+      "referee": "bf0e2c0a356bf6b141d946abdf25df3df17f513bccc57d598fac11efd8678982"
+    },
+    "native": {
+      "source": "469c9606928c58d4a7a7b8d2b9305c86513d67b69932a273a68dd8518d0b53df",
+      "candidate": "787b3d61d6d308dc63565f37143b8e3552cc4f1a2d5cc6a9754bf7ddc8799b37",
+      "target_source": "a3e9d909425559c393a657d9915f71e7d478ce7f0f120637cc7d6932838ef99e",
+      "opponent": "0f6a52368729d67d7ca298c9a2e7be3614b96d39c718be047866c383852ae0f2",
+      "referee": "bf0e2c0a356bf6b141d946abdf25df3df17f513bccc57d598fac11efd8678982"
+    },
+    "gain125": {
+      "source": "f27f8844ec45151a39d52077741bd89a1764323b052072d2e26647439ba6bc6a",
+      "candidate": "33518f12097470d6aa99dc751941267eba6ce708482316061cd4796404f16450",
+      "target_source": "a3e9d909425559c393a657d9915f71e7d478ce7f0f120637cc7d6932838ef99e",
+      "opponent": "0f6a52368729d67d7ca298c9a2e7be3614b96d39c718be047866c383852ae0f2",
+      "referee": "bf0e2c0a356bf6b141d946abdf25df3df17f513bccc57d598fac11efd8678982"
+    }
+  },
+  "per_arm": 50,
+  "fixtures": [
+    [
+      8460476,
+      0
+    ],
+    [
+      8460476,
+      1
+    ],
+    [
+      1649070376,
+      0
+    ],
+    [
+      1649070376,
+      1
+    ],
+    [
+      128512858,
+      0
+    ],
+    [
+      128512858,
+      1
+    ],
+    [
+      1129258585,
+      0
+    ],
+    [
+      1129258585,
+      1
+    ],
+    [
+      1919998038,
+      0
+    ],
+    [
+      1919998038,
+      1
+    ],
+    [
+      936383965,
+      0
+    ],
+    [
+      936383965,
+      1
+    ],
+    [
+      1723290663,
+      0
+    ],
+    [
+      1723290663,
+      1
+    ],
+    [
+      2092580094,
+      0
+    ],
+    [
+      2092580094,
+      1
+    ],
+    [
+      476205338,
+      0
+    ],
+    [
+      476205338,
+      1
+    ],
+    [
+      1191770261,
+      0
+    ],
+    [
+      1191770261,
+      1
+    ],
+    [
+      1253966055,
+      0
+    ],
+    [
+      1253966055,
+      1
+    ],
+    [
+      1377685005,
+      0
+    ],
+    [
+      1377685005,
+      1
+    ],
+    [
+      317205822,
+      0
+    ],
+    [
+      317205822,
+      1
+    ],
+    [
+      1136585872,
+      0
+    ],
+    [
+      1136585872,
+      1
+    ],
+    [
+      1336458180,
+      0
+    ],
+    [
+      1336458180,
+      1
+    ],
+    [
+      419246313,
+      0
+    ],
+    [
+      419246313,
+      1
+    ],
+    [
+      1574417575,
+      0
+    ],
+    [
+      1574417575,
+      1
+    ],
+    [
+      1041636866,
+      0
+    ],
+    [
+      1041636866,
+      1
+    ],
+    [
+      937187192,
+      0
+    ],
+    [
+      937187192,
+      1
+    ],
+    [
+      1448311379,
+      0
+    ],
+    [
+      1448311379,
+      1
+    ],
+    [
+      61988186,
+      0
+    ],
+    [
+      61988186,
+      1
+    ],
+    [
+      2136067577,
+      0
+    ],
+    [
+      2136067577,
+      1
+    ],
+    [
+      656063440,
+      0
+    ],
+    [
+      656063440,
+      1
+    ],
+    [
+      1979044369,
+      0
+    ],
+    [
+      1979044369,
+      1
+    ],
+    [
+      1218713038,
+      0
+    ],
+    [
+      1218713038,
+      1
+    ]
+  ],
+  "workers": 2,
+  "order": "For each fixed seed/seat, rotate the order of the four arms by fixture index.",
+  "scoring": "All fixtures are counted. Program forfeits are not race wins. No selective replays.",
+  "tuning": "Only the final value projection weights, bias and progress skip are scaled by 1.25 in gain125."
+}

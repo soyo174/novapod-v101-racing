@@ -1,0 +1,10 @@
+/bin/
+__pycache__/
+*.py[cod]
+*.exe
+*.dll
+*.tmp
+*.lock
+.env
+*.pem
+*.key

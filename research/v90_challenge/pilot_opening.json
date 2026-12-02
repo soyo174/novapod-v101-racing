@@ -1,0 +1,261 @@
+{
+  "config": {
+    "candidate_sha256": "04babf16f088be98cb61915e3d6f25ff975da17a91cbe475a21d9c62af547148",
+    "referee_sha256": "bf0e2c0a356bf6b141d946abdf25df3df17f513bccc57d598fac11efd8678982",
+    "opponent_sha256": {
+      "v90": "adf31d64cd7f032cd0d9999cd820046eec19fed22c7b4554cede050d5997b02e"
+    },
+    "maps": 4,
+    "workers": 3,
+    "turn_ms": 75,
+    "first_turn_ms": 1000
+  },
+  "seeds": [
+    856007198,
+    1814751441,
+    1597881062,
+    1081002582
+  ],
+  "matches": [
+    {
+      "seed": 856007198,
+      "seat": 0,
+      "won": false,
+      "turns": 144,
+      "end": "referee",
+      "max_turn_ms": [
+        62.45,
+        63.28
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        3,
+        1,
+        3,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        57,
+        55
+      ],
+      "final_passes": [
+        3,
+        1,
+        4,
+        0
+      ],
+      "opponent": "v90"
+    },
+    {
+      "seed": 856007198,
+      "seat": 1,
+      "won": false,
+      "turns": 261,
+      "end": "referee",
+      "max_turn_ms": [
+        63.61,
+        64.32
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        5,
+        5,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        28,
+        29
+      ],
+      "final_passes": [
+        4,
+        12,
+        11,
+        0
+      ],
+      "opponent": "v90"
+    },
+    {
+      "seed": 1814751441,
+      "seat": 0,
+      "won": false,
+      "turns": 317,
+      "end": "referee",
+      "max_turn_ms": [
+        63.3,
+        62.56
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        4,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        27,
+        24
+      ],
+      "final_passes": [
+        4,
+        11,
+        0,
+        12
+      ],
+      "opponent": "v90"
+    },
+    {
+      "seed": 1814751441,
+      "seat": 1,
+      "won": false,
+      "turns": 261,
+      "end": "referee",
+      "max_turn_ms": [
+        62.71,
+        63.19
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        5,
+        1,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        28,
+        31
+      ],
+      "final_passes": [
+        2,
+        12,
+        2,
+        10
+      ],
+      "opponent": "v90"
+    },
+    {
+      "seed": 1597881062,
+      "seat": 0,
+      "won": true,
+      "turns": 164,
+      "end": "referee",
+      "max_turn_ms": [
+        62.57,
+        62.46
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        6,
+        1,
+        6,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        27,
+        28
+      ],
+      "final_passes": [
+        9,
+        1,
+        8,
+        1
+      ],
+      "opponent": "v90"
+    },
+    {
+      "seed": 1597881062,
+      "seat": 1,
+      "won": true,
+      "turns": 176,
+      "end": "referee",
+      "max_turn_ms": [
+        63.53,
+        62.66
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        4,
+        5,
+        2
+      ],
+      "longest_team_idle_by_100": [
+        37,
+        29
+      ],
+      "final_passes": [
+        2,
+        7,
+        9,
+        3
+      ],
+      "opponent": "v90"
+    },
+    {
+      "seed": 1081002582,
+      "seat": 1,
+      "won": false,
+      "turns": 190,
+      "end": "referee",
+      "max_turn_ms": [
+        63.07,
+        62.48
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        8,
+        0,
+        7
+      ],
+      "longest_team_idle_by_100": [
+        22,
+        29
+      ],
+      "final_passes": [
+        2,
+        10,
+        0,
+        7
+      ],
+      "opponent": "v90"
+    },
+    {
+      "seed": 1081002582,
+      "seat": 0,
+      "won": true,
+      "turns": 286,
+      "end": "referee",
+      "max_turn_ms": [
+        63.97,
+        62.55
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        6,
+        1,
+        1,
+        7
+      ],
+      "longest_team_idle_by_100": [
+        44,
+        25
+      ],
+      "final_passes": [
+        18,
+        3,
+        2,
+        16
+      ],
+      "opponent": "v90"
+    }
+  ]
+}

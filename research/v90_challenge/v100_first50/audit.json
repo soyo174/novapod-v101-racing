@@ -1,0 +1,207 @@
+{
+  "phase": "v100_first50",
+  "games": {
+    "played": 50,
+    "planned": 50,
+    "race_wins": 34,
+    "by_seat": [
+      {
+        "race_win": 18,
+        "race_loss": 7,
+        "draw": 0,
+        "candidate_fault": 0,
+        "opponent_fault": 0,
+        "unclassified": 0
+      },
+      {
+        "race_win": 16,
+        "race_loss": 9,
+        "draw": 0,
+        "candidate_fault": 0,
+        "opponent_fault": 0,
+        "unclassified": 0
+      }
+    ],
+    "complete": true,
+    "passed": false
+  },
+  "endings": {
+    "loss_finish": 15,
+    "loss_turn_limit": 1,
+    "win_checkpoint_timeout": 13,
+    "win_finish": 20,
+    "win_turn_limit": 1
+  },
+  "maps_by_number_of_race_wins": {
+    "0": 3,
+    "1": 10,
+    "2": 12
+  },
+  "family_games": {
+    "0": {
+      "wins": 2,
+      "played": 2
+    },
+    "1": {
+      "wins": 5,
+      "played": 6
+    },
+    "2": {
+      "wins": 1,
+      "played": 2
+    },
+    "3": {
+      "wins": 2,
+      "played": 2
+    },
+    "4": {
+      "wins": 7,
+      "played": 8
+    },
+    "5": {
+      "wins": 1,
+      "played": 4
+    },
+    "6": {
+      "wins": 2,
+      "played": 2
+    },
+    "7": {
+      "wins": 0,
+      "played": 2
+    },
+    "8": {
+      "wins": 2,
+      "played": 4
+    },
+    "9": {
+      "wins": 3,
+      "played": 4
+    },
+    "10": {
+      "wins": 5,
+      "played": 6
+    },
+    "11": {
+      "wins": 4,
+      "played": 6
+    },
+    "12": {
+      "wins": 0,
+      "played": 2
+    }
+  },
+  "unpaired_fixtures": [],
+  "excluded_development_families": {
+    "families": [
+      3,
+      7,
+      10
+    ],
+    "wins": 7,
+    "played": 10
+  },
+  "stratified_paired_bootstrap_95": [
+    0.6,
+    0.76
+  ],
+  "four_pod_replays_verified": 50,
+  "race_turns_verified": 15717,
+  "observed_commands_after_opening": {
+    "candidate": {
+      "pod_commands": 31334,
+      "origin_full_thrust": 0,
+      "half_thrust": 577,
+      "intermediate_or_other_heading": 1047,
+      "turning_boost_or_shield": 186,
+      "outside_v90_menu": 1802,
+      "team_turns": 15667,
+      "team_turns_outside_v90_menu": 1800
+    },
+    "opponent": {
+      "pod_commands": 31334,
+      "origin_full_thrust": 30,
+      "half_thrust": 0,
+      "intermediate_or_other_heading": 0,
+      "turning_boost_or_shield": 0,
+      "outside_v90_menu": 0,
+      "team_turns": 15667,
+      "team_turns_outside_v90_menu": 0
+    }
+  },
+  "max_observed_successful_turn_ms": {
+    "candidate": 72.22,
+    "opponent": 60.55
+  },
+  "gate_lead_turns": {
+    "1": {
+      "both_reached": 50,
+      "median": -1.5
+    },
+    "2": {
+      "both_reached": 50,
+      "median": 1.0
+    },
+    "3": {
+      "both_reached": 49,
+      "median": 5
+    },
+    "4": {
+      "both_reached": 49,
+      "median": 10
+    },
+    "5": {
+      "both_reached": 47,
+      "median": 11
+    },
+    "6": {
+      "both_reached": 45,
+      "median": 9
+    },
+    "7": {
+      "both_reached": 42,
+      "median": 12.5
+    },
+    "8": {
+      "both_reached": 39,
+      "median": 15
+    },
+    "9": {
+      "both_reached": 32,
+      "median": 25.0
+    },
+    "10": {
+      "both_reached": 27,
+      "median": 13
+    },
+    "11": {
+      "both_reached": 21,
+      "median": 9
+    },
+    "12": {
+      "both_reached": 13,
+      "median": 5
+    },
+    "13": {
+      "both_reached": 10,
+      "median": 11.5
+    },
+    "14": {
+      "both_reached": 7,
+      "median": 14
+    },
+    "15": {
+      "both_reached": 4,
+      "median": -10.5
+    },
+    "16": {
+      "both_reached": 3,
+      "median": -3
+    },
+    "17": {
+      "both_reached": 2,
+      "median": 5.5
+    }
+  },
+  "replay_zip_sha256": "3d9ab22057a8c3e986e7bd62ffc3e0d44cb41dd24a0157355fbac77e08592c8f"
+}

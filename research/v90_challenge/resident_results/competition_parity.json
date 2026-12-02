@@ -1,0 +1,28 @@
+{
+  "arms": {
+    "v90_control": {
+      "games": 28,
+      "turns": 8873,
+      "public_snapshots": 17746
+    },
+    "direct": {
+      "games": 24,
+      "turns": 6817,
+      "public_snapshots": 13634
+    },
+    "native": {
+      "games": 28,
+      "turns": 7979,
+      "public_snapshots": 15958
+    },
+    "gain125": {
+      "games": 26,
+      "turns": 7347,
+      "public_snapshots": 14694
+    }
+  },
+  "reference_referee_sha256": "bf0e2c0a356bf6b141d946abdf25df3df17f513bccc57d598fac11efd8678982",
+  "games": 106,
+  "turns": 31016,
+  "public_snapshots": 62032
+}

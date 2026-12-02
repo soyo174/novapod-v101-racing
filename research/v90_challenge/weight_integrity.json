@@ -1,0 +1,72 @@
+{
+  "positions": 13606,
+  "outputs": 448998,
+  "native_identical_to_donor": true,
+  "native_output_sha256": "832b85b29978386f4c83d40e88e5f4fe64a95c7d4bcbe077265ddfa75b81937d",
+  "adjusted_policies_bitwise_identical": true,
+  "adjusted_weights": 34,
+  "adjusted_nonvalue_bytes_identical": true,
+  "adjusted_value_projection_max_abs_error": 1.362607300325891e-07,
+  "native_calibration_by_gain": {
+    "0.75": {
+      "selection": {
+        "log_loss": 0.44499417294316385,
+        "brier": 0.1405959866948196,
+        "games": 40
+      },
+      "validation": {
+        "log_loss": 0.44725097044730316,
+        "brier": 0.14140557662924688,
+        "games": 38
+      }
+    },
+    "0.9": {
+      "selection": {
+        "log_loss": 0.42193509853598277,
+        "brier": 0.13302307147471049,
+        "games": 40
+      },
+      "validation": {
+        "log_loss": 0.42341321755199285,
+        "brier": 0.13355594429139453,
+        "games": 38
+      }
+    },
+    "1.0": {
+      "selection": {
+        "log_loss": 0.40938556303479423,
+        "brier": 0.12911106989966628,
+        "games": 40
+      },
+      "validation": {
+        "log_loss": 0.4102457486054747,
+        "brier": 0.1294794134254031,
+        "games": 38
+      }
+    },
+    "1.1": {
+      "selection": {
+        "log_loss": 0.39871342087147343,
+        "brier": 0.1258951991745742,
+        "games": 40
+      },
+      "validation": {
+        "log_loss": 0.398901521375041,
+        "brier": 0.12612245657661458,
+        "games": 38
+      }
+    },
+    "1.25": {
+      "selection": {
+        "log_loss": 0.38565447921603535,
+        "brier": 0.12208944559779915,
+        "games": 40
+      },
+      "validation": {
+        "log_loss": 0.3847681532844575,
+        "brier": 0.12215076324128141,
+        "games": 38
+      }
+    }
+  }
+}

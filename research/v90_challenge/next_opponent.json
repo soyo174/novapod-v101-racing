@@ -1,0 +1,7 @@
+{
+  "file": "novapod_submit_v100_c055_safe.cpp",
+  "source_sha256": "a3e9d909425559c393a657d9915f71e7d478ce7f0f120637cc7d6932838ef99e",
+  "bytes": 227615,
+  "start_after": "A frozen candidate passes the preregistered V90 holdout",
+  "matchup": "The exact V90-qualified candidate versus the supplied V100, same 100 seeds and two seats, 1000/75 ms. Report full record, separate race wins and program faults."
+}

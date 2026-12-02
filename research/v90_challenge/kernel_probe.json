@@ -1,0 +1,26 @@
+{
+  "old": {
+    "samples": 1366,
+    "sha256": "f1964c1fdfdb507849bcdae84e4314454a8ff7727ba1a58ac7eb0761ef85d094",
+    "us": [
+      6.18448,
+      5.74085
+    ]
+  },
+  "exact": {
+    "samples": 1366,
+    "sha256": "f1964c1fdfdb507849bcdae84e4314454a8ff7727ba1a58ac7eb0761ef85d094",
+    "us": [
+      6.53441,
+      7.66471
+    ]
+  },
+  "portable": {
+    "samples": 1366,
+    "sha256": "f1964c1fdfdb507849bcdae84e4314454a8ff7727ba1a58ac7eb0761ef85d094",
+    "us": [
+      5.5776,
+      5.45754
+    ]
+  }
+}

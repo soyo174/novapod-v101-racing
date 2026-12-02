@@ -1,0 +1,70 @@
+{
+  "seeds": 25,
+  "fixtures": 50,
+  "candidate": "c92df6c368f8d0854521bdf58349c9f3ed7b42ddad07bfd6ee9156aba3bcc208",
+  "source": "7fdb96fa6807694d8e4ceeafed32a8c8289fc93fa06cb76acca97bfc42c7f79a",
+  "referee": "bf0e2c0a356bf6b141d946abdf25df3df17f513bccc57d598fac11efd8678982",
+  "panel": "2a0aa9c62221b76d386b22be7526bd6ba1d2d8e37dceef7086129870fff57d32",
+  "v90_at_stop": {
+    "played": 161,
+    "planned": 200,
+    "race_wins": 144,
+    "by_seat": [
+      {
+        "race_win": 76,
+        "race_loss": 5,
+        "draw": 0,
+        "candidate_fault": 0,
+        "opponent_fault": 0,
+        "unclassified": 0
+      },
+      {
+        "race_win": 68,
+        "race_loss": 12,
+        "draw": 0,
+        "candidate_fault": 0,
+        "opponent_fault": 0,
+        "unclassified": 0
+      }
+    ],
+    "complete": false,
+    "passed": false
+  },
+  "v90_wins_same_fixtures": 42,
+  "v100": {
+    "played": 50,
+    "planned": 50,
+    "race_wins": 34,
+    "by_seat": [
+      {
+        "race_win": 18,
+        "race_loss": 7,
+        "draw": 0,
+        "candidate_fault": 0,
+        "opponent_fault": 0,
+        "unclassified": 0
+      },
+      {
+        "race_win": 16,
+        "race_loss": 9,
+        "draw": 0,
+        "candidate_fault": 0,
+        "opponent_fault": 0,
+        "unclassified": 0
+      }
+    ],
+    "complete": true,
+    "passed": false
+  },
+  "fixture_wins": {
+    "both": 30,
+    "v90_only": 12,
+    "v100_only": 4,
+    "neither": 4
+  },
+  "v100_minus_v90_win_rate": -0.16,
+  "map_paired_stratified_delta_95": [
+    -0.24,
+    -0.08
+  ]
+}
