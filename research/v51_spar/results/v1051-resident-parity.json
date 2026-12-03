@@ -1,0 +1,33 @@
+{
+  "source": "e1426e9334f269832d49500f18adb9ede30b85d506941cbe2602c43b2116115e",
+  "module": "m3559aff1b9944cdebd1b7275e217a71111eb13d10316bd822f30c73456da15cb",
+  "reference": "3f144bfccd16f6940976953ef067a7516b1016d111bbee0a71acdb8cce662af9",
+  "fixture_clock": true,
+  "commands": 960,
+  "games": [
+    {
+      "game": "1255119715-0",
+      "seat": 0,
+      "turns": 120,
+      "pod_commands": 240
+    },
+    {
+      "game": "1255119715-1",
+      "seat": 1,
+      "turns": 120,
+      "pod_commands": 240
+    },
+    {
+      "game": "1386000539-0",
+      "seat": 0,
+      "turns": 120,
+      "pod_commands": 240
+    },
+    {
+      "game": "1386000539-1",
+      "seat": 1,
+      "turns": 120,
+      "pod_commands": 240
+    }
+  ]
+}

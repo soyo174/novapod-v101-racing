@@ -1,0 +1,776 @@
+{
+  "score": {
+    "planned_games": 24,
+    "games": 24,
+    "genuine_wins": 9,
+    "by_seat": [
+      {
+        "games": 12,
+        "wins": 7
+      },
+      {
+        "games": 12,
+        "wins": 2
+      }
+    ],
+    "own_timeouts": 2,
+    "opponent_timeouts": 1,
+    "complete_pairs": 12,
+    "map_wins_histogram": {
+      "1": 7,
+      "0": 4,
+      "2": 1
+    },
+    "local_game_maxima_ms": {
+      "games": 21,
+      "median": 63.13,
+      "p95": 64.46,
+      "worst": 65.82
+    },
+    "paired_map_bootstrap_95": [
+      0.2083,
+      0.5417
+    ]
+  },
+  "manifest": {
+    "plan": [
+      {
+        "seed": 766772211,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 341066050,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 640700590,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 880944183,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 846804729,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 529565540,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 1386000539,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 1236923375,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 2145483352,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 1255119715,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 543802613,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 506475970,
+        "rate_permille": 1000,
+        "tier": "native"
+      }
+    ],
+    "mode": "native",
+    "candidate": {
+      "module": "m2e9aa1f1b66371b0cc209faa89a2e453f239a8fe31596e25c4a28909ea677175",
+      "source": "e494dfb1e5fd373367717968df011c60601050861336f3a14449a03552c24174",
+      "expanded": "e494dfb1e5fd373367717968df011c60601050861336f3a14449a03552c24174",
+      "mode": "native",
+      "profile": null
+    },
+    "opponent": {
+      "module": "m9f6310c946e43aa77d460fc5ff6bc9b4ed7c74fb559d4c625414d4a1ed98dcfa",
+      "source": "e1426e9334f269832d49500f18adb9ede30b85d506941cbe2602c43b2116115e",
+      "expanded": "e1426e9334f269832d49500f18adb9ede30b85d506941cbe2602c43b2116115e",
+      "mode": "native",
+      "profile": null
+    },
+    "worker": {
+      "worker": "56b71eaf2a66ea2205afbf8b221c1184160c856ab3e2ac1c30f380ff3c49062b",
+      "referee": "d044be3891d32abe77bfe0b15126947d02a80b27858209e088c14f4883c68786",
+      "go": "go version go1.27.4 windows/amd64"
+    },
+    "parallel_seats": false
+  },
+  "matches": [
+    {
+      "seed": 766772211,
+      "seat": 0,
+      "race_win": false,
+      "end": "timeout",
+      "reason": "timeout",
+      "turns": 309,
+      "offending_seats": [
+        0
+      ],
+      "state_sha256": "845e1cf3f16f4ed5c3c4dab0d01f135b17cbadc35101cc55b803204242f68073",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        699.9912,
+        700.067
+      ],
+      "max_turn_ms": [
+        83.2676,
+        68.0135
+      ],
+      "wall_ms": 40074.4807,
+      "final_passes": [
+        12,
+        0,
+        1,
+        13
+      ]
+    },
+    {
+      "seed": 766772211,
+      "seat": 1,
+      "race_win": true,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 342,
+      "offending_seats": [],
+      "state_sha256": "6ad6c40e67f38c57185f7408c90ec1f634c7e10ec3a1a09f5c3f552c0b932295",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.1108,
+        700.2801
+      ],
+      "max_turn_ms": [
+        62.9617,
+        63.3616
+      ],
+      "wall_ms": 39123.7227,
+      "final_passes": [
+        14,
+        2,
+        2,
+        15
+      ]
+    },
+    {
+      "seed": 341066050,
+      "seat": 0,
+      "race_win": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 147,
+      "offending_seats": [],
+      "state_sha256": "8361d85cfdf16a5f98c6a9d441fe92b75b4aaedf1b47281f61e3142194e71987",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.2576,
+        699.8837
+      ],
+      "max_turn_ms": [
+        62.6728,
+        63.0221
+      ],
+      "wall_ms": 17065.6604,
+      "final_passes": [
+        7,
+        3,
+        12,
+        3
+      ]
+    },
+    {
+      "seed": 341066050,
+      "seat": 1,
+      "race_win": false,
+      "end": "referee",
+      "reason": "checkpoint_timeout",
+      "turns": 238,
+      "offending_seats": [],
+      "state_sha256": "9c5d0112283c1477e4da1984a46603552be20a2a39be0cb6b34e56bfdbc55faa",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        699.7668,
+        700.1282
+      ],
+      "max_turn_ms": [
+        70.637,
+        64.4558
+      ],
+      "wall_ms": 26229.7126,
+      "final_passes": [
+        7,
+        3,
+        2,
+        6
+      ]
+    },
+    {
+      "seed": 640700590,
+      "seat": 0,
+      "race_win": false,
+      "end": "timeout",
+      "reason": "timeout",
+      "turns": 17,
+      "offending_seats": [
+        0
+      ],
+      "state_sha256": "86461a94fd59ddea875da5eb5ec7519ef5e78de72311405203c20fe4503d433c",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.3706,
+        700.62
+      ],
+      "max_turn_ms": [
+        76.3826,
+        66.1015
+      ],
+      "wall_ms": 3367.7993,
+      "final_passes": [
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "seed": 640700590,
+      "seat": 1,
+      "race_win": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 395,
+      "offending_seats": [],
+      "state_sha256": "03f5c6ae4178e884f6170399aa54db3eb9badaf2a3f882ddfd9e0239d3dbf4bd",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.6194,
+        699.8339
+      ],
+      "max_turn_ms": [
+        62.9706,
+        65.8212
+      ],
+      "wall_ms": 37992.889,
+      "final_passes": [
+        15,
+        4,
+        1,
+        11
+      ]
+    },
+    {
+      "seed": 880944183,
+      "seat": 0,
+      "race_win": true,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 465,
+      "offending_seats": [],
+      "state_sha256": "2adbb5aa41f2a20fb135692a5463a9312675267b1e8bea0c1940cdf2aacd332f",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.1411,
+        700.1581
+      ],
+      "max_turn_ms": [
+        63.2441,
+        63.0964
+      ],
+      "wall_ms": 51200.1889,
+      "final_passes": [
+        4,
+        18,
+        3,
+        16
+      ]
+    },
+    {
+      "seed": 880944183,
+      "seat": 1,
+      "race_win": false,
+      "end": "referee",
+      "reason": "checkpoint_timeout",
+      "turns": 344,
+      "offending_seats": [],
+      "state_sha256": "91bec63316037c04ac2651be4502d06cede3f73b27ef4ed21fc3e6526c129155",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.3621,
+        699.8298
+      ],
+      "max_turn_ms": [
+        62.9692,
+        63.2912
+      ],
+      "wall_ms": 37888.7096,
+      "final_passes": [
+        13,
+        2,
+        1,
+        11
+      ]
+    },
+    {
+      "seed": 846804729,
+      "seat": 0,
+      "race_win": true,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 130,
+      "offending_seats": [],
+      "state_sha256": "3fdb5640cf4b32808b4b258996583af6e142c88e771564de4603e63528b753a2",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        699.5745,
+        700.074
+      ],
+      "max_turn_ms": [
+        64.3449,
+        63.117
+      ],
+      "wall_ms": 15400.3299,
+      "final_passes": [
+        9,
+        2,
+        1,
+        7
+      ]
+    },
+    {
+      "seed": 846804729,
+      "seat": 1,
+      "race_win": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 185,
+      "offending_seats": [],
+      "state_sha256": "557b4e8831eda247986b7803f6d332c97048fbc7dbbab7545a615e367ec0475f",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        699.3366,
+        700.4301
+      ],
+      "max_turn_ms": [
+        63.2819,
+        62.8191
+      ],
+      "wall_ms": 21475.2606,
+      "final_passes": [
+        9,
+        5,
+        7,
+        2
+      ]
+    },
+    {
+      "seed": 529565540,
+      "seat": 0,
+      "race_win": true,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 239,
+      "offending_seats": [],
+      "state_sha256": "8014b5c15a22f57a3a1895df2748e0bd4e0a5dcc851902152346f1468e6a6feb",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.0884,
+        698.9092
+      ],
+      "max_turn_ms": [
+        62.9696,
+        70.3544
+      ],
+      "wall_ms": 27498.4018,
+      "final_passes": [
+        1,
+        12,
+        1,
+        11
+      ]
+    },
+    {
+      "seed": 529565540,
+      "seat": 1,
+      "race_win": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 276,
+      "offending_seats": [],
+      "state_sha256": "12c797d9fd8547a42830a7a37aef0c19c427d37efcf3544a42d8e01af5525163",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.2443,
+        700.256
+      ],
+      "max_turn_ms": [
+        62.9223,
+        62.7264
+      ],
+      "wall_ms": 31309.8874,
+      "final_passes": [
+        12,
+        2,
+        2,
+        11
+      ]
+    },
+    {
+      "seed": 1386000539,
+      "seat": 0,
+      "race_win": true,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 186,
+      "offending_seats": [],
+      "state_sha256": "ebaba6e28af6ad29988e2aa186b804463b730f513edd13e2233ed07d43f3eb76",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        699.8802,
+        699.7171
+      ],
+      "max_turn_ms": [
+        63.132,
+        66.1256
+      ],
+      "wall_ms": 21169.5707,
+      "final_passes": [
+        3,
+        9,
+        1,
+        7
+      ]
+    },
+    {
+      "seed": 1386000539,
+      "seat": 1,
+      "race_win": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 174,
+      "offending_seats": [],
+      "state_sha256": "9c19f525656d0caee51755ba6816ecd45ca9ae7ea90832ceee12e933bb01d6fe",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.2094,
+        699.2596
+      ],
+      "max_turn_ms": [
+        63.0208,
+        63.041
+      ],
+      "wall_ms": 19334.103,
+      "final_passes": [
+        0,
+        9,
+        2,
+        5
+      ]
+    },
+    {
+      "seed": 1236923375,
+      "seat": 0,
+      "race_win": true,
+      "end": "referee",
+      "reason": "checkpoint_timeout",
+      "turns": 387,
+      "offending_seats": [],
+      "state_sha256": "cd15797cb08315f785f0f59433d48f1230b1eda124292bf823186ba9e9c503ab",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        699.9601,
+        700.2472
+      ],
+      "max_turn_ms": [
+        62.8782,
+        63.1824
+      ],
+      "wall_ms": 43268.7745,
+      "final_passes": [
+        4,
+        17,
+        15,
+        3
+      ]
+    },
+    {
+      "seed": 1236923375,
+      "seat": 1,
+      "race_win": false,
+      "end": "timeout",
+      "reason": "timeout",
+      "turns": 205,
+      "offending_seats": [
+        0
+      ],
+      "state_sha256": "f28ba7cfe7d34786935b9524d4bfefdaa9d3c7a70c28776b46103eb1fc473249",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.0772,
+        700.1527
+      ],
+      "max_turn_ms": [
+        93.0656,
+        66.1976
+      ],
+      "wall_ms": 24057.0236,
+      "final_passes": [
+        12,
+        0,
+        11,
+        2
+      ]
+    },
+    {
+      "seed": 2145483352,
+      "seat": 0,
+      "race_win": true,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 423,
+      "offending_seats": [],
+      "state_sha256": "50fba2eec86de9a22cfb7ac301b8b65d863eda9d7c4b23e67b8a67f321de4d0d",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.1136,
+        699.9016
+      ],
+      "max_turn_ms": [
+        63.1845,
+        63.2147
+      ],
+      "wall_ms": 47493.7085,
+      "final_passes": [
+        3,
+        18,
+        3,
+        17
+      ]
+    },
+    {
+      "seed": 2145483352,
+      "seat": 1,
+      "race_win": true,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 352,
+      "offending_seats": [],
+      "state_sha256": "7508ddd99780990b62ebb327520d4bf865073efc50bfbb0fe83e49cc7813614d",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        700.3571,
+        698.8754
+      ],
+      "max_turn_ms": [
+        63.3321,
+        63.1297
+      ],
+      "wall_ms": 39014.2296,
+      "final_passes": [
+        1,
+        12,
+        18,
+        1
+      ]
+    },
+    {
+      "seed": 1255119715,
+      "seat": 0,
+      "race_win": false,
+      "end": "referee",
+      "reason": "turn_limit",
+      "turns": 500,
+      "offending_seats": [],
+      "state_sha256": "5cfa39a102eb539ee2aebe5c59d7c17d6789f8ccaad89bb8cf5b3af0383273f4",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        699.8382,
+        699.5513
+      ],
+      "max_turn_ms": [
+        63.4254,
+        67.5387
+      ],
+      "wall_ms": 56986.3097,
+      "final_passes": [
+        8,
+        6,
+        9,
+        10
+      ]
+    },
+    {
+      "seed": 1255119715,
+      "seat": 1,
+      "race_win": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 373,
+      "offending_seats": [],
+      "state_sha256": "06d4c1a543a17aa84611e1a5782f25dbb12efb4b286abf37f1eb4645a5fa8429",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        647.2308,
+        648.0182
+      ],
+      "max_turn_ms": [
+        63.1843,
+        63.0714
+      ],
+      "wall_ms": 38685.074,
+      "final_passes": [
+        3,
+        15,
+        3,
+        12
+      ]
+    },
+    {
+      "seed": 543802613,
+      "seat": 0,
+      "race_win": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 218,
+      "offending_seats": [],
+      "state_sha256": "061b33697f9f5a8faee15b0b568ce361fe85b3b80f922dce568f213d0fd6766c",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        575.9356,
+        612.5041
+      ],
+      "max_turn_ms": [
+        62.9207,
+        63.347
+      ],
+      "wall_ms": 23480.4069,
+      "final_passes": [
+        1,
+        11,
+        12,
+        0
+      ]
+    },
+    {
+      "seed": 543802613,
+      "seat": 1,
+      "race_win": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 188,
+      "offending_seats": [],
+      "state_sha256": "aec706fcc525f04f9568827cec0a68edf18fb8d1dd6645cc5bfd4031161039bb",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        690.417,
+        700.353
+      ],
+      "max_turn_ms": [
+        63.0113,
+        62.9804
+      ],
+      "wall_ms": 21719.4976,
+      "final_passes": [
+        2,
+        12,
+        0,
+        10
+      ]
+    },
+    {
+      "seed": 506475970,
+      "seat": 0,
+      "race_win": true,
+      "end": "referee",
+      "reason": "turn_limit",
+      "turns": 500,
+      "offending_seats": [],
+      "state_sha256": "a05f9ed8f1aed5cef13e441445a7824979594e3e4c13ecb580513b054dd9210d",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        699.814,
+        699.3461
+      ],
+      "max_turn_ms": [
+        63.2975,
+        62.9602
+      ],
+      "wall_ms": 55501.8814,
+      "final_passes": [
+        14,
+        9,
+        7,
+        4
+      ]
+    },
+    {
+      "seed": 506475970,
+      "seat": 1,
+      "race_win": false,
+      "end": "referee",
+      "reason": "checkpoint_timeout",
+      "turns": 432,
+      "offending_seats": [],
+      "state_sha256": "14966fa5dcc113e6f95f8352f890ba4a3b55a3d302768e68458a5a88554e3760",
+      "tier": "native",
+      "rate_permille": 1000,
+      "first_ms": [
+        699.7112,
+        700.7348
+      ],
+      "max_turn_ms": [
+        63.3103,
+        63.1522
+      ],
+      "wall_ms": 47460.7917,
+      "final_passes": [
+        2,
+        16,
+        1,
+        13
+      ]
+    }
+  ]
+}

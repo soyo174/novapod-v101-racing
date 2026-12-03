@@ -1,0 +1,91 @@
+{
+  "source_path": "versions/novapod_v106_emitted_candidate.cpp",
+  "source_sha256": "7a98037e340ae41f9715fd8b8dbd96cd681fb539ed385d313c17ae03633ed57a",
+  "utf16_units": 99478,
+  "expanded_sha256": "7f22950f3047f48f404d41bbf2d187ea88965659f12349925dd577f8d3fcecc1",
+  "duel_sources": {
+    "0": "51b32151bf130de38a26f6565fb0861264b09724a5f5a53983b2d55ab19617f5",
+    "1": "1fe491a9ad67751b942155d41f02974880c1685531ec57c14ea7011187e1b6e7"
+  },
+  "matched_pod_commands": 2880,
+  "fixtures": {
+    "1639310963-0": [
+      {
+        "seat": 0,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "750182bdfe03436d11d19e1be9faedb8d5dbf3ee421dd0c0ec08f0944a80932b"
+      },
+      {
+        "seat": 0,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "b604d2f889397bd4b463f95d57efe49c22c020635243855ba32fed6d68e2f31f"
+      },
+      {
+        "seat": 1,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "e9d3f4b75efb30610cf800551c7bcfe42a4732c0dd90f3d6d398e325adbc0c3f"
+      },
+      {
+        "seat": 1,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "f039e6ee03297edee93274f87d21e8ccd7aba47e16d66bbeead95082208332f5"
+      }
+    ],
+    "1930347287-0": [
+      {
+        "seat": 0,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "496947e3f3713662e6f1f5efb167fce786efd806b50f7aa0ab1a455cc26f21da"
+      },
+      {
+        "seat": 0,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "61af21f1a92d998da351aa7d6523f58c663216540d1d24dacfef25930ce4d421"
+      },
+      {
+        "seat": 1,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "64ba69725b4f03abd5ab46310addd4271d07ef724c742734b32b179ed76ebe8e"
+      },
+      {
+        "seat": 1,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "54219aba14ceb6982f9d7fecacb01749e346e1a451c5a29ae6f691e34b81d2c0"
+      }
+    ],
+    "1930347287-1": [
+      {
+        "seat": 0,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "4d018dee6ff16400b5fd290f28ce59937232e882900692b41ce41fe72e49f77a"
+      },
+      {
+        "seat": 0,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "51418e3e1d126689a7c9b06fd594bbffac1ea66f3659bc93dbaf737d92cca59c"
+      },
+      {
+        "seat": 1,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "7ed83520b731575a597ac8ad5af214a36179b9559945c3dc9c63d3af7ba844ba"
+      },
+      {
+        "seat": 1,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "206541d2aedaad16d497299351deefcd94870b80411f73199017b15ad53600ae"
+      }
+    ]
+  }
+}

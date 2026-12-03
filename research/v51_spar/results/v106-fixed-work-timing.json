@@ -1,0 +1,236 @@
+{
+  "fixed_target_rate": 1050,
+  "variants": {
+    "baseline": {
+      "934422777": {
+        "rounds": 4,
+        "regular_samples": 52,
+        "over_75ms": 4,
+        "wall_ms": {
+          "median": 60.038,
+          "p95": 77.652,
+          "maximum": 93.547
+        },
+        "thread_cycles_million": {
+          "median": 193.368,
+          "p95": 205.138,
+          "maximum": 223.967
+        },
+        "opening_wall_ms": {
+          "median": 807.322,
+          "p95": 808.043,
+          "maximum": 815.012
+        },
+        "last_turn_wall_ms": [
+          59.552,
+          77.652,
+          60.206,
+          52.005
+        ]
+      },
+      "934421295": {
+        "rounds": 4,
+        "regular_samples": 708,
+        "over_75ms": 32,
+        "wall_ms": {
+          "median": 58.778,
+          "p95": 72.152,
+          "maximum": 168.757
+        },
+        "thread_cycles_million": {
+          "median": 187.342,
+          "p95": 199.595,
+          "maximum": 231.035
+        },
+        "opening_wall_ms": {
+          "median": 799.903,
+          "p95": 806.36,
+          "maximum": 818.868
+        },
+        "last_turn_wall_ms": [
+          57.274,
+          59.465,
+          56.382,
+          85.352
+        ]
+      }
+    },
+    "journal": {
+      "934422777": {
+        "rounds": 4,
+        "regular_samples": 52,
+        "over_75ms": 1,
+        "wall_ms": {
+          "median": 58.989,
+          "p95": 63.674,
+          "maximum": 76.98
+        },
+        "thread_cycles_million": {
+          "median": 191.947,
+          "p95": 204.665,
+          "maximum": 216.536
+        },
+        "opening_wall_ms": {
+          "median": 768.123,
+          "p95": 779.588,
+          "maximum": 792.717
+        },
+        "last_turn_wall_ms": [
+          45.983,
+          61.231,
+          60.07,
+          52.87
+        ]
+      },
+      "934421295": {
+        "rounds": 4,
+        "regular_samples": 708,
+        "over_75ms": 13,
+        "wall_ms": {
+          "median": 59.398,
+          "p95": 69.316,
+          "maximum": 477.224
+        },
+        "thread_cycles_million": {
+          "median": 191.503,
+          "p95": 207.59,
+          "maximum": 230.121
+        },
+        "opening_wall_ms": {
+          "median": 767.463,
+          "p95": 778.937,
+          "maximum": 781.314
+        },
+        "last_turn_wall_ms": [
+          59.108,
+          55.493,
+          68.759,
+          60.875
+        ]
+      }
+    },
+    "compact_math": {
+      "934422777": {
+        "rounds": 4,
+        "regular_samples": 52,
+        "over_75ms": 0,
+        "wall_ms": {
+          "median": 60.553,
+          "p95": 68.341,
+          "maximum": 74.782
+        },
+        "thread_cycles_million": {
+          "median": 194.772,
+          "p95": 221.329,
+          "maximum": 244.534
+        },
+        "opening_wall_ms": {
+          "median": 836.929,
+          "p95": 875.548,
+          "maximum": 883.71
+        },
+        "last_turn_wall_ms": [
+          59.903,
+          53.239,
+          65.132,
+          57.761
+        ]
+      },
+      "934421295": {
+        "rounds": 4,
+        "regular_samples": 708,
+        "over_75ms": 16,
+        "wall_ms": {
+          "median": 59.816,
+          "p95": 70.331,
+          "maximum": 107.548
+        },
+        "thread_cycles_million": {
+          "median": 192.422,
+          "p95": 219.528,
+          "maximum": 255.674
+        },
+        "opening_wall_ms": {
+          "median": 822.525,
+          "p95": 843.281,
+          "maximum": 896.497
+        },
+        "last_turn_wall_ms": [
+          68.851,
+          60.0,
+          57.164,
+          55.106
+        ]
+      }
+    },
+    "zeros_math": {
+      "934422777": {
+        "rounds": 4,
+        "regular_samples": 52,
+        "over_75ms": 5,
+        "wall_ms": {
+          "median": 62.16,
+          "p95": 77.687,
+          "maximum": 118.173
+        },
+        "thread_cycles_million": {
+          "median": 196.115,
+          "p95": 216.413,
+          "maximum": 230.504
+        },
+        "opening_wall_ms": {
+          "median": 818.017,
+          "p95": 821.641,
+          "maximum": 853.777
+        },
+        "last_turn_wall_ms": [
+          59.204,
+          97.389,
+          45.748,
+          59.199
+        ]
+      },
+      "934421295": {
+        "rounds": 4,
+        "regular_samples": 708,
+        "over_75ms": 27,
+        "wall_ms": {
+          "median": 60.053,
+          "p95": 72.874,
+          "maximum": 217.913
+        },
+        "thread_cycles_million": {
+          "median": 192.043,
+          "p95": 207.24,
+          "maximum": 262.976
+        },
+        "opening_wall_ms": {
+          "median": 845.616,
+          "p95": 861.607,
+          "maximum": 870.6
+        },
+        "last_turn_wall_ms": [
+          63.856,
+          59.787,
+          58.385,
+          46.47
+        ]
+      }
+    }
+  },
+  "rejected": {},
+  "fixed_inputs": {
+    "934422777": {
+      "turns": 14,
+      "num_outputs": 28,
+      "move_sha256": "65ae32c23f875a579b3cba0f8f781a42bedcc02b3044cac9da1be23af06a7a02"
+    },
+    "934421295": {
+      "turns": 178,
+      "num_outputs": 356,
+      "move_sha256": "01cc38dc11007e4f1903c333a81d05fdddf43195cd1b7ff51d462c9e8d3782d5"
+    }
+  },
+  "run_proof_sha256": "8737e0a5f8fb3d6db8347770fc76c652ae2a0bd9721d39dce3a91997703e73e3",
+  "conditions": "Identical input streams, outputs and metered search events. Windows host concurrently running controlled races. Absolute wall-clock tail contains scheduling noise."
+}

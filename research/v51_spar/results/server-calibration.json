@@ -1,0 +1,338 @@
+{
+  "uncalibrated_v101": {
+    "summary": {
+      "online_iterations_median": 4508.0,
+      "local_iterations_median": 15862.0,
+      "iterations_ratio": 0.28508689736586323,
+      "online_nodes_median": 4504.0,
+      "local_nodes_median": 15842.0,
+      "nodes_ratio": 0.28417512680792995,
+      "online_us_median": 54045.0,
+      "local_us_median": 54014.0,
+      "us_ratio": 1.0026632647877112
+    },
+    "games": [
+      "timing-933107139",
+      "timing-933108444",
+      "timing-933109384"
+    ]
+  },
+  "cpu_probe": {
+    "test_game_id": 933148816,
+    "observations": [
+      [
+        "CPU GCC=11.2.0 optimized_default=0 avx2_default=0 avx=1 avx2=1 fma=1 osxsave=1 ymm_os=1 vector_lanes_ok=16/16",
+        "KERNEL default_us=1645 pragma_O3_us=130"
+      ]
+    ]
+  },
+  "v101_holdout": {
+    "timing-933109384#0": {
+      "all": {
+        "turns": 205,
+        "nodes": {
+          "online_median": 4496,
+          "local_median": 4604,
+          "median_delta_pct": 2.4,
+          "online_total": 960382,
+          "local_total": 1004201,
+          "total_delta_pct": 4.56,
+          "median_abs_turn_error_pct": 2.32
+        },
+        "iterations": {
+          "online_median": 4500,
+          "local_median": 4608,
+          "median_delta_pct": 2.4,
+          "online_total": 1823568,
+          "local_total": 1869804,
+          "total_delta_pct": 2.54,
+          "median_abs_turn_error_pct": 2.32
+        }
+      },
+      "regular": {
+        "turns": 204,
+        "nodes": {
+          "online_median": 4496.0,
+          "local_median": 4604.0,
+          "median_delta_pct": 2.4,
+          "online_total": 903334,
+          "local_total": 939945,
+          "total_delta_pct": 4.05,
+          "median_abs_turn_error_pct": 2.32
+        },
+        "iterations": {
+          "online_median": 4500.0,
+          "local_median": 4606.0,
+          "median_delta_pct": 2.36,
+          "online_total": 1766520,
+          "local_total": 1805548,
+          "total_delta_pct": 2.21,
+          "median_abs_turn_error_pct": 2.32
+        }
+      },
+      "opening": {
+        "turns": 1,
+        "nodes": {
+          "online_median": 57048,
+          "local_median": 64256,
+          "median_delta_pct": 12.63,
+          "online_total": 57048,
+          "local_total": 64256,
+          "total_delta_pct": 12.63,
+          "median_abs_turn_error_pct": 12.63
+        },
+        "iterations": {
+          "online_median": 57048,
+          "local_median": 64256,
+          "median_delta_pct": 12.63,
+          "online_total": 57048,
+          "local_total": 64256,
+          "total_delta_pct": 12.63,
+          "median_abs_turn_error_pct": 12.63
+        }
+      }
+    }
+  },
+  "sb_holdout": {
+    "by_role": {
+      "V102": {
+        "typical": {
+          "turns": 550,
+          "nodes": {
+            "online_median": 5964.0,
+            "local_median": 6646.5,
+            "median_delta_pct": 11.44,
+            "online_total": 3801405,
+            "local_total": 3678543,
+            "total_delta_pct": -3.23,
+            "median_abs_turn_error_pct": 15.49
+          },
+          "iterations": {
+            "online_median": 5992.0,
+            "local_median": 6648.0,
+            "median_delta_pct": 10.95,
+            "online_total": 7740008,
+            "local_total": 7768004,
+            "total_delta_pct": 0.36,
+            "median_abs_turn_error_pct": 15.82
+          }
+        },
+        "prefix_classified": {
+          "turns": 550,
+          "nodes": {
+            "online_median": 5964.0,
+            "local_median": 6476.0,
+            "median_delta_pct": 8.58,
+            "online_total": 3801405,
+            "local_total": 4156200,
+            "total_delta_pct": 9.33,
+            "median_abs_turn_error_pct": 5.4
+          },
+          "iterations": {
+            "online_median": 5992.0,
+            "local_median": 6502.0,
+            "median_delta_pct": 8.51,
+            "online_total": 7740008,
+            "local_total": 8985100,
+            "total_delta_pct": 16.09,
+            "median_abs_turn_error_pct": 5.76
+          }
+        }
+      },
+      "V51a": {
+        "typical": {
+          "turns": 550,
+          "nodes": {
+            "online_median": 5064.0,
+            "local_median": 5600.0,
+            "median_delta_pct": 10.58,
+            "online_total": 3144643,
+            "local_total": 3110625,
+            "total_delta_pct": -1.08,
+            "median_abs_turn_error_pct": 16.57
+          },
+          "iterations": {
+            "online_median": 5072.0,
+            "local_median": 5600.0,
+            "median_delta_pct": 10.41,
+            "online_total": 5796120,
+            "local_total": 5812800,
+            "total_delta_pct": 0.29,
+            "median_abs_turn_error_pct": 17.01
+          }
+        },
+        "prefix_classified": {
+          "turns": 550,
+          "nodes": {
+            "online_median": 5064.0,
+            "local_median": 5430.0,
+            "median_delta_pct": 7.23,
+            "online_total": 3144643,
+            "local_total": 3511325,
+            "total_delta_pct": 11.66,
+            "median_abs_turn_error_pct": 7.56
+          },
+          "iterations": {
+            "online_median": 5072.0,
+            "local_median": 5460.0,
+            "median_delta_pct": 7.65,
+            "online_total": 5796120,
+            "local_total": 6688088,
+            "total_delta_pct": 15.39,
+            "median_abs_turn_error_pct": 7.89
+          }
+        }
+      }
+    },
+    "sampled_games": {
+      "1163650595-0": {
+        "classification_turns": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_scored_turn": 9,
+        "estimated_rate_permille": 1703,
+        "selection": "fast",
+        "rate_permille": 2020,
+        "training_range_location": "inside"
+      },
+      "1163650595-1": {
+        "classification_turns": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_scored_turn": 9,
+        "estimated_rate_permille": 1003,
+        "selection": "typical",
+        "rate_permille": 1050,
+        "training_range_location": "inside"
+      },
+      "1476499636-0": {
+        "classification_turns": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_scored_turn": 9,
+        "estimated_rate_permille": 891,
+        "selection": "slow",
+        "rate_permille": 936,
+        "training_range_location": "below"
+      },
+      "1476499636-1": {
+        "classification_turns": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "first_scored_turn": 9,
+        "estimated_rate_permille": 920,
+        "selection": "slow",
+        "rate_permille": 936,
+        "training_range_location": "inside"
+      }
+    }
+  },
+  "platform_tiers": {
+    "tiers": {
+      "slow": {
+        "rate_permille": 936,
+        "weight": 2,
+        "training_games": [
+          "157070753-0",
+          "157070753-1"
+        ]
+      },
+      "typical": {
+        "rate_permille": 1050,
+        "weight": 1,
+        "training_games": [
+          "263659433-1"
+        ]
+      },
+      "fast": {
+        "rate_permille": 2020,
+        "weight": 1,
+        "training_games": [
+          "263659433-0"
+        ]
+      }
+    },
+    "training": {
+      "157070753-0": {
+        "combined_rate_permille": 907,
+        "by_role": {
+          "V102": {
+            "seat": 0,
+            "rate_permille": 920
+          },
+          "V51a": {
+            "seat": 1,
+            "rate_permille": 894
+          }
+        }
+      },
+      "157070753-1": {
+        "combined_rate_permille": 965,
+        "by_role": {
+          "V102": {
+            "seat": 1,
+            "rate_permille": 968
+          },
+          "V51a": {
+            "seat": 0,
+            "rate_permille": 963
+          }
+        }
+      },
+      "263659433-1": {
+        "combined_rate_permille": 1050,
+        "by_role": {
+          "V102": {
+            "seat": 1,
+            "rate_permille": 1048
+          },
+          "V51a": {
+            "seat": 0,
+            "rate_permille": 1053
+          }
+        }
+      },
+      "263659433-0": {
+        "combined_rate_permille": 2020,
+        "by_role": {
+          "V102": {
+            "seat": 0,
+            "rate_permille": 2037
+          },
+          "V51a": {
+            "seat": 1,
+            "rate_permille": 2002
+          }
+        }
+      }
+    }
+  }
+}

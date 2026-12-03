@@ -1,0 +1,314 @@
+{
+  "submission": {
+    "submission_id": 41876343,
+    "language": "C++",
+    "in_progress": false,
+    "percentage": 100,
+    "score": 47.8,
+    "rank": 12,
+    "total": 237262,
+    "league": "Legend",
+    "league_rank": 12,
+    "league_total": 2397,
+    "eligible_for_promotion": false,
+    "next_promotion_in_seconds": 11837,
+    "league_history": [
+      {
+        "league": "Wood 3",
+        "entered_at": "2026-11-18T12:05:31.191Z"
+      },
+      {
+        "league": "Wood 2",
+        "entered_at": "2026-11-18T12:23:54.075Z"
+      },
+      {
+        "league": "Wood 1",
+        "entered_at": "2026-11-18T12:47:54.067Z"
+      },
+      {
+        "league": "Bronze",
+        "entered_at": "2026-11-18T13:06:38.076Z"
+      },
+      {
+        "league": "Silver",
+        "entered_at": "2026-11-18T13:32:58.035Z"
+      },
+      {
+        "league": "Gold",
+        "entered_at": "2026-11-18T15:22:38.042Z"
+      },
+      {
+        "league": "Legend",
+        "entered_at": "2026-11-19T05:52:56.451Z"
+      }
+    ],
+    "limits": {
+      "submits": {
+        "name": "submits_5m",
+        "limit": 5,
+        "used": 0,
+        "remaining": 5,
+        "window_seconds": 300,
+        "resets_in_seconds": 0
+      },
+      "test_games": {
+        "name": "test_games_1m",
+        "limit": 10,
+        "used": 0,
+        "remaining": 10,
+        "window_seconds": 60,
+        "resets_in_seconds": 0
+      },
+      "requests": {
+        "name": "requests_1m",
+        "limit": 120,
+        "used": 1,
+        "remaining": 119,
+        "window_seconds": 60,
+        "resets_in_seconds": 60
+      }
+    }
+  },
+  "reviewed_replays": [
+    {
+      "game": 932978573,
+      "opponent": "TidyMaze",
+      "seat": 1,
+      "won": true,
+      "winner_ok": true,
+      "duration_ok": true,
+      "turns": [
+        249,
+        249
+      ],
+      "ending": "finish",
+      "passes": [
+        9,
+        5,
+        1,
+        18
+      ],
+      "own_idle": 31
+    },
+    {
+      "game": 932978574,
+      "opponent": "TidyMaze",
+      "seat": 0,
+      "won": true,
+      "winner_ok": true,
+      "duration_ok": true,
+      "turns": [
+        332,
+        332
+      ],
+      "ending": "finish",
+      "passes": [
+        18,
+        1,
+        7,
+        4
+      ],
+      "own_idle": 59
+    },
+    {
+      "game": 932982827,
+      "opponent": "MLAW",
+      "seat": 0,
+      "won": false,
+      "winner_ok": true,
+      "duration_ok": true,
+      "turns": [
+        300,
+        300
+      ],
+      "ending": "checkpoint_timeout",
+      "passes": [
+        0,
+        10,
+        0,
+        11
+      ],
+      "own_idle": 100
+    },
+    {
+      "game": 932982828,
+      "opponent": "MLAW",
+      "seat": 1,
+      "won": false,
+      "winner_ok": true,
+      "duration_ok": true,
+      "turns": [
+        237,
+        237
+      ],
+      "ending": "finish",
+      "passes": [
+        3,
+        12,
+        7,
+        0
+      ],
+      "own_idle": 81
+    },
+    {
+      "game": 933030211,
+      "opponent": "Kamisato111",
+      "seat": 0,
+      "won": false,
+      "winner_ok": true,
+      "duration_ok": true,
+      "turns": [
+        347,
+        347
+      ],
+      "ending": "finish",
+      "passes": [
+        12,
+        5,
+        1,
+        18
+      ],
+      "own_idle": 63
+    },
+    {
+      "game": 933030212,
+      "opponent": "Kamisato111",
+      "seat": 1,
+      "won": false,
+      "winner_ok": true,
+      "duration_ok": true,
+      "turns": [
+        366,
+        366
+      ],
+      "ending": "checkpoint_timeout",
+      "passes": [
+        1,
+        15,
+        1,
+        12
+      ],
+      "own_idle": 100
+    },
+    {
+      "game": 933039316,
+      "opponent": "Kamisato111",
+      "seat": 0,
+      "won": false,
+      "winner_ok": true,
+      "duration_ok": false,
+      "turns": [
+        70,
+        71
+      ],
+      "ending": "invalid_action",
+      "passes": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "own_idle": 48
+    },
+    {
+      "game": 933039317,
+      "opponent": "Kamisato111",
+      "seat": 1,
+      "won": true,
+      "winner_ok": true,
+      "duration_ok": false,
+      "turns": [
+        79,
+        80
+      ],
+      "ending": "invalid_action",
+      "passes": [
+        1,
+        6,
+        5,
+        0
+      ],
+      "own_idle": 19
+    },
+    {
+      "game": 933047426,
+      "opponent": "Yizhi1026",
+      "seat": 0,
+      "won": false,
+      "winner_ok": true,
+      "duration_ok": true,
+      "turns": [
+        232,
+        232
+      ],
+      "ending": "finish",
+      "passes": [
+        3,
+        8,
+        5,
+        12
+      ],
+      "own_idle": 87
+    },
+    {
+      "game": 933047428,
+      "opponent": "Yizhi1026",
+      "seat": 1,
+      "won": true,
+      "winner_ok": true,
+      "duration_ok": true,
+      "turns": [
+        172,
+        172
+      ],
+      "ending": "finish",
+      "passes": [
+        7,
+        3,
+        0,
+        12
+      ],
+      "own_idle": 50
+    },
+    {
+      "game": 933065212,
+      "opponent": "Kamisato111",
+      "seat": 0,
+      "won": false,
+      "winner_ok": true,
+      "duration_ok": true,
+      "turns": [
+        324,
+        324
+      ],
+      "ending": "finish",
+      "passes": [
+        1,
+        12,
+        15,
+        3
+      ],
+      "own_idle": 71
+    },
+    {
+      "game": 933065213,
+      "opponent": "Kamisato111",
+      "seat": 1,
+      "won": false,
+      "winner_ok": true,
+      "duration_ok": true,
+      "turns": [
+        316,
+        316
+      ],
+      "ending": "finish",
+      "passes": [
+        1,
+        15,
+        1,
+        10
+      ],
+      "own_idle": 65
+    }
+  ]
+}

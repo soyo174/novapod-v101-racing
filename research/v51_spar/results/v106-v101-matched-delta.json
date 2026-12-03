@@ -1,0 +1,15 @@
+{
+  "fixtures": 100,
+  "maps": 50,
+  "opponent_sha256": "f9f22246adf3ac39f861a4a0f96f9c447bce42798ebd9b1340a8ae0e4dd126b3",
+  "v101_genuine_wins": 29,
+  "v106_genuine_wins": 97,
+  "gain_percentage_points": 68,
+  "paired_map_bootstrap_gain_points_95": [
+    58,
+    77
+  ],
+  "mutual_wins": 28,
+  "v106_only": 69,
+  "v101_only": 1
+}

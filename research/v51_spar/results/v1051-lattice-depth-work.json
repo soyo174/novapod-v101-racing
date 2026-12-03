@@ -1,0 +1,56 @@
+{
+  "budget_ms": 54.0,
+  "opening_ms": 700.0,
+  "summary": {
+    "novapod_v105_1_time_candidate": {
+      "ordinary_turns": 378,
+      "median_iterations": 13882,
+      "median_expansions": 13882,
+      "mean_expansion_depth": 4.986,
+      "median_deepest": 10,
+      "deepest": 18,
+      "max_root_actions": [
+        18,
+        14
+      ],
+      "median_ms": 54.063,
+      "p95_ms": 54.118,
+      "elapsed_at_least_75ms": 0
+    },
+    "v1051-lattice-depth": {
+      "ordinary_turns": 378,
+      "median_iterations": 13350,
+      "median_expansions": 13350,
+      "mean_expansion_depth": 4.39,
+      "median_deepest": 9,
+      "deepest": 14,
+      "max_root_actions": [
+        49,
+        49
+      ],
+      "median_ms": 54.06,
+      "p95_ms": 54.121,
+      "elapsed_at_least_75ms": 0
+    },
+    "v1051-lattice-depth-cache": {
+      "ordinary_turns": 378,
+      "median_iterations": 13131,
+      "median_expansions": 13131,
+      "mean_expansion_depth": 4.382,
+      "median_deepest": 9,
+      "deepest": 15,
+      "max_root_actions": [
+        49,
+        49
+      ],
+      "median_ms": 54.063,
+      "p95_ms": 54.123,
+      "elapsed_at_least_75ms": 0
+    }
+  },
+  "sources": {
+    "novapod_v105_1_time_candidate": "e1426e9334f269832d49500f18adb9ede30b85d506941cbe2602c43b2116115e",
+    "v1051-lattice-depth": "97e9b40cfa9fc2b16ab30959ca4a5541bfd7790e4e90500b2ddcb2fd695d9d96",
+    "v1051-lattice-depth-cache": "a90dffa1a62a171d0db74340222e06545f957965708629bd813decb830c7901a"
+  }
+}

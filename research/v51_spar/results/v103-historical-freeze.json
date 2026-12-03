@@ -1,0 +1,103 @@
+{
+  "source": "a28a8da1b17d785ff889bd9ec561357b93999304e078f98f378de3fbc11875b0",
+  "criterion_before_regression": {
+    "planned_games": 100,
+    "games": 100,
+    "genuine_wins": 91,
+    "by_seat": [
+      {
+        "games": 50,
+        "wins": 47
+      },
+      {
+        "games": 50,
+        "wins": 44
+      }
+    ],
+    "own_timeouts": 0,
+    "opponent_timeouts": 0,
+    "complete_pairs": 50,
+    "map_wins_histogram": {
+      "2": 41,
+      "1": 9
+    },
+    "paired_map_bootstrap_95": [
+      0.85,
+      0.96
+    ]
+  },
+  "panel": "novapod-historical-frozen-v103-dec02-a",
+  "seeds": [
+    952896991,
+    542123049,
+    2105276041,
+    759206957,
+    1786116331,
+    951638698,
+    1068892663,
+    36164962,
+    401856292,
+    1429474305,
+    1281930231,
+    759150703,
+    1334132873,
+    1874024835,
+    945573904,
+    1337627333,
+    1759356149,
+    1354091182,
+    956847562,
+    1457483527,
+    1605016408,
+    327958848,
+    730835572,
+    1806218307,
+    1159607980,
+    1350809946,
+    164397963,
+    304810649,
+    1674344172,
+    1965623192,
+    1531932046,
+    995275330,
+    1808498936,
+    862186540,
+    1530228880,
+    242202362,
+    1039841352,
+    469873916,
+    229396027,
+    774959502,
+    1749543800,
+    2068835266,
+    1809977297,
+    991394408,
+    1738382205,
+    1323329960,
+    1225588047,
+    474916295,
+    1646136735,
+    2035756265
+  ],
+  "seats": [
+    0,
+    1
+  ],
+  "opponents": {
+    "v102": {
+      "source": "versions/novapod_v102_response.cpp",
+      "sha256": "c4ae77110721a3b6dbe526b7cbc07d8774fbf9c1bf974789e198747eb751ff7a",
+      "mode": "calibrated mixed work"
+    },
+    "v101": {
+      "source": "versions/novapod_submit_v101_candidate.cpp",
+      "sha256": "f27f8844ec45151a39d52077741bd89a1764323b052072d2e26647439ba6bc6a",
+      "mode": "calibrated mixed work"
+    },
+    "v100": {
+      "source": "baselines/novapod_submit_v100_c055_safe.cpp",
+      "sha256": "a3e9d909425559c393a657d9915f71e7d478ce7f0f120637cc7d6932838ef99e",
+      "mode": "both standalone native wall clocks with 1000/75 ms limits"
+    }
+  }
+}

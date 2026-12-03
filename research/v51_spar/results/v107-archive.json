@@ -1,0 +1,18 @@
+{
+  "archive": "data/v107_racing_replays.zip",
+  "archive_sha256": "8ae3218d494bc86d41e490d2d1ec4d0713832bb8d917523448ecf106bf065e1d",
+  "local_games": {
+    "v1051": 16,
+    "v20": 16,
+    "v6": 16,
+    "v20-holdout": 41,
+    "v6-holdout": 35
+  },
+  "timing_replays": [
+    934196416,
+    934184722,
+    934184187
+  ],
+  "holdout_status": "stopped_for_publication",
+  "source_sha256": "a90dffa1a62a171d0db74340222e06545f957965708629bd813decb830c7901a"
+}

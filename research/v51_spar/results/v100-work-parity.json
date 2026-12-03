@@ -1,0 +1,25 @@
+{
+  "note": "V100 uses V101 operation price estimates. Both frontends use the same deterministic work clock.",
+  "referee_game": 933237097,
+  "world_clock": 1000,
+  "module": {
+    "module": "mf855dd491c4c56971d6e82df346c9d00f8a74a1d150e70a738224795c0eb65aa",
+    "source": "a3e9d909425559c393a657d9915f71e7d478ce7f0f120637cc7d6932838ef99e",
+    "expanded": "a3e9d909425559c393a657d9915f71e7d478ce7f0f120637cc7d6932838ef99e",
+    "mode": "workload",
+    "profile": "9350119bbb2a629729db516b503803cc9809f74eceacb347ead77bba9e993151",
+    "reference": "3246ba5f3a091af53dc6737e548030768c5907a676eb29ec8bddc94d92f29af3"
+  },
+  "rows": [
+    {
+      "seat": 0,
+      "pod_commands": 240,
+      "sha256": "94f35d94ba7c8777176d55518a46ab75a30e2ccfeaa1c24a36039a37a27057e2"
+    },
+    {
+      "seat": 1,
+      "pod_commands": 240,
+      "sha256": "9e67d43a43e1d4558d854f9de3ae6a892a633430f1611c22b87960ca43b2dabe"
+    }
+  ]
+}

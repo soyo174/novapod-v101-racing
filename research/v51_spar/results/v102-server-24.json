@@ -1,0 +1,366 @@
+{
+  "score": {
+    "planned_games": 24,
+    "games": 24,
+    "genuine_wins": 21,
+    "by_seat": [
+      {
+        "games": 12,
+        "wins": 10
+      },
+      {
+        "games": 12,
+        "wins": 11
+      }
+    ],
+    "own_timeouts": 1,
+    "opponent_timeouts": 1,
+    "complete_pairs": 12,
+    "map_wins_histogram": {
+      "2": 9,
+      "1": 3
+    },
+    "paired_map_bootstrap_95": [
+      0.75,
+      1.0
+    ]
+  },
+  "manifest": {
+    "seeds": [
+      157070753,
+      263659433,
+      1163650595,
+      1476499636,
+      1547228773,
+      104559178,
+      1442000017,
+      1621707376,
+      1242369465,
+      1441337682,
+      2121243415,
+      1132377694
+    ],
+    "sources": [
+      "3c9adf73809dad00d88dbe3f082983c5869ef32a5e115cf7c8c8b88509da47e6",
+      "16eedd8d872854c66ebb57623bb2da811378aefe6fa26bc95b8b661ea4aa005e"
+    ]
+  },
+  "matches": [
+    {
+      "seed": 157070753,
+      "seat": 0,
+      "race_win": true,
+      "official_game": 933159462,
+      "scores": [
+        2.0,
+        0.0
+      ],
+      "end": "referee",
+      "map_sha256": "c8a4a2178394a6e279bb8679cd339c4b2cda596f5b845be5a64affcb94b6a3c2",
+      "offending_seats": []
+    },
+    {
+      "seed": 157070753,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933161095,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "c8a4a2178394a6e279bb8679cd339c4b2cda596f5b845be5a64affcb94b6a3c2",
+      "offending_seats": []
+    },
+    {
+      "seed": 263659433,
+      "seat": 0,
+      "race_win": true,
+      "official_game": 933162655,
+      "scores": [
+        2.0,
+        0.0
+      ],
+      "end": "referee",
+      "map_sha256": "f88e45b439ebb2d19ca05f51ee104cad2b08d2e8bb143dc44af965f991f353bb",
+      "offending_seats": []
+    },
+    {
+      "seed": 263659433,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933163748,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "f88e45b439ebb2d19ca05f51ee104cad2b08d2e8bb143dc44af965f991f353bb",
+      "offending_seats": []
+    },
+    {
+      "seed": 1163650595,
+      "seat": 0,
+      "race_win": true,
+      "official_game": 933165034,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "end": "referee",
+      "map_sha256": "69ef90a18abe3d3b0ae3630ad4daf0b5d3f5379015b09b606ab096416c35ba0f",
+      "offending_seats": []
+    },
+    {
+      "seed": 1163650595,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933165812,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "69ef90a18abe3d3b0ae3630ad4daf0b5d3f5379015b09b606ab096416c35ba0f",
+      "offending_seats": []
+    },
+    {
+      "seed": 1476499636,
+      "seat": 0,
+      "race_win": true,
+      "official_game": 933166575,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "end": "referee",
+      "map_sha256": "10ec73d9a5a9e5b4f8656fe99734d53a541608436df414ba9fd8c69e69b4dd5b",
+      "offending_seats": []
+    },
+    {
+      "seed": 1476499636,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933167651,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "10ec73d9a5a9e5b4f8656fe99734d53a541608436df414ba9fd8c69e69b4dd5b",
+      "offending_seats": []
+    },
+    {
+      "seed": 1547228773,
+      "seat": 0,
+      "race_win": true,
+      "official_game": 933168546,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "end": "referee",
+      "map_sha256": "637b6a420c24c52f72e3fa792819a0410b54800129437db13aa0a696a8e57a4d",
+      "offending_seats": []
+    },
+    {
+      "seed": 1547228773,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933169597,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "637b6a420c24c52f72e3fa792819a0410b54800129437db13aa0a696a8e57a4d",
+      "offending_seats": []
+    },
+    {
+      "seed": 104559178,
+      "seat": 0,
+      "race_win": true,
+      "official_game": 933170461,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "end": "referee",
+      "map_sha256": "03dd638fb2a4a69307e0a4d5cbeb453cb4d70f28e55c5c8f69d2583a407f36ca",
+      "offending_seats": []
+    },
+    {
+      "seed": 104559178,
+      "seat": 1,
+      "race_win": false,
+      "official_game": 933172199,
+      "scores": [
+        2.0,
+        0.0
+      ],
+      "end": "timeout",
+      "map_sha256": "03dd638fb2a4a69307e0a4d5cbeb453cb4d70f28e55c5c8f69d2583a407f36ca",
+      "offending_seats": [
+        1
+      ]
+    },
+    {
+      "seed": 1442000017,
+      "seat": 0,
+      "race_win": true,
+      "official_game": 933172550,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "end": "referee",
+      "map_sha256": "6a68caa750cc9fc0ec78ded8e8c64d9ae1e262d85868b479ca4026f6bfc68412",
+      "offending_seats": []
+    },
+    {
+      "seed": 1442000017,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933173545,
+      "scores": [
+        0.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "6a68caa750cc9fc0ec78ded8e8c64d9ae1e262d85868b479ca4026f6bfc68412",
+      "offending_seats": []
+    },
+    {
+      "seed": 1621707376,
+      "seat": 0,
+      "race_win": true,
+      "official_game": 933174506,
+      "scores": [
+        2.0,
+        0.0
+      ],
+      "end": "referee",
+      "map_sha256": "2027fa91d9165db96cb77b531a9fe8edd1b8c4685e9c9ed856dbe4bf5567b185",
+      "offending_seats": []
+    },
+    {
+      "seed": 1621707376,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933175795,
+      "scores": [
+        0.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "2027fa91d9165db96cb77b531a9fe8edd1b8c4685e9c9ed856dbe4bf5567b185",
+      "offending_seats": []
+    },
+    {
+      "seed": 1242369465,
+      "seat": 0,
+      "race_win": false,
+      "official_game": 933177506,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "1c789b0a56b6d600dbfd49eabb8a0aee2b300caeb70ac5752b09a9381948e506",
+      "offending_seats": []
+    },
+    {
+      "seed": 1242369465,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933178563,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "1c789b0a56b6d600dbfd49eabb8a0aee2b300caeb70ac5752b09a9381948e506",
+      "offending_seats": []
+    },
+    {
+      "seed": 1441337682,
+      "seat": 0,
+      "race_win": false,
+      "official_game": 933179263,
+      "scores": [
+        2.0,
+        0.0
+      ],
+      "end": "timeout",
+      "map_sha256": "d6289bcbb8bd01b6da6026a5f0da0c7788a55c8808fb6c0a2928ff2a6b1f1c06",
+      "offending_seats": [
+        1
+      ]
+    },
+    {
+      "seed": 1441337682,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933180179,
+      "scores": [
+        0.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "d6289bcbb8bd01b6da6026a5f0da0c7788a55c8808fb6c0a2928ff2a6b1f1c06",
+      "offending_seats": []
+    },
+    {
+      "seed": 2121243415,
+      "seat": 0,
+      "race_win": true,
+      "official_game": 933181349,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "end": "referee",
+      "map_sha256": "7d9f3402037b51361ec8951d58c54a19990b6c7342747c1d8c649fb3ff553a0b",
+      "offending_seats": []
+    },
+    {
+      "seed": 2121243415,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933182344,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "7d9f3402037b51361ec8951d58c54a19990b6c7342747c1d8c649fb3ff553a0b",
+      "offending_seats": []
+    },
+    {
+      "seed": 1132377694,
+      "seat": 0,
+      "race_win": true,
+      "official_game": 933187091,
+      "scores": [
+        2.0,
+        0.0
+      ],
+      "end": "referee",
+      "map_sha256": "fc58172cf7df5502d374003de3a3ec8e46280fb3d28062cd2a85c8f2681e7775",
+      "offending_seats": []
+    },
+    {
+      "seed": 1132377694,
+      "seat": 1,
+      "race_win": true,
+      "official_game": 933188404,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "end": "referee",
+      "map_sha256": "fc58172cf7df5502d374003de3a3ec8e46280fb3d28062cd2a85c8f2681e7775",
+      "offending_seats": []
+    }
+  ]
+}

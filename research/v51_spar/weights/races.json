@@ -1,0 +1,139 @@
+{
+  "dev8": {
+    "candidate": {
+      "played": 16,
+      "wins": 12,
+      "draws": 0,
+      "failures": 0,
+      "by_seat": [
+        6,
+        6
+      ]
+    },
+    "control": {
+      "played": 16,
+      "wins": 13,
+      "draws": 0,
+      "failures": 0,
+      "by_seat": [
+        8,
+        5
+      ]
+    },
+    "paired": {
+      "both_won": 10,
+      "control_only": 3,
+      "candidate_only": 2,
+      "neither_won": 1
+    },
+    "changed": [
+      {
+        "seed": 348007959,
+        "seat": 0,
+        "tier": "fast",
+        "candidate_won": false,
+        "control_won": true
+      },
+      {
+        "seed": 348007959,
+        "seat": 1,
+        "tier": "fast",
+        "candidate_won": true,
+        "control_won": false
+      },
+      {
+        "seed": 2001264418,
+        "seat": 0,
+        "tier": "slow",
+        "candidate_won": false,
+        "control_won": true
+      },
+      {
+        "seed": 628052366,
+        "seat": 1,
+        "tier": "typical",
+        "candidate_won": true,
+        "control_won": false
+      },
+      {
+        "seed": 296850653,
+        "seat": 1,
+        "tier": "fast",
+        "candidate_won": false,
+        "control_won": true
+      }
+    ],
+    "paired_map_bootstrap_95pp": [
+      -25.0,
+      12.5
+    ]
+  },
+  "reserve8": {
+    "candidate": {
+      "played": 16,
+      "wins": 14,
+      "draws": 0,
+      "failures": 0,
+      "by_seat": [
+        6,
+        8
+      ]
+    },
+    "control": {
+      "played": 16,
+      "wins": 13,
+      "draws": 0,
+      "failures": 0,
+      "by_seat": [
+        8,
+        5
+      ]
+    },
+    "paired": {
+      "both_won": 11,
+      "candidate_only": 3,
+      "control_only": 2
+    },
+    "changed": [
+      {
+        "seed": 1676131190,
+        "seat": 1,
+        "tier": "fast",
+        "candidate_won": true,
+        "control_won": false
+      },
+      {
+        "seed": 1657593387,
+        "seat": 1,
+        "tier": "fast",
+        "candidate_won": true,
+        "control_won": false
+      },
+      {
+        "seed": 332568143,
+        "seat": 0,
+        "tier": "slow",
+        "candidate_won": false,
+        "control_won": true
+      },
+      {
+        "seed": 1683706024,
+        "seat": 0,
+        "tier": "typical",
+        "candidate_won": false,
+        "control_won": true
+      },
+      {
+        "seed": 261364113,
+        "seat": 1,
+        "tier": "slow",
+        "candidate_won": true,
+        "control_won": false
+      }
+    ],
+    "paired_map_bootstrap_95pp": [
+      -18.75,
+      31.25
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "family": "v101",
+  "price_ns": {
+    "evaluation": 9407,
+    "expansion": 1617,
+    "visit": 18,
+    "level": 48,
+    "choice": 2,
+    "simulation": 537,
+    "collision": 420,
+    "copy": 195,
+    "startup": 5448176
+  },
+  "train": [
+    "timing-933107139#0",
+    "timing-933108444#1"
+  ],
+  "training_source_sha256": "f27f8844ec45151a39d52077741bd89a1764323b052072d2e26647439ba6bc6a",
+  "worker_rate": {
+    "timing-933107139#0": 0.95101,
+    "timing-933108444#1": 1.04178
+  }
+}

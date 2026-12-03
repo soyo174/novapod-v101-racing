@@ -1,0 +1,142 @@
+{
+  "panel": "novapod-official-robust-dec03-b",
+  "seeds": [
+    1504496744,
+    1768335336,
+    1547034238,
+    1049335975,
+    229727397,
+    203871009,
+    2094452717,
+    1778861098,
+    1609916236,
+    1441617052,
+    1344647318,
+    700313206,
+    495177976,
+    1293515505,
+    1871442398,
+    1590588593,
+    896731451,
+    916098793,
+    1385545663,
+    167695568,
+    1696957919,
+    1948746071,
+    1455628896,
+    612126271,
+    585998451,
+    1676011011,
+    1322860153,
+    1054732573,
+    1363471826,
+    1311247988,
+    875515921,
+    446802416,
+    1796694789,
+    609383931,
+    1984976651,
+    1218080166,
+    802520235,
+    2105963914,
+    1244599950,
+    759471206,
+    1545908120,
+    982027106,
+    190966683,
+    251054090,
+    1966574683,
+    821690077,
+    1620125589,
+    1114575993,
+    602392217,
+    494870103
+  ],
+  "source_sha256": "d7b11fbf277cdf78e88faf1baa4ff2534e32fb1c94ea08eeabb956c06875b4fa",
+  "units": 99451,
+  "arena_source_sha256": [
+    "be6c5f32f4c862c4dfa5dc6fc19788d384f4ddbf5eadd36fdaa43819e5273a9c",
+    "ca86a38063c83e9e377011cddf788fa21ca26b4dd3df9c98054defa45276e142"
+  ],
+  "matched_pod_commands": 2880,
+  "source_proof": {
+    "arena-robust-parity-1639310963-0": [
+      {
+        "seat": 0,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "26e0aa9813cb9c9e2d412c987cb9af10355afa54dff810dcf9be96ac867c1700"
+      },
+      {
+        "seat": 0,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "b604d2f889397bd4b463f95d57efe49c22c020635243855ba32fed6d68e2f31f"
+      },
+      {
+        "seat": 1,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "e9d3f4b75efb30610cf800551c7bcfe42a4732c0dd90f3d6d398e325adbc0c3f"
+      },
+      {
+        "seat": 1,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "e121c54fa096270c0a7be8a54394c5259bb9ca4022dc729c940bdc6814c56a72"
+      }
+    ],
+    "arena-robust-parity-1930347287-0": [
+      {
+        "seat": 0,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "e5ff15f04818e7d875a7b3afa3b6c466f75564de5a2c57e3abb1a522d89b5a91"
+      },
+      {
+        "seat": 0,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "61af21f1a92d998da351aa7d6523f58c663216540d1d24dacfef25930ce4d421"
+      },
+      {
+        "seat": 1,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "64ba69725b4f03abd5ab46310addd4271d07ef724c742734b32b179ed76ebe8e"
+      },
+      {
+        "seat": 1,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "257714e90879508314f668fc243a99b0c30c945db241417a4c7e6f156b970bf4"
+      }
+    ],
+    "arena-robust-parity-1930347287-1": [
+      {
+        "seat": 0,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "bca73f4aa69e17474075228780082be98445731283a221373e912dd2787af582"
+      },
+      {
+        "seat": 0,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "51418e3e1d126689a7c9b06fd594bbffac1ea66f3659bc93dbaf737d92cca59c"
+      },
+      {
+        "seat": 1,
+        "role": "spar",
+        "commands": 240,
+        "sha256": "7ed83520b731575a597ac8ad5af214a36179b9559945c3dc9c63d3af7ba844ba"
+      },
+      {
+        "seat": 1,
+        "role": "candidate",
+        "commands": 240,
+        "sha256": "6937ec58983cc3223e9bed76f440f4e3dbe950fba72f52d71cc9b5e92054b909"
+      }
+    ]
+  }
+}

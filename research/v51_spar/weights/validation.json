@@ -1,0 +1,100 @@
+{
+  "source": "1933c9e933b7c75e2d376fbe8d3946444ad8a6d49ff07f84f1e0959cd15f4720",
+  "compiled_switch": {
+    "states": 141,
+    "policy_logits_checked": 4230,
+    "native_exact_before_and_after": true,
+    "response_policy_exact": true,
+    "changed_values": 141,
+    "max_value_change": 0.160611749,
+    "max_readout_error": 9.20179772e-08
+  },
+  "validation": {
+    "maps": 20,
+    "improved_maps": 15,
+    "mean_log_loss_delta": -0.010392380178225814,
+    "bootstrap_map_95pct": [
+      -0.017758856896882624,
+      -0.0017309978377262041
+    ],
+    "by_turn": {
+      "turns_0_to_57": {
+        "positions": 1520,
+        "native": {
+          "log_loss": 0.5828094223884379,
+          "brier": 0.20043397002113267
+        },
+        "adjusted": {
+          "log_loss": 0.5717124389453138,
+          "brier": 0.19594742335600943
+        }
+      },
+      "turns_60_to_147": {
+        "positions": 2220,
+        "native": {
+          "log_loss": 0.4028080158678684,
+          "brier": 0.13110981216419026
+        },
+        "adjusted": {
+          "log_loss": 0.389970389237274,
+          "brier": 0.12738166302047046
+        }
+      },
+      "turns_150_plus": {
+        "positions": 2998,
+        "native": {
+          "log_loss": 0.2279733689504865,
+          "brier": 0.06958733422631673
+        },
+        "adjusted": {
+          "log_loss": 0.2202153653759435,
+          "brier": 0.06836076128612498
+        }
+      }
+    }
+  },
+  "platform": {
+    "maps": 12,
+    "improved_maps": 9,
+    "mean_log_loss_delta": -0.009722401419285728,
+    "bootstrap_map_95pct": [
+      -0.015940221290732092,
+      -0.0036644138041891055
+    ],
+    "by_turn": {
+      "turns_0_to_57": {
+        "positions": 880,
+        "native": {
+          "log_loss": 0.6993527669164535,
+          "brier": 0.2525054375683747
+        },
+        "adjusted": {
+          "log_loss": 0.7034718006265144,
+          "brier": 0.254009817408863
+        }
+      },
+      "turns_60_to_147": {
+        "positions": 1290,
+        "native": {
+          "log_loss": 0.45250380822875186,
+          "brier": 0.1526822708563893
+        },
+        "adjusted": {
+          "log_loss": 0.4417634682020376,
+          "brier": 0.15005099001762232
+        }
+      },
+      "turns_150_plus": {
+        "positions": 1538,
+        "native": {
+          "log_loss": 0.12836427368386916,
+          "brier": 0.02855486217248027
+        },
+        "adjusted": {
+          "log_loss": 0.10978696416851119,
+          "brier": 0.02538478202279588
+        }
+      }
+    }
+  }
+}

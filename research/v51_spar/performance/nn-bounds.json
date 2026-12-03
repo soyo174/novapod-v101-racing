@@ -1,0 +1,89 @@
+{
+  "model_sha256": "fc6ac7fc284b80268b816472482a0c41f52cb9b20ade5a278d4e90071d0e01b1",
+  "layers": [
+    {
+      "layer": 0,
+      "residual": false,
+      "encoded_min": -127,
+      "encoded_max": 127,
+      "intermediate_abs_max": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "layer": 1,
+      "residual": true,
+      "encoded_min": -31,
+      "encoded_max": 31,
+      "intermediate_abs_max": [
+        30090,
+        42585,
+        57630,
+        76245
+      ]
+    },
+    {
+      "layer": 2,
+      "residual": true,
+      "encoded_min": -31,
+      "encoded_max": 31,
+      "intermediate_abs_max": [
+        29325,
+        45900,
+        54060,
+        62220
+      ]
+    },
+    {
+      "layer": 3,
+      "residual": true,
+      "encoded_min": -31,
+      "encoded_max": 31,
+      "intermediate_abs_max": [
+        31365,
+        40800,
+        56865,
+        71910
+      ]
+    },
+    {
+      "layer": 4,
+      "residual": true,
+      "encoded_min": -31,
+      "encoded_max": 31,
+      "intermediate_abs_max": [
+        35190,
+        45135,
+        64260,
+        73950
+      ]
+    },
+    {
+      "layer": 5,
+      "residual": false,
+      "encoded_min": -31,
+      "encoded_max": 31,
+      "intermediate_abs_max": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "layer": 6,
+      "residual": false,
+      "encoded_min": -31,
+      "encoded_max": 31,
+      "intermediate_abs_max": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

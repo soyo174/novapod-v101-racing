@@ -1,8 +1,10 @@
-# NovaPod · Mad Pod Racing (V101 → V105.1)
+# NovaPod · Mad Pod Racing (V101 → V107)
 
-**当前天梯提交是 V105.1 动态时间版 41888853，已完成结算，世界第 6，49.27 分。** 最新交接包含对榜首及其他强手的战绩、四条实验路线、第三门分叉复盘和离线恢复命令。[本轮交接](HANDOFF_41888853.md) · [线上源码](experiments/novapod_v105_1_time_candidate.cpp)
+**当前天梯提交 V107 的编号是 41902515。** 它以 V105.1 的原网络和权重为基础，把双方搜索动作统一到每队 49 个双车组合。源码、冻图战报和录像可离线核验。[V107 交接及复现](HANDOFF_V107.md) · [线上源码](versions/novapod_v107_lattice.cpp)
 
-**最新版本 V105.1**（[完整提交源码](versions/novapod_v105_1.cpp)，`99,966 / 100,000` UTF-16，CodinGame 提交 `41887535`）在 **V105.0**（Legend **`#7` / `49.84` / `165W-0D-67L (71.12%)`**，`vs #16+ 84-0`，提交 `41886440`）基础上进一步修复了三项深层搜索与救援漏招：过点救援分支 `l[65]→l[98]` 栈越界与 `7×7` 双车联合解码、`rm_widen` 限时截断评分混排、以及深层 `bp4_j49` 双车护盾第 4 格相互覆盖。
+**历史基线 V105.1 动态时间版 41888853** 在当时的 Legend 结算排名第 6，49.27 分。[基线交接](HANDOFF_41888853.md) · [V105.1 动态时间版](experiments/novapod_v105_1_time_candidate.cpp)
+
+V105.1 的前一份提交 41887535 修复了过点救援分支的联合动作解码和栈越界、限时扩宽时的评分混排，以及同队两车的护盾候选被覆盖的情况。[V105.1 源码](versions/novapod_v105_1.cpp)
 
 - **完整复现与接手指南**：[HANDOFF_V105.md](HANDOFF_V105.md)（含一键重建、双机制评测、自对弈训练打包闭环、避坑清单与下一步路线）
 - **V104 / V105 实验档案**：[V104_EXPERIMENTS.md](V104_EXPERIMENTS.md) · [V105_EXPERIMENTS.md](V105_EXPERIMENTS.md) · [V105.1 源码与负局审计](research/v105_challenge/joint_audit.md)

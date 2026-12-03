@@ -1,0 +1,80 @@
+{
+  "tiers": {
+    "slow": {
+      "rate_permille": 936,
+      "weight": 2,
+      "training_games": [
+        "157070753-0",
+        "157070753-1"
+      ]
+    },
+    "typical": {
+      "rate_permille": 1050,
+      "weight": 1,
+      "training_games": [
+        "263659433-1"
+      ]
+    },
+    "fast": {
+      "rate_permille": 2020,
+      "weight": 1,
+      "training_games": [
+        "263659433-0"
+      ]
+    }
+  },
+  "training": {
+    "157070753-0": {
+      "combined_rate_permille": 907,
+      "by_role": {
+        "V102": {
+          "seat": 0,
+          "rate_permille": 920
+        },
+        "V51a": {
+          "seat": 1,
+          "rate_permille": 894
+        }
+      }
+    },
+    "157070753-1": {
+      "combined_rate_permille": 965,
+      "by_role": {
+        "V102": {
+          "seat": 1,
+          "rate_permille": 968
+        },
+        "V51a": {
+          "seat": 0,
+          "rate_permille": 963
+        }
+      }
+    },
+    "263659433-1": {
+      "combined_rate_permille": 1050,
+      "by_role": {
+        "V102": {
+          "seat": 1,
+          "rate_permille": 1048
+        },
+        "V51a": {
+          "seat": 0,
+          "rate_permille": 1053
+        }
+      }
+    },
+    "263659433-0": {
+      "combined_rate_permille": 2020,
+      "by_role": {
+        "V102": {
+          "seat": 0,
+          "rate_permille": 2037
+        },
+        "V51a": {
+          "seat": 1,
+          "rate_permille": 2002
+        }
+      }
+    }
+  }
+}

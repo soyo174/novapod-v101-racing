@@ -1,0 +1,19 @@
+{
+  "submission_id": 41902515,
+  "source_sha256": "a90dffa1a62a171d0db74340222e06545f957965708629bd813decb830c7901a",
+  "source_utf16": 99982,
+  "language": "C++",
+  "puzzle": "mad-pod-racing",
+  "submitted_at": "2026-12-03T14:30:46.670312+00:00",
+  "server_source_sha256": "a90dffa1a62a171d0db74340222e06545f957965708629bd813decb830c7901a",
+  "current": true,
+  "progress_observed_at": "2026-12-03T14:31:18.463189+00:00",
+  "progress": {
+    "submission_id": 41902515,
+    "in_progress": true,
+    "percentage": 1,
+    "rank": 6,
+    "league": "Legend",
+    "league_rank": 6
+  }
+}

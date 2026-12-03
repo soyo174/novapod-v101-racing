@@ -1,0 +1,484 @@
+{
+  "submission": 41888853,
+  "games": 24,
+  "wins": 17,
+  "losses_by_checkpoint": 1,
+  "program_timeouts": 1,
+  "reconstructed": 23,
+  "rows": [
+    {
+      "game_id": 934196416,
+      "seat": 0,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        203,
+        203
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "Yizhi1026",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934196415,
+      "seat": 1,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        204,
+        204
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "Yizhi1026",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934184722,
+      "seat": 0,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        244,
+        244
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "Yizhi1026",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934184720,
+      "seat": 1,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        282,
+        282
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "Yizhi1026",
+      "win": false,
+      "timeout": []
+    },
+    {
+      "game_id": 934184187,
+      "seat": 0,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        394,
+        394
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 9,
+      "opponent": "Kamisato111",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934184186,
+      "seat": 1,
+      "scores": [
+        0.0,
+        2.0
+      ],
+      "tooltips": [
+        "$0 did not reach the next checkpoint in time"
+      ],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        272,
+        272
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 12,
+      "opponent": "Kamisato111",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934183160,
+      "seat": 1,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        196,
+        196
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "fenrir",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934183158,
+      "seat": 0,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        199,
+        199
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "fenrir",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934182703,
+      "seat": 1,
+      "scores": [
+        0.0,
+        2.0
+      ],
+      "tooltips": [
+        "$0 did not reach the next checkpoint in time"
+      ],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        149,
+        149
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "OHNONONO",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934182701,
+      "seat": 0,
+      "scores": [
+        2.0,
+        0.0
+      ],
+      "tooltips": [
+        "$1 did not reach the next checkpoint in time"
+      ],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        156,
+        156
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "OHNONONO",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934182331,
+      "seat": 0,
+      "scores": [
+        0.0,
+        2.0
+      ],
+      "tooltips": [
+        "$0: timeout!"
+      ],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        121,
+        122
+      ],
+      "referee_matches_duration_and_winner": false,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "Kamisato111",
+      "win": false,
+      "timeout": [
+        0
+      ]
+    },
+    {
+      "game_id": 934182330,
+      "seat": 1,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        348,
+        348
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "Kamisato111",
+      "win": false,
+      "timeout": []
+    },
+    {
+      "game_id": 934180941,
+      "seat": 0,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        221,
+        221
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "Yizhi1026",
+      "win": false,
+      "timeout": []
+    },
+    {
+      "game_id": 934180940,
+      "seat": 1,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        235,
+        235
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "Yizhi1026",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934180935,
+      "seat": 1,
+      "scores": [
+        1.0,
+        2.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        185,
+        185
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "OHNONONO",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934180934,
+      "seat": 0,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        190,
+        190
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "OHNONONO",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934180543,
+      "seat": 0,
+      "scores": [
+        2.0,
+        0.0
+      ],
+      "tooltips": [
+        "$1 did not reach the next checkpoint in time"
+      ],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        223,
+        223
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 4,
+      "opponent": "OHNONONO",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934180541,
+      "seat": 1,
+      "scores": [
+        0.0,
+        2.0
+      ],
+      "tooltips": [
+        "$0 did not reach the next checkpoint in time"
+      ],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        247,
+        247
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 19,
+      "opponent": "OHNONONO",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934180113,
+      "seat": 0,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        423,
+        423
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 13,
+      "opponent": "Yizhi1026",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934180112,
+      "seat": 1,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        392,
+        392
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "Yizhi1026",
+      "win": false,
+      "timeout": []
+    },
+    {
+      "game_id": 934180108,
+      "seat": 1,
+      "scores": [
+        2.0,
+        0.0
+      ],
+      "tooltips": [
+        "$1 did not reach the next checkpoint in time"
+      ],
+      "official_checkpoint_expiration": true,
+      "official_turns": [
+        286,
+        286
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 26,
+      "opponent": "Peterpanda",
+      "win": false,
+      "timeout": []
+    },
+    {
+      "game_id": 934180105,
+      "seat": 0,
+      "scores": [
+        2.0,
+        0.0
+      ],
+      "tooltips": [
+        "$1 did not reach the next checkpoint in time"
+      ],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        201,
+        201
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "Peterpanda",
+      "win": true,
+      "timeout": []
+    },
+    {
+      "game_id": 934174689,
+      "seat": 1,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        113,
+        113
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 0,
+      "opponent": "KawattaTaido",
+      "win": false,
+      "timeout": []
+    },
+    {
+      "game_id": 934174688,
+      "seat": 0,
+      "scores": [
+        2.0,
+        1.0
+      ],
+      "tooltips": [],
+      "official_checkpoint_expiration": false,
+      "official_turns": [
+        500,
+        500
+      ],
+      "referee_matches_duration_and_winner": true,
+      "reconstructed_rescue_threshold_turns": 15,
+      "opponent": "KawattaTaido",
+      "win": true,
+      "timeout": []
+    }
+  ]
+}

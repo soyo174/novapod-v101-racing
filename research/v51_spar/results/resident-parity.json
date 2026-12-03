@@ -1,0 +1,97 @@
+{
+  "games": 6,
+  "turns": 1893,
+  "pod_commands": 7572,
+  "team_snapshots": 3786,
+  "games_verified": [
+    {
+      "seed": 1473398920,
+      "seat": 0,
+      "turns": 225,
+      "state_sha256": "ffdd3fc39f717c4c959139336e2d12ec95e363e822090f91a4d962f075ebd00e",
+      "tier": "typical",
+      "rate_permille": 1050
+    },
+    {
+      "seed": 640915052,
+      "seat": 1,
+      "turns": 287,
+      "state_sha256": "cc433cda62d4621e29be18bdb87fdf60890262ab31d4dc7e27cac7acaad104b1",
+      "tier": "slow",
+      "rate_permille": 936
+    },
+    {
+      "seed": 640915052,
+      "seat": 0,
+      "turns": 403,
+      "state_sha256": "82deeccbeb68b64904ed8d804998806aef9b80bd14dc8e30e21d8708299c45ad",
+      "tier": "slow",
+      "rate_permille": 936
+    },
+    {
+      "seed": 1473398920,
+      "seat": 1,
+      "turns": 218,
+      "state_sha256": "fa0fa2ff45b138cc25369adc693cd0552419bed64a3ba188a631e1f1d514d47d",
+      "tier": "typical",
+      "rate_permille": 1050
+    },
+    {
+      "seed": 1366371015,
+      "seat": 0,
+      "turns": 348,
+      "state_sha256": "f91a944eaa763043eabd62e550b9976215bc6fcf6065c0aa0d018009ec6070d2",
+      "tier": "fast",
+      "rate_permille": 2020
+    },
+    {
+      "seed": 1366371015,
+      "seat": 1,
+      "turns": 412,
+      "state_sha256": "1f6369e0c5b24731f89e32428eee4bd9156e08a3bf95772e02a3797f069d5c24",
+      "tier": "fast",
+      "rate_permille": 2020
+    }
+  ],
+  "referee": "9aac964d186deb3be10136589a3fcad5c292fe06443b1e15da4551fcddb52b25",
+  "manifest": {
+    "plan": [
+      {
+        "seed": 640915052,
+        "tier": "slow",
+        "rate_permille": 936
+      },
+      {
+        "seed": 1473398920,
+        "tier": "typical",
+        "rate_permille": 1050
+      },
+      {
+        "seed": 1366371015,
+        "tier": "fast",
+        "rate_permille": 2020
+      }
+    ],
+    "mode": "workload",
+    "candidate": {
+      "module": "m3c03d4db4dff3bd6acf2b98ea510799eaf812119cfff269967355d39ebfca536",
+      "source": "c4ae77110721a3b6dbe526b7cbc07d8774fbf9c1bf974789e198747eb751ff7a",
+      "expanded": "c4ae77110721a3b6dbe526b7cbc07d8774fbf9c1bf974789e198747eb751ff7a",
+      "mode": "workload",
+      "profile": "c579333a1a7ed9ee905ac460b8f6f7985b16cb950baede8707d24a409c46f809"
+    },
+    "opponent": {
+      "module": "m94636b8689873173a461191331a30c14a84326031a758b3faaccb04bcdd8fb56",
+      "source": "f9f22246adf3ac39f861a4a0f96f9c447bce42798ebd9b1340a8ae0e4dd126b3",
+      "expanded": "f9f22246adf3ac39f861a4a0f96f9c447bce42798ebd9b1340a8ae0e4dd126b3",
+      "mode": "workload",
+      "profile": "a4d50756928ad921e6910729bb4b3610a9ff27022ef3d7c983de12bf338b1074"
+    },
+    "worker": {
+      "worker": "56b71eaf2a66ea2205afbf8b221c1184160c856ab3e2ac1c30f380ff3c49062b",
+      "referee": "d044be3891d32abe77bfe0b15126947d02a80b27858209e088c14f4883c68786",
+      "go": "go version go1.27.4 windows/amd64"
+    },
+    "parallel_seats": false
+  }
+}

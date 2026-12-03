@@ -1,0 +1,171 @@
+{
+  "methods": {
+    "rounds_per_variant": 3,
+    "target_rate_permille": 1050,
+    "concurrent_local_load": true,
+    "equal_per_turn": [
+      "commands",
+      "prediction_iterations",
+      "expansions",
+      "total_iterations",
+      "work_event_counts"
+    ]
+  },
+  "source_sha256": "1e43a4de4177fc32bf078c8ded18954e944435192d8c64292350e7c8b0eb5957",
+  "price_profile_sha256": "c579333a1a7ed9ee905ac460b8f6f7985b16cb950baede8707d24a409c46f809",
+  "packed_kernel_sha256": "0feed20b7d5a7df437f492fc55c9ec873cb7d2ff60b1ffa1ad4137dea5bc4914",
+  "packed_kernel_utf16": 99561,
+  "games": {
+    "934491195": {
+      "turns": 56,
+      "workload_sha256": "eb4b0b10448656b46bc7306480ae87310158f65bde5bfbed32283b24fa0872ae"
+    },
+    "934421295": {
+      "turns": 178,
+      "workload_sha256": "a2d0831d95d0031deda9205a44c0942c0bc6341950256ba95cddc33b4c94dc19"
+    }
+  },
+  "variants": {
+    "baseline": {
+      "all_regular": {
+        "samples": 696,
+        "wall_ms": {
+          "median": 52.573,
+          "p95": 86.924,
+          "max": 160.583
+        },
+        "median_thread_cycles_million": 168.629,
+        "at_least_75_ms": 72
+      },
+      "by_game": {
+        "934491195": {
+          "samples": 165,
+          "wall_ms": {
+            "median": 37.995,
+            "p95": 75.666,
+            "max": 129.913
+          },
+          "median_thread_cycles_million": 123.871,
+          "at_least_75_ms": 10
+        },
+        "934421295": {
+          "samples": 531,
+          "wall_ms": {
+            "median": 54.714,
+            "p95": 90.22,
+            "max": 160.583
+          },
+          "median_thread_cycles_million": 174.888,
+          "at_least_75_ms": 62
+        }
+      }
+    },
+    "sqrtlut": {
+      "all_regular": {
+        "samples": 696,
+        "wall_ms": {
+          "median": 52.174,
+          "p95": 93.796,
+          "max": 185.096
+        },
+        "median_thread_cycles_million": 167.56,
+        "at_least_75_ms": 90
+      },
+      "by_game": {
+        "934491195": {
+          "samples": 165,
+          "wall_ms": {
+            "median": 47.138,
+            "p95": 96.954,
+            "max": 160.698
+          },
+          "median_thread_cycles_million": 153.548,
+          "at_least_75_ms": 20
+        },
+        "934421295": {
+          "samples": 531,
+          "wall_ms": {
+            "median": 53.085,
+            "p95": 92.249,
+            "max": 185.096
+          },
+          "median_thread_cycles_million": 171.569,
+          "at_least_75_ms": 70
+        }
+      }
+    },
+    "sqrtlut_compact_math": {
+      "all_regular": {
+        "samples": 696,
+        "wall_ms": {
+          "median": 47.276,
+          "p95": 68.045,
+          "max": 107.999
+        },
+        "median_thread_cycles_million": 154.141,
+        "at_least_75_ms": 12
+      },
+      "by_game": {
+        "934491195": {
+          "samples": 165,
+          "wall_ms": {
+            "median": 39.851,
+            "p95": 52.407,
+            "max": 83.71
+          },
+          "median_thread_cycles_million": 128.779,
+          "at_least_75_ms": 1
+        },
+        "934421295": {
+          "samples": 531,
+          "wall_ms": {
+            "median": 49.914,
+            "p95": 69.417,
+            "max": 107.999
+          },
+          "median_thread_cycles_million": 161.946,
+          "at_least_75_ms": 11
+        }
+      }
+    }
+  },
+  "repeat": {
+    "source_sha256": "1e43a4de4177fc32bf078c8ded18954e944435192d8c64292350e7c8b0eb5957",
+    "same_replays": true,
+    "variants": {
+      "baseline": {
+        "regular_samples": 696,
+        "wall_ms": {
+          "median": 49.26,
+          "p95": 74.475,
+          "max": 123.451
+        },
+        "median_thread_cycles_million": 155.834,
+        "at_least_75_ms": 33
+      },
+      "sqrtlut_compact_math": {
+        "regular_samples": 696,
+        "wall_ms": {
+          "median": 48.048,
+          "p95": 72.087,
+          "max": 101.082
+        },
+        "median_thread_cycles_million": 154.725,
+        "at_least_75_ms": 23
+      },
+      "wrap_sqrtlut_compact_math": {
+        "regular_samples": 696,
+        "wall_ms": {
+          "median": 49.294,
+          "p95": 70.373,
+          "max": 136.1
+        },
+        "median_thread_cycles_million": 157.554,
+        "at_least_75_ms": 24
+      }
+    },
+    "rejected_on_fixed_work": {
+      "select_sqrtlut_compact_math": "934421295: Output commands changed on turn 3"
+    }
+  }
+}

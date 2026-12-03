@@ -1,0 +1,345 @@
+{
+  "fixed_target_rate": 1050,
+  "variants": {
+    "baseline": {
+      "934421295": {
+        "rounds": 4,
+        "regular_samples": 708,
+        "over_75ms": 9,
+        "wall_ms": {
+          "median": 51.944,
+          "p95": 65.115,
+          "maximum": 108.871
+        },
+        "thread_cycles_million": {
+          "median": 166.693,
+          "p95": 201.521,
+          "maximum": 219.489
+        },
+        "opening_wall_ms": {
+          "median": 600.865,
+          "p95": 705.742,
+          "maximum": 771.9
+        },
+        "last_turn_wall_ms": [
+          52.729,
+          38.266,
+          49.824,
+          40.936
+        ]
+      },
+      "934422777": {
+        "rounds": 4,
+        "regular_samples": 52,
+        "over_75ms": 3,
+        "wall_ms": {
+          "median": 54.178,
+          "p95": 69.561,
+          "maximum": 90.081
+        },
+        "thread_cycles_million": {
+          "median": 172.048,
+          "p95": 203.627,
+          "maximum": 218.93
+        },
+        "opening_wall_ms": {
+          "median": 676.024,
+          "p95": 720.288,
+          "maximum": 789.232
+        },
+        "last_turn_wall_ms": [
+          53.43,
+          40.696,
+          62.688,
+          32.868
+        ]
+      },
+      "933245933": {
+        "rounds": 4,
+        "regular_samples": 1776,
+        "over_75ms": 10,
+        "wall_ms": {
+          "median": 49.713,
+          "p95": 65.101,
+          "maximum": 98.528
+        },
+        "thread_cycles_million": {
+          "median": 159.7,
+          "p95": 201.157,
+          "maximum": 235.07
+        },
+        "opening_wall_ms": {
+          "median": 661.923,
+          "p95": 692.241,
+          "maximum": 780.212
+        },
+        "last_turn_wall_ms": [
+          58.161,
+          71.978,
+          38.657,
+          43.025
+        ]
+      }
+    },
+    "journal": {
+      "934421295": {
+        "rounds": 4,
+        "regular_samples": 708,
+        "over_75ms": 10,
+        "wall_ms": {
+          "median": 54.402,
+          "p95": 65.412,
+          "maximum": 150.267
+        },
+        "thread_cycles_million": {
+          "median": 172.813,
+          "p95": 201.349,
+          "maximum": 214.613
+        },
+        "opening_wall_ms": {
+          "median": 686.139,
+          "p95": 691.185,
+          "maximum": 806.013
+        },
+        "last_turn_wall_ms": [
+          52.446,
+          43.583,
+          58.969,
+          67.076
+        ]
+      },
+      "934422777": {
+        "rounds": 4,
+        "regular_samples": 52,
+        "over_75ms": 0,
+        "wall_ms": {
+          "median": 52.539,
+          "p95": 65.048,
+          "maximum": 71.823
+        },
+        "thread_cycles_million": {
+          "median": 166.899,
+          "p95": 202.862,
+          "maximum": 211.827
+        },
+        "opening_wall_ms": {
+          "median": 762.458,
+          "p95": 763.666,
+          "maximum": 826.436
+        },
+        "last_turn_wall_ms": [
+          48.445,
+          58.797,
+          53.636,
+          66.753
+        ]
+      },
+      "933245933": {
+        "rounds": 4,
+        "regular_samples": 1776,
+        "over_75ms": 38,
+        "wall_ms": {
+          "median": 54.639,
+          "p95": 66.656,
+          "maximum": 117.435
+        },
+        "thread_cycles_million": {
+          "median": 173.291,
+          "p95": 196.204,
+          "maximum": 218.651
+        },
+        "opening_wall_ms": {
+          "median": 696.961,
+          "p95": 751.044,
+          "maximum": 778.32
+        },
+        "last_turn_wall_ms": [
+          53.468,
+          51.24,
+          54.25,
+          59.73
+        ]
+      }
+    },
+    "compact_math": {
+      "934421295": {
+        "rounds": 4,
+        "regular_samples": 708,
+        "over_75ms": 3,
+        "wall_ms": {
+          "median": 46.665,
+          "p95": 60.914,
+          "maximum": 82.495
+        },
+        "thread_cycles_million": {
+          "median": 151.113,
+          "p95": 192.699,
+          "maximum": 211.972
+        },
+        "opening_wall_ms": {
+          "median": 645.368,
+          "p95": 670.398,
+          "maximum": 776.133
+        },
+        "last_turn_wall_ms": [
+          50.185,
+          44.269,
+          49.81,
+          40.588
+        ]
+      },
+      "934422777": {
+        "rounds": 4,
+        "regular_samples": 52,
+        "over_75ms": 0,
+        "wall_ms": {
+          "median": 40.594,
+          "p95": 57.125,
+          "maximum": 67.58
+        },
+        "thread_cycles_million": {
+          "median": 131.982,
+          "p95": 179.791,
+          "maximum": 186.231
+        },
+        "opening_wall_ms": {
+          "median": 646.193,
+          "p95": 696.202,
+          "maximum": 708.578
+        },
+        "last_turn_wall_ms": [
+          54.078,
+          40.179,
+          44.57,
+          27.483
+        ]
+      },
+      "933245933": {
+        "rounds": 4,
+        "regular_samples": 1776,
+        "over_75ms": 6,
+        "wall_ms": {
+          "median": 51.186,
+          "p95": 63.083,
+          "maximum": 99.454
+        },
+        "thread_cycles_million": {
+          "median": 164.971,
+          "p95": 200.81,
+          "maximum": 231.023
+        },
+        "opening_wall_ms": {
+          "median": 642.037,
+          "p95": 674.413,
+          "maximum": 697.898
+        },
+        "last_turn_wall_ms": [
+          49.385,
+          42.642,
+          49.831,
+          50.272
+        ]
+      }
+    },
+    "journal_compact_math_post": {
+      "934421295": {
+        "rounds": 4,
+        "regular_samples": 708,
+        "over_75ms": 5,
+        "wall_ms": {
+          "median": 48.033,
+          "p95": 61.599,
+          "maximum": 108.315
+        },
+        "thread_cycles_million": {
+          "median": 155.782,
+          "p95": 195.605,
+          "maximum": 220.125
+        },
+        "opening_wall_ms": {
+          "median": 638.891,
+          "p95": 661.462,
+          "maximum": 713.334
+        },
+        "last_turn_wall_ms": [
+          60.633,
+          48.502,
+          64.144,
+          41.443
+        ]
+      },
+      "934422777": {
+        "rounds": 4,
+        "regular_samples": 52,
+        "over_75ms": 0,
+        "wall_ms": {
+          "median": 41.137,
+          "p95": 54.159,
+          "maximum": 67.226
+        },
+        "thread_cycles_million": {
+          "median": 133.462,
+          "p95": 176.38,
+          "maximum": 196.569
+        },
+        "opening_wall_ms": {
+          "median": 598.06,
+          "p95": 638.905,
+          "maximum": 653.595
+        },
+        "last_turn_wall_ms": [
+          67.226,
+          39.58,
+          43.806,
+          34.715
+        ]
+      },
+      "933245933": {
+        "rounds": 4,
+        "regular_samples": 1776,
+        "over_75ms": 16,
+        "wall_ms": {
+          "median": 50.411,
+          "p95": 62.491,
+          "maximum": 111.94
+        },
+        "thread_cycles_million": {
+          "median": 162.307,
+          "p95": 194.621,
+          "maximum": 227.659
+        },
+        "opening_wall_ms": {
+          "median": 628.824,
+          "p95": 637.836,
+          "maximum": 764.156
+        },
+        "last_turn_wall_ms": [
+          55.76,
+          55.079,
+          59.531,
+          34.135
+        ]
+      }
+    }
+  },
+  "rejected": {},
+  "fixed_inputs": {
+    "934421295": {
+      "turns": 178,
+      "num_outputs": 356,
+      "move_sha256": "6318c6f99416db10fa9ef9886e0a7064fbcd133b2c41c0bb7ad5134834d1c524"
+    },
+    "934422777": {
+      "turns": 14,
+      "num_outputs": 28,
+      "move_sha256": "0996b51c5d91dacbc79e63785659ea101978fe1640f1b28c9b40a5ff8d10bc33"
+    },
+    "933245933": {
+      "turns": 445,
+      "num_outputs": 890,
+      "move_sha256": "13ff85e141ae8f8b990fe8878fb343a981bc05881fd39cc424d991b9277bf698"
+    }
+  },
+  "run_proof_sha256": "761bf7f19f8a12fd52ea5d28e40d544f63978505dbe6414ac6672bc2ca13f55b",
+  "conditions": "Identical input streams, outputs and metered search events. Windows host concurrently running controlled races. Absolute wall-clock tail contains scheduling noise."
+}

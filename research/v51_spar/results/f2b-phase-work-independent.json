@@ -1,0 +1,406 @@
+{
+  "source_sha256": "9fbf4b893420efe3072998c84c9a2784204836fa2f59ccd6b8582a2261ca957a",
+  "profile": {
+    "price_ns": {
+      "evaluation": 5805,
+      "expansion": 2094,
+      "visit": 1,
+      "level": 44,
+      "choice": 1,
+      "simulation": 1849,
+      "collision": 0,
+      "copy": 240,
+      "startup": 4675510
+    },
+    "training_rate": 2.001454576546389,
+    "training_map": "138639410",
+    "exact_quota_samples": 362
+  },
+  "prefix_turns": 8,
+  "games": {
+    "108978554#0": {
+      "previous": {
+        "turns": 178,
+        "nodes": {
+          "server": 1097503,
+          "local": 1205751,
+          "total_error_pct": 9.86,
+          "median_abs_turn_error_pct": 7.22
+        },
+        "iterations": {
+          "server": 1530680,
+          "local": 1629896,
+          "total_error_pct": 6.48,
+          "median_abs_turn_error_pct": 7.22
+        }
+      },
+      "previous_prefix": {
+        "rate_permille": 889,
+        "turns": 178,
+        "nodes": {
+          "server": 1097503,
+          "local": 1070743,
+          "total_error_pct": -2.44,
+          "median_abs_turn_error_pct": 5.16
+        },
+        "iterations": {
+          "server": 1530680,
+          "local": 1432600,
+          "total_error_pct": -6.41,
+          "median_abs_turn_error_pct": 5.2
+        }
+      },
+      "fitted": {
+        "turns": 178,
+        "nodes": {
+          "server": 1097503,
+          "local": 1201216,
+          "total_error_pct": 9.45,
+          "median_abs_turn_error_pct": 7.06
+        },
+        "iterations": {
+          "server": 1530680,
+          "local": 1600192,
+          "total_error_pct": 4.54,
+          "median_abs_turn_error_pct": 7.11
+        }
+      },
+      "fitted_prefix": {
+        "rate_permille": 892,
+        "turns": 178,
+        "nodes": {
+          "server": 1097503,
+          "local": 1070392,
+          "total_error_pct": -2.47,
+          "median_abs_turn_error_pct": 5.16
+        },
+        "iterations": {
+          "server": 1530680,
+          "local": 1411312,
+          "total_error_pct": -7.8,
+          "median_abs_turn_error_pct": 5.2
+        }
+      },
+      "phase_prefix": {
+        "pred_rate_permille": 893,
+        "response_rate_permille": 889,
+        "turns": 178,
+        "nodes": {
+          "server": 1097503,
+          "local": 1070163,
+          "total_error_pct": -2.49,
+          "median_abs_turn_error_pct": 5.1
+        },
+        "iterations": {
+          "server": 1530680,
+          "local": 1411032,
+          "total_error_pct": -7.82,
+          "median_abs_turn_error_pct": 5.12
+        }
+      },
+      "native": {
+        "turns": 178,
+        "nodes": {
+          "server": 1097503,
+          "local": 1224941,
+          "total_error_pct": 11.61,
+          "median_abs_turn_error_pct": 13.34
+        },
+        "iterations": {
+          "server": 1530680,
+          "local": 1598288,
+          "total_error_pct": 4.42,
+          "median_abs_turn_error_pct": 13.38
+        }
+      }
+    },
+    "108978554#1": {
+      "previous": {
+        "turns": 179,
+        "nodes": {
+          "server": 1077890,
+          "local": 1197022,
+          "total_error_pct": 11.05,
+          "median_abs_turn_error_pct": 8.04
+        },
+        "iterations": {
+          "server": 2444208,
+          "local": 2421968,
+          "total_error_pct": -0.91,
+          "median_abs_turn_error_pct": 8.06
+        }
+      },
+      "previous_prefix": {
+        "rate_permille": 891,
+        "turns": 179,
+        "nodes": {
+          "server": 1077890,
+          "local": 1064824,
+          "total_error_pct": -1.21,
+          "median_abs_turn_error_pct": 4.67
+        },
+        "iterations": {
+          "server": 2444208,
+          "local": 2137880,
+          "total_error_pct": -12.53,
+          "median_abs_turn_error_pct": 4.77
+        }
+      },
+      "fitted": {
+        "turns": 179,
+        "nodes": {
+          "server": 1077890,
+          "local": 1192670,
+          "total_error_pct": 10.65,
+          "median_abs_turn_error_pct": 7.66
+        },
+        "iterations": {
+          "server": 2444208,
+          "local": 2492400,
+          "total_error_pct": 1.97,
+          "median_abs_turn_error_pct": 7.68
+        }
+      },
+      "fitted_prefix": {
+        "rate_permille": 893,
+        "turns": 179,
+        "nodes": {
+          "server": 1077890,
+          "local": 1063347,
+          "total_error_pct": -1.35,
+          "median_abs_turn_error_pct": 4.67
+        },
+        "iterations": {
+          "server": 2444208,
+          "local": 2206512,
+          "total_error_pct": -9.72,
+          "median_abs_turn_error_pct": 4.82
+        }
+      },
+      "phase_prefix": {
+        "pred_rate_permille": 896,
+        "response_rate_permille": 880,
+        "turns": 179,
+        "nodes": {
+          "server": 1077890,
+          "local": 1061493,
+          "total_error_pct": -1.52,
+          "median_abs_turn_error_pct": 4.81
+        },
+        "iterations": {
+          "server": 2444208,
+          "local": 2202352,
+          "total_error_pct": -9.9,
+          "median_abs_turn_error_pct": 5.05
+        }
+      },
+      "native": {
+        "turns": 179,
+        "nodes": {
+          "server": 1077890,
+          "local": 850025,
+          "total_error_pct": -21.14,
+          "median_abs_turn_error_pct": 26.23
+        },
+        "iterations": {
+          "server": 2444208,
+          "local": 1383528,
+          "total_error_pct": -43.4,
+          "median_abs_turn_error_pct": 27.2
+        }
+      }
+    },
+    "602464463#0": {
+      "previous": {
+        "turns": 312,
+        "nodes": {
+          "server": 1909398,
+          "local": 2108673,
+          "total_error_pct": 10.44,
+          "median_abs_turn_error_pct": 6.81
+        },
+        "iterations": {
+          "server": 2935184,
+          "local": 3110560,
+          "total_error_pct": 5.97,
+          "median_abs_turn_error_pct": 6.8
+        }
+      },
+      "previous_prefix": {
+        "rate_permille": 853,
+        "turns": 312,
+        "nodes": {
+          "server": 1909398,
+          "local": 1797034,
+          "total_error_pct": -5.88,
+          "median_abs_turn_error_pct": 9.56
+        },
+        "iterations": {
+          "server": 2935184,
+          "local": 2639720,
+          "total_error_pct": -10.07,
+          "median_abs_turn_error_pct": 9.61
+        }
+      },
+      "fitted": {
+        "turns": 312,
+        "nodes": {
+          "server": 1909398,
+          "local": 2102009,
+          "total_error_pct": 10.09,
+          "median_abs_turn_error_pct": 6.51
+        },
+        "iterations": {
+          "server": 2935184,
+          "local": 3206112,
+          "total_error_pct": 9.23,
+          "median_abs_turn_error_pct": 6.51
+        }
+      },
+      "fitted_prefix": {
+        "rate_permille": 855,
+        "turns": 312,
+        "nodes": {
+          "server": 1909398,
+          "local": 1795753,
+          "total_error_pct": -5.95,
+          "median_abs_turn_error_pct": 9.61
+        },
+        "iterations": {
+          "server": 2935184,
+          "local": 2728128,
+          "total_error_pct": -7.05,
+          "median_abs_turn_error_pct": 9.62
+        }
+      },
+      "phase_prefix": {
+        "pred_rate_permille": 872,
+        "response_rate_permille": 825,
+        "turns": 312,
+        "nodes": {
+          "server": 1909398,
+          "local": 1803125,
+          "total_error_pct": -5.57,
+          "median_abs_turn_error_pct": 9.2
+        },
+        "iterations": {
+          "server": 2935184,
+          "local": 2737976,
+          "total_error_pct": -6.72,
+          "median_abs_turn_error_pct": 9.22
+        }
+      },
+      "native": {
+        "turns": 312,
+        "nodes": {
+          "server": 1909398,
+          "local": 1546140,
+          "total_error_pct": -19.02,
+          "median_abs_turn_error_pct": 37.84
+        },
+        "iterations": {
+          "server": 2935184,
+          "local": 2302752,
+          "total_error_pct": -21.55,
+          "median_abs_turn_error_pct": 37.84
+        }
+      }
+    },
+    "602464463#1": {
+      "previous": {
+        "turns": 312,
+        "nodes": {
+          "server": 1907811,
+          "local": 2113125,
+          "total_error_pct": 10.76,
+          "median_abs_turn_error_pct": 7.04
+        },
+        "iterations": {
+          "server": 2937904,
+          "local": 3051112,
+          "total_error_pct": 3.85,
+          "median_abs_turn_error_pct": 7.07
+        }
+      },
+      "previous_prefix": {
+        "rate_permille": 824,
+        "turns": 312,
+        "nodes": {
+          "server": 1907811,
+          "local": 1739870,
+          "total_error_pct": -8.8,
+          "median_abs_turn_error_pct": 12.41
+        },
+        "iterations": {
+          "server": 2937904,
+          "local": 2495176,
+          "total_error_pct": -15.07,
+          "median_abs_turn_error_pct": 12.44
+        }
+      },
+      "fitted": {
+        "turns": 312,
+        "nodes": {
+          "server": 1907811,
+          "local": 2106647,
+          "total_error_pct": 10.42,
+          "median_abs_turn_error_pct": 6.7
+        },
+        "iterations": {
+          "server": 2937904,
+          "local": 3149480,
+          "total_error_pct": 7.2,
+          "median_abs_turn_error_pct": 6.7
+        }
+      },
+      "fitted_prefix": {
+        "rate_permille": 826,
+        "turns": 312,
+        "nodes": {
+          "server": 1907811,
+          "local": 1738915,
+          "total_error_pct": -8.85,
+          "median_abs_turn_error_pct": 12.48
+        },
+        "iterations": {
+          "server": 2937904,
+          "local": 2582552,
+          "total_error_pct": -12.1,
+          "median_abs_turn_error_pct": 12.56
+        }
+      },
+      "phase_prefix": {
+        "pred_rate_permille": 817,
+        "response_rate_permille": 855,
+        "turns": 312,
+        "nodes": {
+          "server": 1907811,
+          "local": 1743073,
+          "total_error_pct": -8.63,
+          "median_abs_turn_error_pct": 12.2
+        },
+        "iterations": {
+          "server": 2937904,
+          "local": 2589008,
+          "total_error_pct": -11.88,
+          "median_abs_turn_error_pct": 12.23
+        }
+      },
+      "native": {
+        "turns": 312,
+        "nodes": {
+          "server": 1907811,
+          "local": 4670023,
+          "total_error_pct": 144.78,
+          "median_abs_turn_error_pct": 147.1
+        },
+        "iterations": {
+          "server": 2937904,
+          "local": 6511120,
+          "total_error_pct": 121.62,
+          "median_abs_turn_error_pct": 147.17
+        }
+      }
+    }
+  }
+}

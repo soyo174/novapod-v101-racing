@@ -1,0 +1,78 @@
+{
+  "source": {
+    "base": "e1426e9334f269832d49500f18adb9ede30b85d506941cbe2602c43b2116115e",
+    "candidate": "e3f7744d81309e6ecf171484cb5a58b8404130eb99805e8a77bff9cf93fd15b2"
+  },
+  "tick_us": 12,
+  "repeats": 3,
+  "replays": {
+    "934196416": {
+      "turns": 64,
+      "ordinary_iterations": 1119579.0
+    },
+    "934184722": {
+      "turns": 64,
+      "ordinary_iterations": 1128425.0
+    },
+    "934184187": {
+      "turns": 64,
+      "ordinary_iterations": 1123534.0
+    }
+  },
+  "ordinary": {
+    "base": {
+      "samples": 567,
+      "median_ms": 83.448,
+      "p95_ms": 108.415,
+      "median_cycles": 273474473
+    },
+    "candidate": {
+      "samples": 567,
+      "median_ms": 84.003,
+      "p95_ms": 120.84,
+      "median_cycles": 275128709
+    }
+  },
+  "per_game": {
+    "base": {
+      "934196416": {
+        "samples": 189,
+        "median_ms": 81.953,
+        "p95_ms": 107.39,
+        "median_cycles": 269090153
+      },
+      "934184722": {
+        "samples": 189,
+        "median_ms": 84.137,
+        "p95_ms": 105.83,
+        "median_cycles": 274003153
+      },
+      "934184187": {
+        "samples": 189,
+        "median_ms": 83.796,
+        "p95_ms": 110.297,
+        "median_cycles": 274790089
+      }
+    },
+    "candidate": {
+      "934196416": {
+        "samples": 189,
+        "median_ms": 83.42,
+        "p95_ms": 121.036,
+        "median_cycles": 273652344
+      },
+      "934184722": {
+        "samples": 189,
+        "median_ms": 84.723,
+        "p95_ms": 121.725,
+        "median_cycles": 278007669
+      },
+      "934184187": {
+        "samples": 189,
+        "median_ms": 84.226,
+        "p95_ms": 107.389,
+        "median_cycles": 275370159
+      }
+    }
+  }
+}
