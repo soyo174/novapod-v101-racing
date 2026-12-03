@@ -1,4 +1,23 @@
-# NovaPod V101 · Mad Pod Racing
+# NovaPod · Mad Pod Racing (V101 → V105.1)
+
+**最新版本 V105.1**（[完整提交源码](versions/novapod_v105_1.cpp)，`99,966 / 100,000` UTF-16，CodinGame 提交 `41887535`）在 **V105.0**（Legend **`#7` / `49.84` / `165W-0D-67L (71.12%)`**，`vs #16+ 84-0`，提交 `41886440`）基础上进一步修复了三项深层搜索与救援漏招：过点救援分支 `l[65]→l[98]` 栈越界与 `7×7` 双车联合解码、`rm_widen` 限时截断评分混排、以及深层 `bp4_j49` 双车护盾第 4 格相互覆盖。
+
+- **完整复现与接手指南**：[HANDOFF_V105.md](HANDOFF_V105.md)（含一键重建、双机制评测、自对弈训练打包闭环、避坑清单与下一步路线）
+- **V104 / V105 实验档案**：[V104_EXPERIMENTS.md](V104_EXPERIMENTS.md) · [V105_EXPERIMENTS.md](V105_EXPERIMENTS.md) · [V105.1 源码与负局审计](research/v105_challenge/joint_audit.md)
+- **可复现研发流水线**：`research/v105_pipeline/`（含可读源码 `v105_sym98_v2.cpp`、权重串、NetV5 编解码器、PyTorch QAT 训练器、自对弈生成器、`<100k` 打包器与双机制评测脚本）
+
+### V105 快速复现命令
+~~~sh
+# 1) 从 V105.0 (41886440) 逐字节重建 V105.1
+python research/v105_challenge/build_candidate.py --bp4-shield bin/rebuilt_v105_1.cpp
+
+# 2) 运行 4 类 (8 组) bp4_j49 护盾覆盖前后对照单测 + C++17 O3/AVX2 编译与权重核对
+python research/v105_pipeline/verify_bp4_shield.py
+~~~
+
+---
+
+## 历史基线：NovaPod V101 · Mad Pod Racing
 
 **正式候选 V101 对原版 V100 取得 38/50 场实战胜，胜率 76%。** 它在 25 张地图上交换起点，内侧 21/25 胜，外侧 17/25 胜。余下的 12 场包括 10 场实战负、1 场仅 V100 程序超时和 1 场双方程序超时。CodinGame Legend 已接收该版本，提交编号为 **41876343**。平台读回的源码与定版文件逐字节相同。[完整 C++ 源码](versions/novapod_submit_v101_candidate.cpp) · [定版记录](research/v90_challenge/resident_results/release.json) · [线上回执](research/v90_challenge/resident_results/codingame_submission.json)
 
