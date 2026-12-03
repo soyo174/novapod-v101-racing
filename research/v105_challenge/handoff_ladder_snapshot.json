@@ -1,0 +1,37 @@
+{
+  "observed_utc": "2026-12-03T09:59:49.233897+00:00",
+  "submission_id": 41888853,
+  "server_source_sha256": "e1426e9334f269832d49500f18adb9ede30b85d506941cbe2602c43b2116115e",
+  "current": true,
+  "progress": {
+    "submission_id": 41888853,
+    "rank": 6,
+    "percentage": 100,
+    "score": 49.27,
+    "league": "Legend",
+    "in_progress": false
+  },
+  "leaders": [
+    {
+      "rank": 1,
+      "nickname": "AllanB",
+      "agent_id": 6836423,
+      "score": 61.82,
+      "percentage": 100
+    },
+    {
+      "rank": 2,
+      "nickname": "Daporan",
+      "agent_id": 6800686,
+      "score": 57.43,
+      "percentage": 100
+    },
+    {
+      "rank": 3,
+      "nickname": "MLAW",
+      "agent_id": 6950949,
+      "score": 53.66,
+      "percentage": 100
+    }
+  ]
+}

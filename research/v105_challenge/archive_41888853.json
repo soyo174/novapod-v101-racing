@@ -1,0 +1,18 @@
+{
+  "archive": "data/v105_research_41888853.zip",
+  "sha256": "56b51f31b9babcb145c7e9a9fbde8be41214a1e9c27dbef3cbf531c4187d1f51",
+  "bytes": 7024761,
+  "entries": {
+    "local_replay": 123,
+    "official_ladder": 265,
+    "battle_index": 4,
+    "official_test": 34,
+    "submission_record": 4,
+    "raw_forks": 1
+  },
+  "unique_games": {
+    "local_replay": 62,
+    "official_ladder": 265,
+    "official_test": 34
+  }
+}

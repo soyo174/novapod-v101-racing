@@ -1,0 +1,216 @@
+{
+  "observed_utc": "2026-12-03T10:00:06.885320+00:00",
+  "submission_id": 41888853,
+  "finished_games_listed": 240,
+  "totals": {
+    "AllanB": {
+      "W": 1,
+      "D": 0,
+      "L": 9
+    },
+    "MLAW": {
+      "W": 2,
+      "D": 0,
+      "L": 2
+    },
+    "Daporan": {
+      "W": 6,
+      "D": 0,
+      "L": 12
+    }
+  },
+  "matches": [
+    {
+      "game_id": 934169279,
+      "opponent": "AllanB",
+      "opponent_agent": 6836423,
+      "result": "W"
+    },
+    {
+      "game_id": 934169278,
+      "opponent": "AllanB",
+      "opponent_agent": 6836423,
+      "result": "L"
+    },
+    {
+      "game_id": 934164243,
+      "opponent": "AllanB",
+      "opponent_agent": 6836423,
+      "result": "L"
+    },
+    {
+      "game_id": 934164242,
+      "opponent": "AllanB",
+      "opponent_agent": 6836423,
+      "result": "L"
+    },
+    {
+      "game_id": 934163865,
+      "opponent": "MLAW",
+      "opponent_agent": 6950949,
+      "result": "W"
+    },
+    {
+      "game_id": 934163864,
+      "opponent": "MLAW",
+      "opponent_agent": 6950949,
+      "result": "W"
+    },
+    {
+      "game_id": 934158631,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "W"
+    },
+    {
+      "game_id": 934158630,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934153818,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "W"
+    },
+    {
+      "game_id": 934153817,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934148430,
+      "opponent": "AllanB",
+      "opponent_agent": 6836423,
+      "result": "L"
+    },
+    {
+      "game_id": 934148429,
+      "opponent": "AllanB",
+      "opponent_agent": 6836423,
+      "result": "L"
+    },
+    {
+      "game_id": 934143111,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934143108,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "W"
+    },
+    {
+      "game_id": 934117761,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934117760,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934116860,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934116858,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934115297,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "W"
+    },
+    {
+      "game_id": 934115296,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934111719,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934111718,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934107742,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "W"
+    },
+    {
+      "game_id": 934107741,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "W"
+    },
+    {
+      "game_id": 934099242,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934099241,
+      "opponent": "Daporan",
+      "opponent_agent": 6800686,
+      "result": "L"
+    },
+    {
+      "game_id": 934093237,
+      "opponent": "AllanB",
+      "opponent_agent": 6836423,
+      "result": "L"
+    },
+    {
+      "game_id": 934093235,
+      "opponent": "AllanB",
+      "opponent_agent": 6836423,
+      "result": "L"
+    },
+    {
+      "game_id": 934092946,
+      "opponent": "MLAW",
+      "opponent_agent": 6950949,
+      "result": "L"
+    },
+    {
+      "game_id": 934092945,
+      "opponent": "MLAW",
+      "opponent_agent": 6950949,
+      "result": "L"
+    },
+    {
+      "game_id": 934092363,
+      "opponent": "AllanB",
+      "opponent_agent": 6836423,
+      "result": "L"
+    },
+    {
+      "game_id": 934092362,
+      "opponent": "AllanB",
+      "opponent_agent": 6836423,
+      "result": "L"
+    }
+  ]
+}
