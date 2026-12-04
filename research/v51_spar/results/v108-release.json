@@ -27,10 +27,12 @@
   "codingame": {
     "puzzle": "mad-pod-racing",
     "language": "C++",
-    "submission_id": null,
-    "status": "pending",
-    "last_verified_submission": 41902515,
-    "reason": "Local browser could not reach or verify the editor. No submit action was sent."
+    "submission_id": 41908633,
+    "status": "verified",
+    "previous_verified_submission": 41902515,
+    "submitted_at": "2026-12-04T02:33:04.834Z",
+    "server_source_sha256": "dace0dd5d9a97e40954fec5b01e59a90a7bcdc129b24db78fc56a1bb5e85fb22",
+    "receipt": "research/v51_spar/results/v108-ladder-receipt.json"
   },
   "qualification": {
     "status": "pending",

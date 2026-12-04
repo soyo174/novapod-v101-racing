@@ -2,7 +2,7 @@
 
 V108 使用 V105.1 的冻结网络和权重。近身时用连续两道检查点的估值修正根矩阵，预测两队仍分开时根据逐拍观测校准对手应手。根节点、深层、救援和正式发令使用每队 49 个联合动作。提交源码包含 99,984 个 UTF-16 单元。[V108 完整源码](versions/novapod_v108_lattice.cpp)
 
-GitHub 的文件 SHA-256 为 `dace0dd5d9a97e40954fec5b01e59a90a7bcdc129b24db78fc56a1bb5e85fb22`。CodinGame 编辑器连接超时，发布时 V108 等待天梯提交。最后一次确认的天梯提交为 V107，编号 41902515。[V108 发布记录](research/v51_spar/results/v108-release.json) · [V107 平台回执](research/v51_spar/results/v107-ladder-receipt.json)
+CodinGame 已接收 V108，提交编号为 41908633。官方 API 读回的源码与 GitHub 文件逐字节一致，SHA-256 为 `dace0dd5d9a97e40954fec5b01e59a90a7bcdc129b24db78fc56a1bb5e85fb22`。[V108 发布记录](research/v51_spar/results/v108-release.json) · [V108 天梯回执](research/v51_spar/results/v108-ladder-receipt.json)
 
 ## 本地对照
 
