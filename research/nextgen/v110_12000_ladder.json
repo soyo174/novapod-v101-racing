@@ -1,0 +1,108 @@
+{
+  "submission": {
+    "puzzle": "mad-pod-racing",
+    "language": "C++",
+    "submission_id": 41909704,
+    "previous_submission_id": 41908921,
+    "source_sha256": "dca60b7deafdb496badbfdfa00928bbde22eb1fb52737a106f44602d0ccd9204",
+    "source_utf16_units": 99986,
+    "submitted_response": {
+      "submission_id": 41909704,
+      "progress_url": "/api/v1/puzzles/mad-pod-racing/progress",
+      "limits": {
+        "submits": {
+          "name": "submits_5m",
+          "limit": 5,
+          "used": 1,
+          "remaining": 4,
+          "window_seconds": 300,
+          "resets_in_seconds": 300
+        },
+        "test_games": {
+          "name": "test_games_1m",
+          "limit": 10,
+          "used": 0,
+          "remaining": 10,
+          "window_seconds": 60,
+          "resets_in_seconds": 0
+        },
+        "requests": {
+          "name": "requests_1m",
+          "limit": 120,
+          "used": 3,
+          "remaining": 117,
+          "window_seconds": 60,
+          "resets_in_seconds": 59
+        }
+      }
+    },
+    "utc_checked_at": "2026-12-04T06:09:59.514911+00:00",
+    "verified_readback_sha256": "dca60b7deafdb496badbfdfa00928bbde22eb1fb52737a106f44602d0ccd9204",
+    "submitted_at": null,
+    "initial_progress": {
+      "submission_id": 41909704,
+      "rank": 5,
+      "score": 48.79,
+      "percentage": 0,
+      "league": "Legend",
+      "in_progress": true
+    }
+  },
+  "packing": {
+    "source_sha256": "52ac6c6fbbafea3fb22db7f0e98846f98dcdf0cdecbe9e8b29e30d0de28d3135",
+    "packed_sha256": "dca60b7deafdb496badbfdfa00928bbde22eb1fb52737a106f44602d0ccd9204",
+    "preprocessed_sha256": "10c86102c091c3f6a0c27e3cc960412f957ab47e954e519877b16c3e66f9eb95",
+    "tokens": 467553,
+    "raw_pack_units": 100747,
+    "final_pack_units": 99986,
+    "private_names": {
+      "reviewRootAlternatives": "亙",
+      "firstFreshSearchNode": "乜",
+      "experimentalVisits": "丈",
+      "primeOpeningMatrix": "仃",
+      "rootOpponentPolicy": "乩",
+      "VisitSquareRoots": "乼",
+      "sameLatticeChild": "仒",
+      "workMilliseconds": "丂",
+      "LatticeSteering": "乿",
+      "limitRevolution": "串",
+      "rootReviewValue": "仝",
+      "stepLatticeMove": "乀",
+      "latticeCommand": "事",
+      "initialVisits": "五",
+      "sameViewValue": "亍",
+      "steeringEpoch": "也",
+      "searchTimeUp": "亖",
+      "widenLattice": "乯",
+      "phaseBudget": "乺",
+      "shortlisted": "両",
+      "contenders": "丅",
+      "rivalOrder": "丘",
+      "rootPolicy": "亲",
+      "incumbent": "丹",
+      "magnitude": "亓",
+      "refreshed": "云",
+      "rivalMass": "中",
+      "deadline": "丸",
+      "expected": "仰",
+      "features": "仪",
+      "forecast": "令",
+      "visitCap": "乽"
+    },
+    "weights_sha256": "d9761ad8eb73d612dc63d2cf5b5d469b1fb64d51ee6c1f39346f1bb9f7cf466e"
+  },
+  "local_replay_timing": {
+    "935221899": {
+      "turns": 24,
+      "first_ms": 926.062,
+      "max_regular_ms": 66.246,
+      "regular_over_75ms": 0
+    },
+    "935222492": {
+      "turns": 24,
+      "first_ms": 925.982,
+      "max_regular_ms": 67.458,
+      "regular_over_75ms": 0
+    }
+  }
+}

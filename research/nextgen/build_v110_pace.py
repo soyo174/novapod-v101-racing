@@ -71,9 +71,28 @@ double workMilliseconds(){return phaseBudget*experimentalVisits/visitCap;}''')
                 f"visitCap=n==1?{opening}:{visits};phaseBudget=n==1?700.:54.;樀(n,m,e);")
 
 
-def build(visits=None,opening=65536,pace=False,trace=False,ablation=None):
+def ladder_limits(code):
+    # The unpacked bot already sets its deadlines to 925 ms and 69 ms.
+    # Leave the last three milliseconds of those budgets to choose and print moves.
+    code = once(code, "if((n==1?EB1:刓)>0)灺=1e9;", "")
+    code = once(code, "double workMilliseconds(){return phaseBudget*experimentalVisits/visitCap;}",
+                "bool searchTimeUp(){return 勤()>=灺-3.;}\n"
+                "double workMilliseconds(){return searchTimeUp()?phaseBudget:phaseBudget*experimentalVisits/visitCap;}")
+    code = once(code, "if(experimentalVisits>=visitCap)return 0;",
+                "if(experimentalVisits>=visitCap||searchTimeUp())return 0;")
+    # Both full-precision source literals round to the same binary64 value.
+    # The shorter acos approximation is kept at its original precision.
+    code = once(code, "#include <immintrin.h>\n#endif\n",
+                "#include <immintrin.h>\n#endif\n#define pi 3.141592653589793\n")
+    code = once(code, "-k*3.141592653589793)", "-k*pi)")
+    return once(code, "凗=3.14159265358979323846;", "凗=pi;")
+
+
+def build(visits=None,opening=65536,pace=False,trace=False,ablation=None,ladder=False):
     if ablation is not None and (ablation not in VALUE_ABLATIONS or pace):
         raise ValueError("Select one scoring variant")
+    if ladder and visits is None:
+        raise ValueError("Choose a visit cap for the ladder candidate")
     code = original()
     if pace or ablation:
         code = pace_score(code,ablation)
@@ -82,6 +101,8 @@ def build(visits=None,opening=65536,pace=False,trace=False,ablation=None):
         code = once(code,"樀(n,m,e);","experimentalVisits=0;樀(n,m,e);")
     if visits is not None:
         code = fixed_work(code,visits,opening)
+    if ladder:
+        code = ladder_limits(code)
     if trace:
         code = once(code,"樀(n,m,e);",
                     '樀(n,m,e);fprintf(stderr,"work %d %d %.4f\\n",n,experimentalVisits,勤());')
@@ -97,8 +118,9 @@ if __name__=="__main__":
     scoring.add_argument("--pace",action="store_true")
     scoring.add_argument("--ablation",choices=VALUE_ABLATIONS)
     p.add_argument("--trace",action="store_true")
+    p.add_argument("--ladder",action="store_true",help="Retain the real-time search deadlines for submission")
     a = p.parse_args()
-    code = build(a.visits,a.opening,a.pace,a.trace,a.ablation).encode()
+    code = build(a.visits,a.opening,a.pace,a.trace,a.ablation,a.ladder).encode()
     a.output.parent.mkdir(exist_ok=True,parents=True)
     a.output.write_bytes(code)
     print(sha256(code).hexdigest())

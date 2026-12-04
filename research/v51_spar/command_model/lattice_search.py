@@ -1,11 +1,17 @@
 """Use V105.1's frozen 7×7 policy for search, rescue, and emitted moves."""
 from argparse import ArgumentParser
+from collections import Counter
 from hashlib import sha256
 from pathlib import Path
 import re
 
 from v105_visits import V1051, faster_kernel
 from build import single
+from timing import TOKEN as BASE_CPP_TOKEN, pack_lines, separator
+
+
+HEX_FLOAT = r'0[xX](?:[0-9a-fA-F]+(?:\.[0-9a-fA-F]*)?|\.[0-9a-fA-F]+)[pP][+-]?\d+[fFlL]?'
+TOKEN = re.compile(HEX_FLOAT + '|' + BASE_CPP_TOKEN.pattern, BASE_CPP_TOKEN.flags)
 
 
 def rescue(source):
@@ -292,6 +298,116 @@ def retain_root_policy(source):
 
 def model_literal(source):
     return re.search(r'NN_WEIGHTS\[\]="([^"]+)"',source)[1]
+
+
+def lattice_token_separator(left,right):
+    literal=(left[0] in ('"',"'") or left[0].isdigit() or (left.startswith('.') and left[1:2].isdigit()))
+    if literal and (right[0].isalnum() or right[0]=='_'):
+        return ' '
+    return separator(left,right,TOKEN)
+
+
+def join_lattice_lines(source):
+    lines=[]
+    previous=None
+    for line in source.split('\n'):
+        code=line and not line.lstrip().startswith('#') and '//' not in line and not line.endswith('\\')
+        if not code or len(line)>4096:
+            lines.append(line)
+            previous=None
+            continue
+        tokens=TOKEN.findall(line)
+        if previous is not None and len(lines[-1])+len(line)<4096:
+            lines[-1]+=lattice_token_separator(previous,tokens[0])+line
+        else:
+            lines.append(line)
+        previous=tokens[-1]
+    return '\n'.join(lines)
+
+
+def pack_identifiers(source,short=False,numbers=False):
+    lines=source.split('\n')
+    last_include=max(i for i,line in enumerate(lines) if line.lstrip().startswith('#include '))
+    conditional=re.compile(r'^[ \t]*#[ \t]*(if|ifdef|ifndef|endif)\b')
+    depth=0
+    for i,line in enumerate(lines):
+        match=conditional.match(line)
+        if match:
+            depth+=-1 if match[1]=='endif' else 1
+        if i>=last_include and depth==0:
+            header_end=i+1
+            break
+    reserved=set(re.findall(r'^[ \t]*#[ \t]*(?:define|undef)[ \t]+(\w+)',source,re.M))
+    identifier=re.compile(r'[A-Za-z][A-Za-z_0-9]{1,}' if short else r'[A-Za-z][A-Za-z_0-9]{2,}')
+    eligible=[]
+    continuation=False
+    for i,line in enumerate(lines):
+        if i>last_include and not continuation and not line.lstrip().startswith('#') and len(line)<=12000:
+            eligible.append(i)
+        continuation=line.endswith('\\')
+
+    def available(match):
+        word=match[0]
+        head=match.string[match.start()-1:match.start()] if match.start()>0 else ''
+        if numbers and len(word)>2 and (word[0].isdigit() or (word[0]=='.' and word[1].isdigit())):
+            tail=match.string[match.end():match.end()+1]
+            return not any(c.isalnum() or c in ('_','.') for c in (head,tail))
+        return identifier.fullmatch(word) and word not in reserved and not (head.isalnum() or head=='_')
+
+    counts=Counter(m[0] for i in eligible for m in TOKEN.finditer(lines[i]) if available(m))
+    profitable=sorted(((len(word)-1)*count-11-len(word),word) for word,count in counts.items())
+    used=set(source)
+    letters=(chr(code) for code in range(0x4e00,0xa000) if chr(code) not in used)
+    aliases={word:letter for (_,word),letter in zip((p for p in reversed(profitable) if p[0]>0),letters)}
+    for i in eligible:
+        lines[i]=TOKEN.sub(lambda m:aliases.get(m[0],m[0]) if available(m) else m[0],lines[i])
+    definitions=[f'#define {letter} {word}' for word,letter in aliases.items()]
+    lines[header_end:header_end]=definitions
+    return '\n'.join(lines)
+
+
+def pack_candidate(source):
+    lines=source.split('\n')
+    last_include=max(i for i,line in enumerate(lines) if line.lstrip().startswith('#include '))
+    directive=re.compile(r'^#define ([\u4e00-\u9fff])\s+(.+)$')
+    matches=[]
+    for i,line in enumerate(lines):
+        match=directive.match(line)
+        if match and not line.endswith('\\'):
+            matches.append((i,*match.groups()))
+    counts=Counter(name for _,name,_ in matches)
+    definitions={name:(i,body) for i,name,body in matches if i>last_include and counts[name]==1}
+    keywords={'auto','bool','const','double','float','return','struct','void'}
+    aliases={body.strip():name for name,(_,body) in definitions.items() if body.strip() in keywords}
+    if aliases:
+        last_alias=max(definitions[name][0] for name in aliases.values())
+        for i in range(last_alias+1,len(lines)):
+            if not lines[i].lstrip().startswith('#') and len(lines[i])<=12000:
+                lines[i]=TOKEN.sub(lambda match: aliases.get(match[0],match[0]),lines[i])
+    definition_lines={i for i,_ in definitions.values()}
+    body='\n'.join(line for i,line in enumerate(lines) if i not in definition_lines)
+    live=set(TOKEN.findall(body)) & definitions.keys()
+    pending=set(live)
+    while pending:
+        name=pending.pop()
+        new=(set(TOKEN.findall(definitions[name][1])) & definitions.keys())-live
+        live.update(new)
+        pending.update(new)
+    unused={i for name,(i,_) in definitions.items() if name not in live}
+    remaining='\n'.join(line for i,line in enumerate(lines)
+                        if i not in unused and not line.lstrip().startswith('//'))
+    compact=pack_lines(remaining,lattice_token_separator,TOKEN)
+    if len(compact.encode('utf-16-le'))//2>100000:
+        compact=join_lattice_lines(compact)
+    if len(compact.encode('utf-16-le'))//2>100000:
+        compact=pack_identifiers(compact)
+    if len(compact.encode('utf-16-le'))//2>100000:
+        compact=pack_identifiers(compact,short=True)
+    if len(compact.encode('utf-16-le'))//2>100000:
+        compact=pack_identifiers(compact,short=True,numbers=True)
+    if model_literal(compact)!=model_literal(source):
+        raise ValueError('Packing changed the frozen network')
+    return compact
 
 
 def build(path,fast=False,widen=False,audited=False,cache=False,depth=False,selection=False,

@@ -60,3 +60,17 @@ python research/nextgen/v110_pace_windows.py (Get-Command g++).Source bin/nextge
 ```
 
 最后一条命令需要已有的官方 JSON 回放。以 [晚段位置表](rhea_late_v110.json) 的比赛 ID 从 CodinGame 的 `/games/{game_id}?format=json` 读取，保存成对应 ID 的文件名。
+
+## 12,000 次天梯版
+
+CodinGame 提交 `41909704` 使用 V110 原评分，首拍最多搜索 126,000 次，普通回合最多 12,000 次。在线采用原 V110 的首拍 925 毫秒和普通回合 69 毫秒截止线，主搜索提前 3 毫秒停下供选招和发令。真实时间先到时按已完成的搜索选招。回读源码与 [冻结的提交文件](../../versions/novapod_v110_12000.cpp) 逐字节一致。
+
+提交文件占 99,986 个 UTF-16 单元。`pi` 复用原有两个全精度圆周率字面量，这两个字面量的 `double` 值相同。打包用 GCC 核对词元和网络权重。两份旧录像的前 24 拍在本机检查发令格式与耗时，首拍最长 926.1 毫秒，普通回合最长 67.5 毫秒。[回执、打包核验和本地用时](v110_12000_ladder.json)
+
+从现有仓库的根目录用 Windows GCC 15.2.0 复现。如果只克隆了该研究分支，先获取 `origin/main`，使生成器能读取冻结的 V110 原始提交。
+
+```powershell
+python research/nextgen/build_v110_pace.py bin/nextgen/v110/visits-12000-ladder-raw.cpp --visits 12000 --opening 126000 --ladder
+python research/v51_spar/command_model/pack_x86_submission.py bin/nextgen/v110/visits-12000-ladder-raw.cpp bin/nextgen/v110/visits-12000-ladder.cpp --compiler g++
+Get-FileHash -Algorithm SHA256 bin/nextgen/v110/visits-12000-ladder.cpp
+```

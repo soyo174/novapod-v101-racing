@@ -18,16 +18,16 @@ def single(source, old, new):
     return source.replace(old, new)
 
 
-def pack_lines(source):
+def pack_lines(source, token_separator=separator, token_pattern=TOKEN):
     # Preserve directive boundaries, the packed model literal, and token boundaries.
     lines = []
     for line in source.split('\n'):
         if line.lstrip().startswith('#') or len(line) > 12000 or '//' in line:
             lines.append(line)
             continue
-        tokens = TOKEN.findall(line)
+        tokens = token_pattern.findall(line)
         if tokens:
-            lines.append(tokens[0] + ''.join(separator(a, b) + b for a, b in zip(tokens, tokens[1:])))
+            lines.append(tokens[0] + ''.join(token_separator(a, b) + b for a, b in zip(tokens, tokens[1:])))
     return '\n'.join(lines) + '\n'
 
 

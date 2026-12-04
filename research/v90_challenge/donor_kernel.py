@@ -8,10 +8,10 @@ TOKEN = re.compile(r'''"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|0[xX][0-9a-fA-F]+[uUl
 
 
 @functools.lru_cache(maxsize=65536)
-def separator(left, right):
+def separator(left, right, token_pattern=TOKEN):
     if (left[-1].isalnum() or left[-1]=='_') and (right[0].isalnum() or right[0]=='_'):
         return ' '
-    return ' ' if TOKEN.findall(left+right) != [left,right] else ''
+    return ' ' if token_pattern.findall(left+right) != [left,right] else ''
 
 
 def pack_model(code, headers):
