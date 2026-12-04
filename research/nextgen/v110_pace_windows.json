@@ -1,0 +1,830 @@
+{
+  "source_sha256": {
+    "12000": "2293e135a7e23982598a87f09c50501036bb593bfe75f3623d12dd1d3c90f021",
+    "24000": "26c98eede5b141ee068b4ed2426921dc938f5fb54841f3c450a1350d4998b788",
+    "pace": "e77ca37f5c95131545c26fb563a52491064c376914e03c409d4b82cb775b6010"
+  },
+  "opening_visits": 126000,
+  "regular_visits": {
+    "12000": 12000,
+    "24000": 24000,
+    "pace": 24000
+  },
+  "window": 24,
+  "visit_trace_game": 935221899,
+  "visit_traces": {
+    "12000": [
+      [
+        1,
+        126000,
+        633.7
+      ],
+      [
+        2,
+        12000,
+        62.864
+      ],
+      [
+        3,
+        12000,
+        52.161
+      ],
+      [
+        4,
+        12000,
+        49.909
+      ],
+      [
+        5,
+        12000,
+        51.289
+      ],
+      [
+        6,
+        12000,
+        50.038
+      ],
+      [
+        7,
+        12000,
+        50.647
+      ],
+      [
+        8,
+        12000,
+        51.557
+      ],
+      [
+        9,
+        12000,
+        49.121
+      ],
+      [
+        10,
+        12000,
+        49.599
+      ],
+      [
+        11,
+        12000,
+        50.455
+      ],
+      [
+        12,
+        12000,
+        49.215
+      ],
+      [
+        13,
+        12000,
+        47.397
+      ],
+      [
+        14,
+        12000,
+        59.576
+      ],
+      [
+        15,
+        12000,
+        52.061
+      ],
+      [
+        16,
+        12000,
+        52.529
+      ],
+      [
+        17,
+        12000,
+        47.546
+      ],
+      [
+        18,
+        12000,
+        49.385
+      ],
+      [
+        19,
+        12000,
+        48.319
+      ],
+      [
+        20,
+        12000,
+        55.281
+      ],
+      [
+        21,
+        12000,
+        47.508
+      ],
+      [
+        22,
+        12000,
+        50.278
+      ],
+      [
+        23,
+        12000,
+        48.961
+      ],
+      [
+        24,
+        12000,
+        49.633
+      ],
+      [
+        25,
+        12000,
+        54.866
+      ],
+      [
+        26,
+        12000,
+        48.87
+      ],
+      [
+        27,
+        12000,
+        50.257
+      ],
+      [
+        28,
+        12000,
+        51.378
+      ],
+      [
+        29,
+        12000,
+        50.384
+      ],
+      [
+        30,
+        12000,
+        52.147
+      ],
+      [
+        31,
+        12000,
+        53.351
+      ],
+      [
+        32,
+        12000,
+        49.114
+      ]
+    ],
+    "24000": [
+      [
+        1,
+        126000,
+        845.426
+      ],
+      [
+        2,
+        24000,
+        135.248
+      ],
+      [
+        3,
+        24000,
+        127.351
+      ],
+      [
+        4,
+        24000,
+        133.738
+      ],
+      [
+        5,
+        24000,
+        134.063
+      ],
+      [
+        6,
+        24000,
+        142.152
+      ],
+      [
+        7,
+        24000,
+        142.605
+      ],
+      [
+        8,
+        24000,
+        144.029
+      ],
+      [
+        9,
+        24000,
+        116.198
+      ],
+      [
+        10,
+        24000,
+        142.139
+      ],
+      [
+        11,
+        24000,
+        150.055
+      ],
+      [
+        12,
+        24000,
+        129.021
+      ],
+      [
+        13,
+        24000,
+        132.59
+      ],
+      [
+        14,
+        24000,
+        139.665
+      ],
+      [
+        15,
+        24000,
+        138.722
+      ],
+      [
+        16,
+        24000,
+        116.196
+      ],
+      [
+        17,
+        24000,
+        130.887
+      ],
+      [
+        18,
+        24000,
+        112.137
+      ],
+      [
+        19,
+        24000,
+        116.944
+      ],
+      [
+        20,
+        24000,
+        119.595
+      ],
+      [
+        21,
+        24000,
+        116.155
+      ],
+      [
+        22,
+        24000,
+        124.119
+      ],
+      [
+        23,
+        24000,
+        132.627
+      ],
+      [
+        24,
+        24000,
+        132.186
+      ],
+      [
+        25,
+        24000,
+        124.997
+      ],
+      [
+        26,
+        24000,
+        146.565
+      ],
+      [
+        27,
+        24000,
+        134.701
+      ],
+      [
+        28,
+        24000,
+        122.17
+      ],
+      [
+        29,
+        24000,
+        122.641
+      ],
+      [
+        30,
+        24000,
+        109.683
+      ],
+      [
+        31,
+        24000,
+        129.718
+      ],
+      [
+        32,
+        24000,
+        140.476
+      ]
+    ],
+    "pace": [
+      [
+        1,
+        126000,
+        1004.402
+      ],
+      [
+        2,
+        24000,
+        175.561
+      ],
+      [
+        3,
+        24000,
+        162.373
+      ],
+      [
+        4,
+        24000,
+        152.193
+      ],
+      [
+        5,
+        24000,
+        172.054
+      ],
+      [
+        6,
+        24000,
+        137.726
+      ],
+      [
+        7,
+        24000,
+        146.201
+      ],
+      [
+        8,
+        24000,
+        157.438
+      ],
+      [
+        9,
+        24000,
+        184.162
+      ],
+      [
+        10,
+        24000,
+        154.218
+      ],
+      [
+        11,
+        24000,
+        160.945
+      ],
+      [
+        12,
+        24000,
+        144.703
+      ],
+      [
+        13,
+        24000,
+        153.265
+      ],
+      [
+        14,
+        24000,
+        129.055
+      ],
+      [
+        15,
+        24000,
+        126.323
+      ],
+      [
+        16,
+        24000,
+        144.676
+      ],
+      [
+        17,
+        24000,
+        138.95
+      ],
+      [
+        18,
+        24000,
+        155.5
+      ],
+      [
+        19,
+        24000,
+        158.141
+      ],
+      [
+        20,
+        24000,
+        142.816
+      ],
+      [
+        21,
+        24000,
+        147.061
+      ],
+      [
+        22,
+        24000,
+        150.013
+      ],
+      [
+        23,
+        24000,
+        153.866
+      ],
+      [
+        24,
+        24000,
+        161.819
+      ],
+      [
+        25,
+        24000,
+        145.611
+      ],
+      [
+        26,
+        24000,
+        148.001
+      ],
+      [
+        27,
+        24000,
+        134.497
+      ],
+      [
+        28,
+        24000,
+        149.453
+      ],
+      [
+        29,
+        24000,
+        154.845
+      ],
+      [
+        30,
+        24000,
+        160.304
+      ],
+      [
+        31,
+        24000,
+        115.989
+      ],
+      [
+        32,
+        24000,
+        145.913
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "game": 935220514,
+      "seat": 1,
+      "anchor": 58,
+      "trigger": "recorded_contact",
+      "course": "b141bd18c14ce5d5b7aae7000799e8af1574304b1853946814aacc84b9d3b8d6",
+      "12000": {
+        "own": 25,
+        "opponent": 10,
+        "own_gates": 0,
+        "opponent_gates": 2
+      },
+      "24000": {
+        "own": 25,
+        "opponent": 10,
+        "own_gates": 0,
+        "opponent_gates": 2
+      },
+      "pace": {
+        "own": 25,
+        "opponent": 10,
+        "own_gates": 0,
+        "opponent_gates": 2
+      }
+    },
+    {
+      "game": 935221899,
+      "seat": 0,
+      "anchor": 61,
+      "trigger": "recorded_contact",
+      "course": "37cc432513434d9e88e5a427f6ef018e50f5ac6deeb651811ebe056aab05258d",
+      "12000": {
+        "own": 17,
+        "opponent": 16,
+        "own_gates": 2,
+        "opponent_gates": 1
+      },
+      "24000": {
+        "own": 19,
+        "opponent": 16,
+        "own_gates": 1,
+        "opponent_gates": 2
+      },
+      "pace": {
+        "own": 15,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 935221989,
+      "seat": 1,
+      "anchor": 61,
+      "trigger": "recorded_contact",
+      "course": "86850a211ae41e460ac1303a95b247760cb1377f1e27a6f8a50e54d554f18ad7",
+      "12000": {
+        "own": 12,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      },
+      "24000": {
+        "own": 25,
+        "opponent": 25,
+        "own_gates": 0,
+        "opponent_gates": 0
+      },
+      "pace": {
+        "own": 18,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 935221990,
+      "seat": 0,
+      "anchor": 62,
+      "trigger": "recorded_contact",
+      "course": "86850a211ae41e460ac1303a95b247760cb1377f1e27a6f8a50e54d554f18ad7",
+      "12000": {
+        "own": 10,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      },
+      "24000": {
+        "own": 16,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "pace": {
+        "own": 7,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 935222492,
+      "seat": 1,
+      "anchor": 66,
+      "trigger": "recorded_contact",
+      "course": "ca3494af3a536c15b9047c2bab5b01a3b08e6924518b421ceee0c2c489323cca",
+      "12000": {
+        "own": 12,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "24000": {
+        "own": 15,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "pace": {
+        "own": 25,
+        "opponent": 25,
+        "own_gates": 0,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 935222587,
+      "seat": 1,
+      "anchor": 84,
+      "trigger": "recorded_contact",
+      "course": "fe16023272c64e1554fe42e9a295b3f538dbac87da0347b0d5f3a3ea4e261484",
+      "12000": {
+        "own": 15,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      },
+      "24000": {
+        "own": 16,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      },
+      "pace": {
+        "own": 18,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 935222774,
+      "seat": 1,
+      "anchor": 73,
+      "trigger": "recorded_contact",
+      "course": "e352d5e22367bc70454cfa0b00727b4a41cfee135fe8a7674bc7a1d8baa99543",
+      "12000": {
+        "own": 14,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      },
+      "24000": {
+        "own": 17,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "pace": {
+        "own": 11,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 935222775,
+      "seat": 0,
+      "anchor": 73,
+      "trigger": "recorded_contact",
+      "course": "e352d5e22367bc70454cfa0b00727b4a41cfee135fe8a7674bc7a1d8baa99543",
+      "12000": {
+        "own": 12,
+        "opponent": 3,
+        "own_gates": 1,
+        "opponent_gates": 1
+      },
+      "24000": {
+        "own": 12,
+        "opponent": 3,
+        "own_gates": 1,
+        "opponent_gates": 1
+      },
+      "pace": {
+        "own": 21,
+        "opponent": 3,
+        "own_gates": 1,
+        "opponent_gates": 1
+      }
+    },
+    {
+      "game": 935222922,
+      "seat": 1,
+      "anchor": 59,
+      "trigger": "recorded_contact",
+      "course": "89233a3973d5a9d3556e0a014a5e7297742bd619e17024c56e028010622a8cd3",
+      "12000": {
+        "own": 17,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "24000": {
+        "own": 18,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "pace": {
+        "own": 18,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 935223160,
+      "seat": 0,
+      "anchor": 59,
+      "trigger": "recorded_contact",
+      "course": "c26bfc7ebaa6fe359ec7898dffb3f5e8aa747be92329768a9515154863d0aac4",
+      "12000": {
+        "own": 2,
+        "opponent": 5,
+        "own_gates": 2,
+        "opponent_gates": 1
+      },
+      "24000": {
+        "own": 2,
+        "opponent": 5,
+        "own_gates": 2,
+        "opponent_gates": 1
+      },
+      "pace": {
+        "own": 2,
+        "opponent": 5,
+        "own_gates": 1,
+        "opponent_gates": 1
+      }
+    },
+    {
+      "game": 935223161,
+      "seat": 1,
+      "anchor": 59,
+      "trigger": "recorded_contact",
+      "course": "c26bfc7ebaa6fe359ec7898dffb3f5e8aa747be92329768a9515154863d0aac4",
+      "12000": {
+        "own": 10,
+        "opponent": 2,
+        "own_gates": 2,
+        "opponent_gates": 2
+      },
+      "24000": {
+        "own": 10,
+        "opponent": 2,
+        "own_gates": 2,
+        "opponent_gates": 2
+      },
+      "pace": {
+        "own": 8,
+        "opponent": 1,
+        "own_gates": 1,
+        "opponent_gates": 1
+      }
+    },
+    {
+      "game": 935224365,
+      "seat": 1,
+      "anchor": 73,
+      "trigger": "recorded_contact",
+      "course": "95ff6b8e3b2cfb2eb056d865966d5adc8f7c5ad1aaec745fdc5b3c14cf9f3872",
+      "12000": {
+        "own": 15,
+        "opponent": 12,
+        "own_gates": 2,
+        "opponent_gates": 1
+      },
+      "24000": {
+        "own": 15,
+        "opponent": 12,
+        "own_gates": 1,
+        "opponent_gates": 1
+      },
+      "pace": {
+        "own": 13,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 935225065,
+      "seat": 0,
+      "anchor": 75,
+      "trigger": "recorded_contact",
+      "course": "632747ef58aa15cbdc2c4d001a6667fae555b296649b08674dd1d188c0307619",
+      "12000": {
+        "own": 9,
+        "opponent": 4,
+        "own_gates": 2,
+        "opponent_gates": 1
+      },
+      "24000": {
+        "own": 12,
+        "opponent": 4,
+        "own_gates": 1,
+        "opponent_gates": 1
+      },
+      "pace": {
+        "own": 9,
+        "opponent": 4,
+        "own_gates": 1,
+        "opponent_gates": 1
+      }
+    }
+  ]
+}
