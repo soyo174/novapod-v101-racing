@@ -54,3 +54,17 @@ python -X utf8 -u "$replay/paired-200/run_paired.py" --v65 $v65 --compiler $comp
 ```
 
 搜索启用实时时限，换机器或系统负载会改变少量决定前的访问数。原始对战记录保存了胜负、结束原因和种子，复现包中的逐局录像包含坐标与双方动作。
+
+## 950/70 ms 天梯版
+
+CodinGame 提交 **41912217** 使用 `v110/weights.txt` 中第 11 轮导出的权重。首回合预算为 950 ms，常规回合为 70 ms，最后 3 ms 预留给选招和发令。两个阶段都按时间结束搜索。首回合获得更多初始树空间，常规回合继续复用子树，搜索期间按需扩容。[提交源码](../../../versions/novapod_v110_route1_950_70.cpp) · [天梯回执和本地复放](../v110_route1_950_70_ladder.json)
+
+本地用仓库的 GCC Windows 编译参数重放两份比赛的前 24 拍，打包后的程序全部正常发令。记录搜索量的同源构建在首回合分别完成 202,570 和 204,183 次搜索，常规回合最高 17,819 次。缩小初始树空间的独立复放触发了扩容并正常发令。打包源码占 99,993 个 UTF-16 单元，平台读回的源码与提交文件一致。
+
+从仓库根目录重建，生成器读取同一份冻结的权重和 V110 原始源码。
+
+```powershell
+python research/nextgen/build_v110_route1_ladder.py bin/nextgen/v110-route1-raw.cpp
+python research/v51_spar/command_model/pack_x86_submission.py bin/nextgen/v110-route1-raw.cpp bin/nextgen/v110-route1.cpp --compiler g++
+Get-FileHash -Algorithm SHA256 bin/nextgen/v110-route1.cpp
+```
