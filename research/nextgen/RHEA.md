@@ -56,3 +56,28 @@ python research/nextgen/build_rhea.py --eta bin/nextgen/rhea_eta.cpp
 python research/nextgen/measure_rhea_eta.py (Get-Command g++).Source bin/nextgen/referee.exe bin/nextgen/rhea_eta_results.json
 python research/nextgen/rhea_eta_windows.py (Get-Command g++).Source bin/nextgen/referee.exe bin/nextgen/rhea_eta_windows.json
 ```
+
+## V110 败局复演与陪练
+
+复盘使用 V110 提交 41908921 对 AllanB 的 14 场败局。13 场在本地复现了原胜负和回合数，覆盖 10 张赛道。935222588 的官方日志以程序超时结束，两边指令数量不同。13 场各取一个早段接近位置，再取一个第 60 拍以后、录像中后艇碰撞令我方领跑艇向门速度降低至少 100 的位置。晚段从该次接触前两拍开始。两组均接管己方 24 拍，每拍固定 256 次轨迹变异，对手沿用录像指令。[对手动作与碰撞记录](rhea_blocking_audit.json)
+
+| 候选与窗口 | 己方下一门更早／更晚／持平 | 截断后合计节省拍数 | 双方累计过门 |
+|---|---:|---:|---:|
+| 纯 ETA，早段 | — | — | 23 比 6 |
+| 几何封堵，早段 | 1／5／7 | −14 | 18 比 5 |
+| 近身拦截，早段 | 1／2／10 | −3 | 20 比 7 |
+| 赛程评分，早段 | 7／1／5 | 23 | 24 比 4 |
+| 纯 ETA，晚段 | — | — | 21 比 7 |
+| 近身拦截，晚段 | 4／4／5 | 5 | 21 比 7 |
+| 赛程评分，晚段 | 6／3／4 | 38 | 26 比 8 |
+
+几何封堵根据拦截线和门口站位给后艇备选应手。近身拦截用预测的我方首选做一拍四艇物理推演，只有备选动作能拖慢领跑艇时才改应手。覆盖检查用这 13 场 AllanB 录像以及 Daporan、FrancoisB、MLAW、Yizhi1026、fenrir 各四场新录像。AllanB 的 3,427 拍里，原两个应手覆盖后艇实录指令 2,549 拍，几何封堵为 2,473 拍，近身拦截为 2,541 拍。[早段配对](rhea_blocking_v110.json) · [近身拦截配对](rhea_intercept_v110.json) · [赛程评分配对](rhea_pace_v110.json) · [晚段配对](rhea_late_v110.json)
+
+`--pace` 将六拍末端的网络价值系数从 0.80 降至 0.25。原下一门 ETA 项之外，再给双方剩余赛程估计差的改善加权。原网络在同一局面交换双方视角后的零和值绝对误差均值为 0.0585，3,427 拍中有 3 拍双方视角同号且绝对值均超过 0.10。[价值检查](rhea_value_audit.json)
+
+使用 V20.0 和 V65 原版陪练换位。纯 ETA 每拍 256 次均为 0/16，赛程评分每拍 1,024 次均为 0/8、每拍 4,096 次均为 0/4。4,096 次组使用 1,000 毫秒本地常规回合等待上限。近身拦截在这组对 V20.0 赢 1/4，对 V65 赢 0/4。在录像 935221899 的同一组 127 个普通回合内，50 毫秒预算下纯 ETA 和近身拦截迭代中位数分别为 1,202 和 1,022。录像里的过门收益还没有转化为全局对战优势。[逐局赛果、来源摘要与迭代记录](rhea_spar_20261204.json)
+
+```powershell
+python research/nextgen/build_rhea.py --pace bin/nextgen/rhea_eta_pace.cpp
+python research/nextgen/build_rhea.py --pace --trials 4096 bin/nextgen/pace-4096-spar.cpp
+```

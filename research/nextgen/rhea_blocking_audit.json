@@ -1,0 +1,4924 @@
+{
+  "games": [
+    {
+      "game": 935220203,
+      "opponent": "fenrir",
+      "enemy": 6933497,
+      "seat": 1,
+      "archive_sha256": "cdb43c7ea3e5b25da3f7e34191ab6eca042a2ca1ffa06291170f27b0ae8c74cb",
+      "course": "2f58fcd7888f472cceb8cc0d180e9c239d7d3d7b430034db0141d0f63ff6270d",
+      "ending": "finish",
+      "counts": {
+        "turns": 228,
+        "prior_hits": 146,
+        "geometry_changed": 62,
+        "geometry_hits": 143,
+        "geometry_added_hits": 3,
+        "geometry_lost_hits": 6,
+        "geometry_changed_in_contact": 16,
+        "intercept_changed": 6,
+        "intercept_hits": 145,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 2,
+        "intercept_changed_in_contact": 2,
+        "contact_turns": 34,
+        "slowed_by_contact": 31,
+        "sped_up_by_contact": 1
+      },
+      "slowing_contacts": [
+        [
+          21,
+          -159.4
+        ],
+        [
+          23,
+          -146.0
+        ],
+        [
+          30,
+          -380.8
+        ],
+        [
+          33,
+          -313.0
+        ],
+        [
+          34,
+          -128.2
+        ],
+        [
+          36,
+          -178.2
+        ],
+        [
+          38,
+          -177.7
+        ],
+        [
+          40,
+          -201.6
+        ],
+        [
+          42,
+          -262.9
+        ],
+        [
+          44,
+          -312.2
+        ],
+        [
+          46,
+          -279.1
+        ],
+        [
+          47,
+          -400.3
+        ],
+        [
+          48,
+          -390.2
+        ],
+        [
+          50,
+          -181.1
+        ],
+        [
+          53,
+          -218.5
+        ],
+        [
+          139,
+          -550.1
+        ],
+        [
+          149,
+          -548.6
+        ],
+        [
+          152,
+          -465.0
+        ],
+        [
+          155,
+          -324.4
+        ],
+        [
+          158,
+          -431.1
+        ],
+        [
+          162,
+          -480.9
+        ],
+        [
+          165,
+          -528.3
+        ],
+        [
+          195,
+          -674.7
+        ],
+        [
+          204,
+          -765.7
+        ],
+        [
+          208,
+          -680.7
+        ],
+        [
+          212,
+          -380.4
+        ],
+        [
+          219,
+          -390.2
+        ],
+        [
+          221,
+          -327.9
+        ],
+        [
+          223,
+          -408.0
+        ],
+        [
+          226,
+          -371.0
+        ],
+        [
+          228,
+          -210.9
+        ]
+      ]
+    },
+    {
+      "game": 935220514,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 1,
+      "archive_sha256": "1b8f342c0a1ac947eeebe1dacb951a726b121513d8314c5c5a03ca119e7a97fe",
+      "course": "b141bd18c14ce5d5b7aae7000799e8af1574304b1853946814aacc84b9d3b8d6",
+      "ending": "finish",
+      "counts": {
+        "turns": 160,
+        "prior_hits": 86,
+        "geometry_changed": 42,
+        "geometry_hits": 81,
+        "geometry_added_hits": 2,
+        "geometry_lost_hits": 7,
+        "geometry_changed_in_contact": 17,
+        "intercept_changed": 3,
+        "intercept_hits": 86,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 1,
+        "contact_turns": 36,
+        "slowed_by_contact": 34
+      },
+      "slowing_contacts": [
+        [
+          10,
+          -292.5
+        ],
+        [
+          11,
+          -153.2
+        ],
+        [
+          13,
+          -176.4
+        ],
+        [
+          15,
+          -319.8
+        ],
+        [
+          18,
+          -506.7
+        ],
+        [
+          21,
+          -245.3
+        ],
+        [
+          24,
+          -492.3
+        ],
+        [
+          27,
+          -257.6
+        ],
+        [
+          28,
+          -186.7
+        ],
+        [
+          32,
+          -520.6
+        ],
+        [
+          45,
+          -303.2
+        ],
+        [
+          50,
+          -335.7
+        ],
+        [
+          55,
+          -380.1
+        ],
+        [
+          58,
+          -128.6
+        ],
+        [
+          59,
+          -191.1
+        ],
+        [
+          60,
+          -199.5
+        ],
+        [
+          61,
+          -195.8
+        ],
+        [
+          62,
+          -200.2
+        ],
+        [
+          63,
+          -199.8
+        ],
+        [
+          64,
+          -181.4
+        ],
+        [
+          66,
+          -158.7
+        ],
+        [
+          68,
+          -447.2
+        ],
+        [
+          71,
+          -222.7
+        ],
+        [
+          72,
+          -188.9
+        ],
+        [
+          74,
+          -444.1
+        ],
+        [
+          77,
+          -278.3
+        ],
+        [
+          83,
+          -285.5
+        ],
+        [
+          86,
+          -473.5
+        ],
+        [
+          117,
+          -171.6
+        ],
+        [
+          121,
+          -349.8
+        ],
+        [
+          128,
+          -469.2
+        ],
+        [
+          130,
+          -435.0
+        ],
+        [
+          132,
+          -441.0
+        ],
+        [
+          134,
+          -284.3
+        ]
+      ]
+    },
+    {
+      "game": 935221451,
+      "opponent": "fenrir",
+      "enemy": 6933497,
+      "seat": 1,
+      "archive_sha256": "34044bc92eda20bde2998099456242c5e1a418c5419587d70afecf48d5734580",
+      "course": "1ed9ac2e1552e20ad3e382e6702bce98e69d2d0194b49cf692b7c90fbfd4cdc9",
+      "ending": "finish",
+      "counts": {
+        "turns": 340,
+        "prior_hits": 249,
+        "geometry_changed": 120,
+        "geometry_hits": 240,
+        "geometry_added_hits": 6,
+        "geometry_lost_hits": 15,
+        "geometry_changed_in_contact": 22,
+        "intercept_changed": 15,
+        "intercept_hits": 246,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 4,
+        "intercept_changed_in_contact": 11,
+        "contact_turns": 44,
+        "slowed_by_contact": 42
+      },
+      "slowing_contacts": [
+        [
+          14,
+          -167.5
+        ],
+        [
+          20,
+          -130.8
+        ],
+        [
+          22,
+          -169.6
+        ],
+        [
+          25,
+          -150.7
+        ],
+        [
+          28,
+          -208.5
+        ],
+        [
+          30,
+          -159.7
+        ],
+        [
+          33,
+          -214.4
+        ],
+        [
+          35,
+          -262.4
+        ],
+        [
+          37,
+          -407.2
+        ],
+        [
+          39,
+          -208.8
+        ],
+        [
+          41,
+          -303.2
+        ],
+        [
+          44,
+          -178.8
+        ],
+        [
+          45,
+          -274.9
+        ],
+        [
+          46,
+          -117.3
+        ],
+        [
+          48,
+          -276.7
+        ],
+        [
+          96,
+          -177.4
+        ],
+        [
+          101,
+          -344.9
+        ],
+        [
+          107,
+          -491.3
+        ],
+        [
+          114,
+          -192.2
+        ],
+        [
+          117,
+          -286.1
+        ],
+        [
+          119,
+          -244.1
+        ],
+        [
+          122,
+          -214.8
+        ],
+        [
+          123,
+          -192.5
+        ],
+        [
+          125,
+          -267.3
+        ],
+        [
+          128,
+          -281.0
+        ],
+        [
+          130,
+          -464.6
+        ],
+        [
+          161,
+          -440.2
+        ],
+        [
+          165,
+          -265.6
+        ],
+        [
+          197,
+          -163.3
+        ],
+        [
+          212,
+          -284.2
+        ],
+        [
+          219,
+          -383.6
+        ],
+        [
+          225,
+          -421.2
+        ],
+        [
+          258,
+          -752.2
+        ],
+        [
+          284,
+          -137.4
+        ],
+        [
+          288,
+          -412.7
+        ],
+        [
+          307,
+          -461.2
+        ],
+        [
+          312,
+          -393.6
+        ],
+        [
+          316,
+          -444.9
+        ],
+        [
+          318,
+          -359.0
+        ],
+        [
+          320,
+          -394.5
+        ],
+        [
+          324,
+          -413.1
+        ],
+        [
+          327,
+          -541.8
+        ]
+      ]
+    },
+    {
+      "game": 935221899,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 0,
+      "archive_sha256": "bf9f99cfafae6f15cb748729501e4725e1d4528752c01c9fd9fbcd35447d57e6",
+      "course": "37cc432513434d9e88e5a427f6ef018e50f5ac6deeb651811ebe056aab05258d",
+      "ending": "finish",
+      "counts": {
+        "turns": 284,
+        "prior_hits": 224,
+        "geometry_changed": 59,
+        "geometry_hits": 220,
+        "geometry_added_hits": 5,
+        "geometry_lost_hits": 9,
+        "geometry_changed_in_contact": 8,
+        "intercept_changed": 4,
+        "intercept_hits": 223,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 3,
+        "contact_turns": 12,
+        "slowed_by_contact": 9,
+        "sped_up_by_contact": 1
+      },
+      "slowing_contacts": [
+        [
+          27,
+          -629.9
+        ],
+        [
+          45,
+          -466.4
+        ],
+        [
+          59,
+          -353.7
+        ],
+        [
+          63,
+          -565.9
+        ],
+        [
+          67,
+          -702.5
+        ],
+        [
+          152,
+          -447.7
+        ],
+        [
+          230,
+          -1125.8
+        ],
+        [
+          259,
+          -522.1
+        ],
+        [
+          266,
+          -922.9
+        ]
+      ]
+    },
+    {
+      "game": 935221989,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 1,
+      "archive_sha256": "e1c1a728b7775f7dfb11dc208a3729a8e87f1d337e3338f36ce87dcd245beaf8",
+      "course": "86850a211ae41e460ac1303a95b247760cb1377f1e27a6f8a50e54d554f18ad7",
+      "ending": "checkpoint_timeout",
+      "counts": {
+        "turns": 265,
+        "prior_hits": 193,
+        "geometry_changed": 99,
+        "geometry_hits": 188,
+        "geometry_added_hits": 4,
+        "geometry_lost_hits": 9,
+        "geometry_changed_in_contact": 19,
+        "intercept_changed": 8,
+        "intercept_hits": 192,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 5,
+        "contact_turns": 34,
+        "slowed_by_contact": 31
+      },
+      "slowing_contacts": [
+        [
+          12,
+          -118.1
+        ],
+        [
+          33,
+          -595.7
+        ],
+        [
+          47,
+          -664.6
+        ],
+        [
+          51,
+          -413.4
+        ],
+        [
+          53,
+          -274.3
+        ],
+        [
+          56,
+          -433.1
+        ],
+        [
+          59,
+          -545.2
+        ],
+        [
+          63,
+          -191.0
+        ],
+        [
+          68,
+          -212.0
+        ],
+        [
+          69,
+          -132.3
+        ],
+        [
+          71,
+          -417.9
+        ],
+        [
+          73,
+          -803.5
+        ],
+        [
+          84,
+          -263.8
+        ],
+        [
+          106,
+          -690.8
+        ],
+        [
+          119,
+          -717.1
+        ],
+        [
+          132,
+          -216.3
+        ],
+        [
+          134,
+          -178.1
+        ],
+        [
+          141,
+          -115.8
+        ],
+        [
+          144,
+          -478.0
+        ],
+        [
+          147,
+          -627.1
+        ],
+        [
+          152,
+          -356.7
+        ],
+        [
+          158,
+          -743.7
+        ],
+        [
+          181,
+          -167.9
+        ],
+        [
+          183,
+          -154.6
+        ],
+        [
+          209,
+          -324.3
+        ],
+        [
+          224,
+          -369.3
+        ],
+        [
+          237,
+          -587.6
+        ],
+        [
+          242,
+          -280.1
+        ],
+        [
+          251,
+          -351.7
+        ],
+        [
+          255,
+          -342.1
+        ],
+        [
+          259,
+          -306.7
+        ]
+      ]
+    },
+    {
+      "game": 935221990,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 0,
+      "archive_sha256": "9552f14aabf5b6a6c947d8d54f20bf854b2ad2fa267f905db54c849a1d5cbddb",
+      "course": "86850a211ae41e460ac1303a95b247760cb1377f1e27a6f8a50e54d554f18ad7",
+      "ending": "finish",
+      "counts": {
+        "turns": 239,
+        "prior_hits": 166,
+        "geometry_changed": 43,
+        "geometry_hits": 168,
+        "geometry_added_hits": 7,
+        "geometry_lost_hits": 5,
+        "geometry_changed_in_contact": 12,
+        "intercept_changed": 3,
+        "intercept_hits": 165,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 2,
+        "contact_turns": 26,
+        "slowed_by_contact": 21,
+        "sped_up_by_contact": 1
+      },
+      "slowing_contacts": [
+        [
+          57,
+          -567.3
+        ],
+        [
+          64,
+          -807.1
+        ],
+        [
+          75,
+          -666.8
+        ],
+        [
+          78,
+          -401.8
+        ],
+        [
+          86,
+          -369.6
+        ],
+        [
+          100,
+          -686.2
+        ],
+        [
+          109,
+          -139.0
+        ],
+        [
+          140,
+          -556.0
+        ],
+        [
+          155,
+          -141.2
+        ],
+        [
+          157,
+          -166.9
+        ],
+        [
+          162,
+          -397.7
+        ],
+        [
+          166,
+          -582.5
+        ],
+        [
+          176,
+          -391.5
+        ],
+        [
+          210,
+          -852.2
+        ],
+        [
+          217,
+          -928.1
+        ],
+        [
+          221,
+          -592.8
+        ],
+        [
+          223,
+          -201.2
+        ],
+        [
+          224,
+          -154.7
+        ],
+        [
+          226,
+          -198.7
+        ],
+        [
+          227,
+          -175.5
+        ],
+        [
+          230,
+          -241.7
+        ]
+      ]
+    },
+    {
+      "game": 935222492,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 1,
+      "archive_sha256": "7a0a4bab9635a3e4a54ac66359a388aafb0fcfabb91d45cce88f289817bc9bb0",
+      "course": "ca3494af3a536c15b9047c2bab5b01a3b08e6924518b421ceee0c2c489323cca",
+      "ending": "checkpoint_timeout",
+      "counts": {
+        "turns": 119,
+        "prior_hits": 82,
+        "geometry_changed": 60,
+        "geometry_hits": 79,
+        "geometry_added_hits": 5,
+        "geometry_lost_hits": 8,
+        "geometry_changed_in_contact": 10,
+        "intercept_changed": 12,
+        "intercept_hits": 82,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 6,
+        "contact_turns": 27,
+        "slowed_by_contact": 26
+      },
+      "slowing_contacts": [
+        [
+          7,
+          -571.5
+        ],
+        [
+          10,
+          -495.3
+        ],
+        [
+          12,
+          -167.3
+        ],
+        [
+          14,
+          -196.2
+        ],
+        [
+          15,
+          -590.1
+        ],
+        [
+          20,
+          -879.8
+        ],
+        [
+          25,
+          -517.7
+        ],
+        [
+          27,
+          -280.0
+        ],
+        [
+          28,
+          -165.4
+        ],
+        [
+          29,
+          -196.4
+        ],
+        [
+          30,
+          -161.7
+        ],
+        [
+          34,
+          -215.0
+        ],
+        [
+          35,
+          -304.7
+        ],
+        [
+          43,
+          -281.9
+        ],
+        [
+          44,
+          -180.0
+        ],
+        [
+          45,
+          -124.1
+        ],
+        [
+          47,
+          -176.3
+        ],
+        [
+          49,
+          -182.8
+        ],
+        [
+          51,
+          -522.8
+        ],
+        [
+          58,
+          -370.0
+        ],
+        [
+          68,
+          -227.0
+        ],
+        [
+          79,
+          -485.2
+        ],
+        [
+          86,
+          -720.2
+        ],
+        [
+          96,
+          -258.4
+        ],
+        [
+          104,
+          -712.6
+        ],
+        [
+          109,
+          -462.5
+        ]
+      ]
+    },
+    {
+      "game": 935222587,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 1,
+      "archive_sha256": "01431e23dfa5f0303f02da9fbdca691b452d259bf401df262c725402afaf0087",
+      "course": "fe16023272c64e1554fe42e9a295b3f538dbac87da0347b0d5f3a3ea4e261484",
+      "ending": "checkpoint_timeout",
+      "counts": {
+        "turns": 260,
+        "prior_hits": 189,
+        "geometry_changed": 81,
+        "geometry_hits": 180,
+        "geometry_added_hits": 4,
+        "geometry_lost_hits": 13,
+        "geometry_changed_in_contact": 10,
+        "intercept_changed": 7,
+        "intercept_hits": 188,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 2,
+        "intercept_changed_in_contact": 3,
+        "contact_turns": 30,
+        "slowed_by_contact": 22
+      },
+      "slowing_contacts": [
+        [
+          7,
+          -111.4
+        ],
+        [
+          37,
+          -312.2
+        ],
+        [
+          39,
+          -250.3
+        ],
+        [
+          45,
+          -102.4
+        ],
+        [
+          86,
+          -516.1
+        ],
+        [
+          92,
+          -337.8
+        ],
+        [
+          100,
+          -171.7
+        ],
+        [
+          104,
+          -347.2
+        ],
+        [
+          125,
+          -360.0
+        ],
+        [
+          127,
+          -342.8
+        ],
+        [
+          130,
+          -336.9
+        ],
+        [
+          131,
+          -156.3
+        ],
+        [
+          133,
+          -180.4
+        ],
+        [
+          135,
+          -368.9
+        ],
+        [
+          146,
+          -188.9
+        ],
+        [
+          148,
+          -225.1
+        ],
+        [
+          167,
+          -313.1
+        ],
+        [
+          172,
+          -658.2
+        ],
+        [
+          176,
+          -316.1
+        ],
+        [
+          179,
+          -482.1
+        ],
+        [
+          198,
+          -436.0
+        ],
+        [
+          259,
+          -116.5
+        ]
+      ]
+    },
+    {
+      "game": 935222588,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 0,
+      "archive_sha256": "1c749e402903b294bf1b8aa31047c2d94a6e67c0b1e10579d4531141e38d8279",
+      "course": "fe16023272c64e1554fe42e9a295b3f538dbac87da0347b0d5f3a3ea4e261484",
+      "ending": "invalid_action",
+      "replay_mismatch": {
+        "game": "935222588",
+        "same_winner": true,
+        "same_duration": false,
+        "online_turns": [
+          397,
+          398
+        ],
+        "local_ending": "invalid_action",
+        "local_turns": [
+          398,
+          397
+        ],
+        "observations": 0,
+        "exact_observations": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "game": 935222769,
+      "opponent": "fenrir",
+      "enemy": 6933497,
+      "seat": 1,
+      "archive_sha256": "d85a297a4d34cb28b53cbb88af048fa7ea79fe45f62832ff4fe80e813166b6c2",
+      "course": "4bb70276f8b92a395a7766259437c4fd1be39ae8c8d2706c28a1d59a7e805df6",
+      "ending": "finish",
+      "counts": {
+        "turns": 201,
+        "prior_hits": 142,
+        "geometry_changed": 94,
+        "geometry_hits": 138,
+        "geometry_added_hits": 3,
+        "geometry_lost_hits": 7,
+        "geometry_changed_in_contact": 13,
+        "intercept_changed": 7,
+        "intercept_hits": 141,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 6,
+        "contact_turns": 24,
+        "slowed_by_contact": 22,
+        "sped_up_by_contact": 1
+      },
+      "slowing_contacts": [
+        [
+          14,
+          -151.2
+        ],
+        [
+          40,
+          -217.9
+        ],
+        [
+          43,
+          -235.1
+        ],
+        [
+          45,
+          -263.2
+        ],
+        [
+          47,
+          -441.1
+        ],
+        [
+          51,
+          -448.3
+        ],
+        [
+          56,
+          -448.9
+        ],
+        [
+          59,
+          -245.4
+        ],
+        [
+          60,
+          -520.9
+        ],
+        [
+          63,
+          -620.0
+        ],
+        [
+          66,
+          -611.7
+        ],
+        [
+          69,
+          -623.3
+        ],
+        [
+          73,
+          -496.5
+        ],
+        [
+          75,
+          -279.7
+        ],
+        [
+          79,
+          -330.3
+        ],
+        [
+          80,
+          -344.7
+        ],
+        [
+          84,
+          -404.9
+        ],
+        [
+          87,
+          -321.5
+        ],
+        [
+          109,
+          -765.8
+        ],
+        [
+          117,
+          -1088.6
+        ],
+        [
+          147,
+          -698.0
+        ],
+        [
+          195,
+          -501.2
+        ]
+      ]
+    },
+    {
+      "game": 935222774,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 1,
+      "archive_sha256": "092b77fc0ee96ab8dcb54958b0ac0f1559f2d3e4f7013f227d5e3e3b0173fbc9",
+      "course": "e352d5e22367bc70454cfa0b00727b4a41cfee135fe8a7674bc7a1d8baa99543",
+      "ending": "finish",
+      "counts": {
+        "turns": 218,
+        "prior_hits": 175,
+        "geometry_changed": 37,
+        "geometry_hits": 170,
+        "geometry_added_hits": 2,
+        "geometry_lost_hits": 7,
+        "geometry_changed_in_contact": 9,
+        "intercept_changed": 6,
+        "intercept_hits": 173,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 2,
+        "intercept_changed_in_contact": 4,
+        "contact_turns": 20,
+        "slowed_by_contact": 19
+      },
+      "slowing_contacts": [
+        [
+          6,
+          -320.2
+        ],
+        [
+          9,
+          -193.9
+        ],
+        [
+          11,
+          -185.9
+        ],
+        [
+          13,
+          -200.9
+        ],
+        [
+          16,
+          -224.4
+        ],
+        [
+          18,
+          -121.0
+        ],
+        [
+          21,
+          -156.5
+        ],
+        [
+          23,
+          -163.3
+        ],
+        [
+          26,
+          -170.8
+        ],
+        [
+          36,
+          -606.1
+        ],
+        [
+          41,
+          -529.7
+        ],
+        [
+          75,
+          -1184.7
+        ],
+        [
+          100,
+          -1104.5
+        ],
+        [
+          105,
+          -570.3
+        ],
+        [
+          138,
+          -1827.0
+        ],
+        [
+          160,
+          -584.9
+        ],
+        [
+          169,
+          -566.4
+        ],
+        [
+          175,
+          -571.0
+        ],
+        [
+          194,
+          -109.8
+        ]
+      ]
+    },
+    {
+      "game": 935222775,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 0,
+      "archive_sha256": "5c81ff256b5b613e3cb31fb89ff4cf963ffb600e7b851f00633e8fbe819393cc",
+      "course": "e352d5e22367bc70454cfa0b00727b4a41cfee135fe8a7674bc7a1d8baa99543",
+      "ending": "finish",
+      "counts": {
+        "turns": 250,
+        "prior_hits": 197,
+        "geometry_changed": 74,
+        "geometry_hits": 192,
+        "geometry_added_hits": 4,
+        "geometry_lost_hits": 9,
+        "geometry_changed_in_contact": 14,
+        "intercept_changed": 4,
+        "intercept_hits": 197,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 0,
+        "intercept_changed_in_contact": 3,
+        "contact_turns": 25,
+        "slowed_by_contact": 21,
+        "sped_up_by_contact": 1
+      },
+      "slowing_contacts": [
+        [
+          16,
+          -696.3
+        ],
+        [
+          43,
+          -178.0
+        ],
+        [
+          48,
+          -170.7
+        ],
+        [
+          75,
+          -801.1
+        ],
+        [
+          86,
+          -501.9
+        ],
+        [
+          107,
+          -781.2
+        ],
+        [
+          113,
+          -726.1
+        ],
+        [
+          154,
+          -943.7
+        ],
+        [
+          164,
+          -431.8
+        ],
+        [
+          170,
+          -568.8
+        ],
+        [
+          175,
+          -238.9
+        ],
+        [
+          178,
+          -246.6
+        ],
+        [
+          194,
+          -334.6
+        ],
+        [
+          220,
+          -1264.5
+        ],
+        [
+          230,
+          -511.5
+        ],
+        [
+          237,
+          -387.2
+        ],
+        [
+          240,
+          -345.6
+        ],
+        [
+          242,
+          -427.2
+        ],
+        [
+          244,
+          -408.0
+        ],
+        [
+          245,
+          -142.5
+        ],
+        [
+          246,
+          -210.8
+        ]
+      ]
+    },
+    {
+      "game": 935222922,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 1,
+      "archive_sha256": "b90e7e8b37c40f73fa2cc5089a5b3dea2cd72ce44ef8df4b91cc67a58548166f",
+      "course": "89233a3973d5a9d3556e0a014a5e7297742bd619e17024c56e028010622a8cd3",
+      "ending": "checkpoint_timeout",
+      "counts": {
+        "turns": 177,
+        "prior_hits": 130,
+        "geometry_changed": 25,
+        "geometry_hits": 126,
+        "geometry_added_hits": 0,
+        "geometry_lost_hits": 4,
+        "geometry_changed_in_contact": 7,
+        "intercept_changed": 4,
+        "intercept_hits": 129,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 2,
+        "intercept_changed_in_contact": 1,
+        "contact_turns": 14,
+        "slowed_by_contact": 10
+      },
+      "slowing_contacts": [
+        [
+          13,
+          -201.7
+        ],
+        [
+          26,
+          -376.7
+        ],
+        [
+          28,
+          -444.7
+        ],
+        [
+          31,
+          -348.2
+        ],
+        [
+          34,
+          -307.5
+        ],
+        [
+          44,
+          -495.6
+        ],
+        [
+          47,
+          -309.6
+        ],
+        [
+          61,
+          -366.6
+        ],
+        [
+          78,
+          -1834.5
+        ],
+        [
+          170,
+          -1087.2
+        ]
+      ]
+    },
+    {
+      "game": 935222948,
+      "opponent": "fenrir",
+      "enemy": 6933497,
+      "seat": 1,
+      "archive_sha256": "a55fd6d03a5fd4dc9aacc56059c163ba5feb15eb17a5a7927864894ce70428cf",
+      "course": "282478408ee8b3604ac470cb016db90d9562caa986ba2b4280cf61441cfccf84",
+      "ending": "finish",
+      "counts": {
+        "turns": 369,
+        "prior_hits": 243,
+        "geometry_changed": 115,
+        "geometry_hits": 226,
+        "geometry_added_hits": 3,
+        "geometry_lost_hits": 20,
+        "geometry_changed_in_contact": 33,
+        "intercept_changed": 31,
+        "intercept_hits": 241,
+        "intercept_added_hits": 4,
+        "intercept_lost_hits": 6,
+        "intercept_changed_in_contact": 12,
+        "contact_turns": 70,
+        "sped_up_by_contact": 3,
+        "slowed_by_contact": 64
+      },
+      "slowing_contacts": [
+        [
+          71,
+          -614.6
+        ],
+        [
+          75,
+          -592.6
+        ],
+        [
+          93,
+          -161.7
+        ],
+        [
+          95,
+          -149.4
+        ],
+        [
+          97,
+          -170.2
+        ],
+        [
+          100,
+          -429.7
+        ],
+        [
+          103,
+          -821.9
+        ],
+        [
+          110,
+          -340.3
+        ],
+        [
+          114,
+          -214.0
+        ],
+        [
+          116,
+          -205.9
+        ],
+        [
+          118,
+          -139.8
+        ],
+        [
+          122,
+          -174.7
+        ],
+        [
+          124,
+          -172.2
+        ],
+        [
+          128,
+          -242.3
+        ],
+        [
+          134,
+          -252.7
+        ],
+        [
+          135,
+          -169.8
+        ],
+        [
+          136,
+          -181.6
+        ],
+        [
+          138,
+          -395.0
+        ],
+        [
+          140,
+          -313.9
+        ],
+        [
+          141,
+          -154.4
+        ],
+        [
+          142,
+          -191.4
+        ],
+        [
+          145,
+          -192.8
+        ],
+        [
+          146,
+          -197.2
+        ],
+        [
+          147,
+          -199.6
+        ],
+        [
+          149,
+          -183.2
+        ],
+        [
+          150,
+          -200.2
+        ],
+        [
+          151,
+          -200.8
+        ],
+        [
+          153,
+          -186.4
+        ],
+        [
+          154,
+          -199.5
+        ],
+        [
+          155,
+          -198.0
+        ],
+        [
+          156,
+          -198.0
+        ],
+        [
+          157,
+          -197.3
+        ],
+        [
+          158,
+          -198.9
+        ],
+        [
+          159,
+          -185.7
+        ],
+        [
+          161,
+          -176.5
+        ],
+        [
+          162,
+          -192.8
+        ],
+        [
+          163,
+          -197.2
+        ],
+        [
+          165,
+          -143.7
+        ],
+        [
+          167,
+          -230.4
+        ],
+        [
+          169,
+          -250.7
+        ],
+        [
+          200,
+          -366.4
+        ],
+        [
+          241,
+          -459.6
+        ],
+        [
+          246,
+          -522.1
+        ],
+        [
+          275,
+          -839.8
+        ],
+        [
+          294,
+          -882.2
+        ],
+        [
+          298,
+          -595.4
+        ],
+        [
+          300,
+          -293.7
+        ],
+        [
+          301,
+          -186.6
+        ],
+        [
+          302,
+          -211.5
+        ],
+        [
+          303,
+          -213.9
+        ],
+        [
+          304,
+          -207.2
+        ],
+        [
+          318,
+          -210.9
+        ],
+        [
+          320,
+          -201.4
+        ],
+        [
+          321,
+          -209.7
+        ],
+        [
+          323,
+          -544.2
+        ],
+        [
+          326,
+          -649.2
+        ],
+        [
+          329,
+          -572.4
+        ],
+        [
+          332,
+          -753.0
+        ],
+        [
+          334,
+          -2010.8
+        ],
+        [
+          354,
+          -192.5
+        ],
+        [
+          356,
+          -202.1
+        ],
+        [
+          359,
+          -252.4
+        ],
+        [
+          361,
+          -492.7
+        ],
+        [
+          363,
+          -365.4
+        ]
+      ]
+    },
+    {
+      "game": 935223160,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 0,
+      "archive_sha256": "442c05d01f05980a5c2d3665710e687bc41d712fe965c1ec9e00410b5a474975",
+      "course": "c26bfc7ebaa6fe359ec7898dffb3f5e8aa747be92329768a9515154863d0aac4",
+      "ending": "finish",
+      "counts": {
+        "turns": 407,
+        "prior_hits": 308,
+        "geometry_changed": 97,
+        "geometry_hits": 295,
+        "geometry_added_hits": 8,
+        "geometry_lost_hits": 21,
+        "geometry_changed_in_contact": 29,
+        "intercept_changed": 11,
+        "intercept_hits": 308,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 9,
+        "contact_turns": 53,
+        "slowed_by_contact": 46,
+        "sped_up_by_contact": 6
+      },
+      "slowing_contacts": [
+        [
+          12,
+          -124.4
+        ],
+        [
+          18,
+          -472.9
+        ],
+        [
+          61,
+          -449.1
+        ],
+        [
+          64,
+          -625.5
+        ],
+        [
+          69,
+          -397.7
+        ],
+        [
+          74,
+          -436.4
+        ],
+        [
+          79,
+          -355.7
+        ],
+        [
+          107,
+          -431.6
+        ],
+        [
+          132,
+          -384.6
+        ],
+        [
+          145,
+          -166.0
+        ],
+        [
+          152,
+          -289.5
+        ],
+        [
+          155,
+          -318.7
+        ],
+        [
+          157,
+          -227.1
+        ],
+        [
+          159,
+          -409.3
+        ],
+        [
+          162,
+          -539.6
+        ],
+        [
+          165,
+          -302.1
+        ],
+        [
+          166,
+          -179.9
+        ],
+        [
+          167,
+          -208.0
+        ],
+        [
+          168,
+          -214.2
+        ],
+        [
+          169,
+          -214.0
+        ],
+        [
+          171,
+          -557.2
+        ],
+        [
+          174,
+          -667.7
+        ],
+        [
+          177,
+          -571.9
+        ],
+        [
+          179,
+          -650.4
+        ],
+        [
+          183,
+          -192.1
+        ],
+        [
+          200,
+          -611.5
+        ],
+        [
+          205,
+          -508.2
+        ],
+        [
+          220,
+          -122.8
+        ],
+        [
+          222,
+          -315.5
+        ],
+        [
+          224,
+          -389.1
+        ],
+        [
+          243,
+          -356.6
+        ],
+        [
+          259,
+          -142.3
+        ],
+        [
+          266,
+          -552.0
+        ],
+        [
+          274,
+          -477.0
+        ],
+        [
+          281,
+          -230.2
+        ],
+        [
+          283,
+          -124.6
+        ],
+        [
+          329,
+          -1008.0
+        ],
+        [
+          354,
+          -587.4
+        ],
+        [
+          364,
+          -387.7
+        ],
+        [
+          375,
+          -200.1
+        ],
+        [
+          381,
+          -382.8
+        ],
+        [
+          383,
+          -648.6
+        ],
+        [
+          389,
+          -682.8
+        ],
+        [
+          393,
+          -315.2
+        ],
+        [
+          396,
+          -236.1
+        ],
+        [
+          398,
+          -729.4
+        ]
+      ]
+    },
+    {
+      "game": 935223161,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 1,
+      "archive_sha256": "8310044cb3f44146c3d156005f9c30fa3c1d9b8a66dcd8f756c1493cb331e285",
+      "course": "c26bfc7ebaa6fe359ec7898dffb3f5e8aa747be92329768a9515154863d0aac4",
+      "ending": "finish",
+      "counts": {
+        "turns": 421,
+        "prior_hits": 317,
+        "geometry_changed": 117,
+        "geometry_hits": 308,
+        "geometry_added_hits": 9,
+        "geometry_lost_hits": 18,
+        "geometry_changed_in_contact": 29,
+        "intercept_changed": 19,
+        "intercept_hits": 316,
+        "intercept_added_hits": 2,
+        "intercept_lost_hits": 3,
+        "intercept_changed_in_contact": 11,
+        "contact_turns": 53,
+        "slowed_by_contact": 44
+      },
+      "slowing_contacts": [
+        [
+          4,
+          -213.0
+        ],
+        [
+          12,
+          -342.9
+        ],
+        [
+          14,
+          -517.8
+        ],
+        [
+          16,
+          -389.0
+        ],
+        [
+          18,
+          -443.8
+        ],
+        [
+          21,
+          -694.8
+        ],
+        [
+          24,
+          -487.6
+        ],
+        [
+          30,
+          -189.8
+        ],
+        [
+          37,
+          -264.8
+        ],
+        [
+          46,
+          -457.4
+        ],
+        [
+          57,
+          -187.6
+        ],
+        [
+          61,
+          -404.7
+        ],
+        [
+          71,
+          -241.1
+        ],
+        [
+          74,
+          -265.3
+        ],
+        [
+          76,
+          -218.3
+        ],
+        [
+          77,
+          -164.0
+        ],
+        [
+          78,
+          -189.4
+        ],
+        [
+          122,
+          -220.0
+        ],
+        [
+          129,
+          -323.6
+        ],
+        [
+          132,
+          -516.4
+        ],
+        [
+          192,
+          -301.6
+        ],
+        [
+          197,
+          -233.0
+        ],
+        [
+          211,
+          -197.9
+        ],
+        [
+          217,
+          -195.4
+        ],
+        [
+          219,
+          -265.8
+        ],
+        [
+          222,
+          -294.1
+        ],
+        [
+          224,
+          -212.0
+        ],
+        [
+          226,
+          -205.2
+        ],
+        [
+          227,
+          -196.1
+        ],
+        [
+          228,
+          -183.9
+        ],
+        [
+          252,
+          -114.9
+        ],
+        [
+          261,
+          -227.9
+        ],
+        [
+          265,
+          -288.3
+        ],
+        [
+          267,
+          -355.0
+        ],
+        [
+          268,
+          -164.5
+        ],
+        [
+          269,
+          -210.9
+        ],
+        [
+          270,
+          -191.9
+        ],
+        [
+          290,
+          -481.6
+        ],
+        [
+          308,
+          -247.8
+        ],
+        [
+          312,
+          -697.4
+        ],
+        [
+          346,
+          -281.8
+        ],
+        [
+          355,
+          -345.6
+        ],
+        [
+          359,
+          -187.6
+        ],
+        [
+          385,
+          -2237.8
+        ]
+      ]
+    },
+    {
+      "game": 935223308,
+      "opponent": "MLAW",
+      "enemy": 6966515,
+      "seat": 1,
+      "archive_sha256": "058c95bca6132af23aa10e2e0e7fa96869fcaeb81ce6c303cfd23e4ff21977b2",
+      "course": "dad2f5c2539fb9aa891cbc6902d1677b369d0495b53473f854ca7eec5804d920",
+      "ending": "finish",
+      "counts": {
+        "turns": 203,
+        "prior_hits": 144,
+        "geometry_changed": 51,
+        "geometry_hits": 133,
+        "geometry_added_hits": 1,
+        "geometry_lost_hits": 12,
+        "geometry_changed_in_contact": 11,
+        "intercept_changed": 6,
+        "intercept_hits": 142,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 2,
+        "intercept_changed_in_contact": 3,
+        "contact_turns": 23,
+        "slowed_by_contact": 21
+      },
+      "slowing_contacts": [
+        [
+          35,
+          -1394.2
+        ],
+        [
+          48,
+          -482.2
+        ],
+        [
+          54,
+          -676.5
+        ],
+        [
+          58,
+          -422.4
+        ],
+        [
+          60,
+          -355.7
+        ],
+        [
+          61,
+          -132.7
+        ],
+        [
+          63,
+          -186.7
+        ],
+        [
+          65,
+          -156.8
+        ],
+        [
+          68,
+          -192.4
+        ],
+        [
+          75,
+          -714.6
+        ],
+        [
+          76,
+          -412.7
+        ],
+        [
+          78,
+          -382.9
+        ],
+        [
+          80,
+          -183.3
+        ],
+        [
+          91,
+          -416.3
+        ],
+        [
+          101,
+          -355.9
+        ],
+        [
+          106,
+          -551.7
+        ],
+        [
+          109,
+          -165.7
+        ],
+        [
+          151,
+          -1144.4
+        ],
+        [
+          164,
+          -1487.0
+        ],
+        [
+          170,
+          -465.9
+        ],
+        [
+          173,
+          -168.2
+        ]
+      ]
+    },
+    {
+      "game": 935223503,
+      "opponent": "MLAW",
+      "enemy": 6966515,
+      "seat": 1,
+      "archive_sha256": "44c6593c46c20c018c214ae7258d315ca21ef0b7f041654a664acb5b293c11a6",
+      "course": "9fecdedc04592a1adb0955903c79ede49887551b26fa90324020547110d0bee5",
+      "ending": "invalid_action",
+      "replay_mismatch": {
+        "game": "935223503",
+        "same_winner": false,
+        "same_duration": true,
+        "online_turns": [
+          105,
+          104
+        ],
+        "local_ending": "invalid_action",
+        "local_turns": [
+          105,
+          104
+        ],
+        "observations": 0,
+        "exact_observations": 0,
+        "first_mismatch": null
+      }
+    },
+    {
+      "game": 935223563,
+      "opponent": "Daporan",
+      "enemy": 6800686,
+      "seat": 1,
+      "archive_sha256": "dfa561e4dc7cfd4df542c3b354674826d7cb0a86ed20d19e075c4432def12ba4",
+      "course": "a0685a40e4722f13639c765c02a4971a0fcd7551d6c513a4f94739695dc6bbfd",
+      "ending": "finish",
+      "counts": {
+        "turns": 411,
+        "prior_hits": 288,
+        "geometry_changed": 125,
+        "geometry_hits": 276,
+        "geometry_added_hits": 5,
+        "geometry_lost_hits": 17,
+        "geometry_changed_in_contact": 27,
+        "intercept_changed": 14,
+        "intercept_hits": 286,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 2,
+        "intercept_changed_in_contact": 8,
+        "contact_turns": 45,
+        "slowed_by_contact": 37,
+        "sped_up_by_contact": 4
+      },
+      "slowing_contacts": [
+        [
+          8,
+          -233.5
+        ],
+        [
+          35,
+          -130.1
+        ],
+        [
+          37,
+          -265.1
+        ],
+        [
+          40,
+          -203.3
+        ],
+        [
+          46,
+          -220.7
+        ],
+        [
+          49,
+          -263.1
+        ],
+        [
+          53,
+          -165.2
+        ],
+        [
+          57,
+          -253.8
+        ],
+        [
+          95,
+          -340.8
+        ],
+        [
+          100,
+          -530.9
+        ],
+        [
+          103,
+          -522.7
+        ],
+        [
+          106,
+          -287.2
+        ],
+        [
+          109,
+          -293.8
+        ],
+        [
+          111,
+          -243.3
+        ],
+        [
+          130,
+          -204.4
+        ],
+        [
+          135,
+          -234.3
+        ],
+        [
+          137,
+          -319.0
+        ],
+        [
+          175,
+          -104.2
+        ],
+        [
+          181,
+          -217.1
+        ],
+        [
+          194,
+          -367.9
+        ],
+        [
+          197,
+          -449.8
+        ],
+        [
+          202,
+          -358.6
+        ],
+        [
+          205,
+          -312.3
+        ],
+        [
+          207,
+          -235.0
+        ],
+        [
+          209,
+          -290.5
+        ],
+        [
+          270,
+          -296.1
+        ],
+        [
+          313,
+          -475.2
+        ],
+        [
+          317,
+          -496.1
+        ],
+        [
+          320,
+          -284.4
+        ],
+        [
+          323,
+          -170.5
+        ],
+        [
+          325,
+          -116.4
+        ],
+        [
+          353,
+          -955.5
+        ],
+        [
+          360,
+          -942.2
+        ],
+        [
+          374,
+          -450.4
+        ],
+        [
+          377,
+          -433.1
+        ],
+        [
+          406,
+          -574.8
+        ],
+        [
+          411,
+          -755.5
+        ]
+      ]
+    },
+    {
+      "game": 935224072,
+      "opponent": "Daporan",
+      "enemy": 6800686,
+      "seat": 0,
+      "archive_sha256": "3c0ad1f5305cacce905bca2799623c727dc93dfd248bac19bddf6e3b0880fd33",
+      "course": "d6b37591a24728d4000ca2a0a5935ff0bbd5db183b7be18fd06bb0555b599c4e",
+      "ending": "finish",
+      "counts": {
+        "turns": 389,
+        "prior_hits": 260,
+        "geometry_changed": 163,
+        "geometry_hits": 250,
+        "geometry_added_hits": 11,
+        "geometry_lost_hits": 21,
+        "geometry_changed_in_contact": 54,
+        "intercept_changed": 21,
+        "intercept_hits": 256,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 5,
+        "intercept_changed_in_contact": 10,
+        "contact_turns": 84,
+        "slowed_by_contact": 74,
+        "sped_up_by_contact": 4
+      },
+      "slowing_contacts": [
+        [
+          9,
+          -609.1
+        ],
+        [
+          14,
+          -170.1
+        ],
+        [
+          32,
+          -414.3
+        ],
+        [
+          46,
+          -200.4
+        ],
+        [
+          49,
+          -225.0
+        ],
+        [
+          50,
+          -210.2
+        ],
+        [
+          52,
+          -540.3
+        ],
+        [
+          55,
+          -672.2
+        ],
+        [
+          58,
+          -583.1
+        ],
+        [
+          60,
+          -423.0
+        ],
+        [
+          61,
+          -166.2
+        ],
+        [
+          62,
+          -195.7
+        ],
+        [
+          63,
+          -205.9
+        ],
+        [
+          64,
+          -184.3
+        ],
+        [
+          66,
+          -507.0
+        ],
+        [
+          73,
+          -519.7
+        ],
+        [
+          75,
+          -382.2
+        ],
+        [
+          80,
+          -474.3
+        ],
+        [
+          96,
+          -165.1
+        ],
+        [
+          98,
+          -249.4
+        ],
+        [
+          104,
+          -162.7
+        ],
+        [
+          106,
+          -149.3
+        ],
+        [
+          127,
+          -254.9
+        ],
+        [
+          128,
+          -212.6
+        ],
+        [
+          130,
+          -312.2
+        ],
+        [
+          133,
+          -324.4
+        ],
+        [
+          134,
+          -161.3
+        ],
+        [
+          136,
+          -378.0
+        ],
+        [
+          138,
+          -310.9
+        ],
+        [
+          175,
+          -714.9
+        ],
+        [
+          178,
+          -222.3
+        ],
+        [
+          180,
+          -231.4
+        ],
+        [
+          182,
+          -125.7
+        ],
+        [
+          197,
+          -522.6
+        ],
+        [
+          235,
+          -547.8
+        ],
+        [
+          238,
+          -578.1
+        ],
+        [
+          240,
+          -376.4
+        ],
+        [
+          241,
+          -181.8
+        ],
+        [
+          242,
+          -183.1
+        ],
+        [
+          244,
+          -282.5
+        ],
+        [
+          246,
+          -469.3
+        ],
+        [
+          248,
+          -376.1
+        ],
+        [
+          250,
+          -409.4
+        ],
+        [
+          252,
+          -455.1
+        ],
+        [
+          254,
+          -366.0
+        ],
+        [
+          256,
+          -401.2
+        ],
+        [
+          258,
+          -363.3
+        ],
+        [
+          260,
+          -371.4
+        ],
+        [
+          262,
+          -353.6
+        ],
+        [
+          264,
+          -293.7
+        ],
+        [
+          267,
+          -639.3
+        ],
+        [
+          271,
+          -719.4
+        ],
+        [
+          275,
+          -107.2
+        ],
+        [
+          285,
+          -184.8
+        ],
+        [
+          298,
+          -225.3
+        ],
+        [
+          300,
+          -258.8
+        ],
+        [
+          302,
+          -216.8
+        ],
+        [
+          306,
+          -254.1
+        ],
+        [
+          309,
+          -206.2
+        ],
+        [
+          311,
+          -430.4
+        ],
+        [
+          346,
+          -235.8
+        ],
+        [
+          348,
+          -206.0
+        ],
+        [
+          351,
+          -228.3
+        ],
+        [
+          354,
+          -277.2
+        ],
+        [
+          356,
+          -138.2
+        ],
+        [
+          359,
+          -230.4
+        ],
+        [
+          360,
+          -176.5
+        ],
+        [
+          361,
+          -189.9
+        ],
+        [
+          363,
+          -356.0
+        ],
+        [
+          365,
+          -385.6
+        ],
+        [
+          367,
+          -433.9
+        ],
+        [
+          369,
+          -384.7
+        ],
+        [
+          371,
+          -503.8
+        ],
+        [
+          380,
+          -186.4
+        ]
+      ]
+    },
+    {
+      "game": 935224263,
+      "opponent": "Daporan",
+      "enemy": 6800686,
+      "seat": 0,
+      "archive_sha256": "2fc8518c1973b3b17950b946e76968215ca973f5e7ee5e89c26e984bfd1306fb",
+      "course": "cd7144ffb50d4fa8eec6df3efd3333990fdc4760122a1cc23b9095a77ba20dd2",
+      "ending": "finish",
+      "counts": {
+        "turns": 192,
+        "prior_hits": 144,
+        "geometry_changed": 79,
+        "geometry_hits": 133,
+        "geometry_added_hits": 1,
+        "geometry_lost_hits": 12,
+        "geometry_changed_in_contact": 9,
+        "intercept_changed": 3,
+        "intercept_hits": 144,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 0,
+        "intercept_changed_in_contact": 2,
+        "contact_turns": 33,
+        "slowed_by_contact": 30
+      },
+      "slowing_contacts": [
+        [
+          34,
+          -568.9
+        ],
+        [
+          37,
+          -317.7
+        ],
+        [
+          38,
+          -162.6
+        ],
+        [
+          40,
+          -355.9
+        ],
+        [
+          63,
+          -891.8
+        ],
+        [
+          66,
+          -753.1
+        ],
+        [
+          84,
+          -323.2
+        ],
+        [
+          87,
+          -304.0
+        ],
+        [
+          88,
+          -167.6
+        ],
+        [
+          89,
+          -196.7
+        ],
+        [
+          90,
+          -187.8
+        ],
+        [
+          93,
+          -512.5
+        ],
+        [
+          96,
+          -242.0
+        ],
+        [
+          97,
+          -195.8
+        ],
+        [
+          98,
+          -199.8
+        ],
+        [
+          100,
+          -491.9
+        ],
+        [
+          103,
+          -581.5
+        ],
+        [
+          106,
+          -270.2
+        ],
+        [
+          108,
+          -280.2
+        ],
+        [
+          110,
+          -419.3
+        ],
+        [
+          113,
+          -632.5
+        ],
+        [
+          117,
+          -543.1
+        ],
+        [
+          124,
+          -468.2
+        ],
+        [
+          132,
+          -172.5
+        ],
+        [
+          138,
+          -234.3
+        ],
+        [
+          149,
+          -1617.4
+        ],
+        [
+          156,
+          -575.3
+        ],
+        [
+          163,
+          -208.9
+        ],
+        [
+          166,
+          -345.7
+        ],
+        [
+          182,
+          -718.2
+        ]
+      ]
+    },
+    {
+      "game": 935224264,
+      "opponent": "Daporan",
+      "enemy": 6800686,
+      "seat": 1,
+      "archive_sha256": "d49a97149f396697cba69997e7506d30fd5706389e58e34d0823510bf9a9d26a",
+      "course": "cd7144ffb50d4fa8eec6df3efd3333990fdc4760122a1cc23b9095a77ba20dd2",
+      "ending": "finish",
+      "counts": {
+        "turns": 174,
+        "prior_hits": 126,
+        "geometry_changed": 62,
+        "geometry_hits": 116,
+        "geometry_added_hits": 1,
+        "geometry_lost_hits": 11,
+        "geometry_changed_in_contact": 10,
+        "intercept_changed": 15,
+        "intercept_hits": 125,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 2,
+        "intercept_changed_in_contact": 5,
+        "contact_turns": 17,
+        "slowed_by_contact": 15
+      },
+      "slowing_contacts": [
+        [
+          6,
+          -368.3
+        ],
+        [
+          9,
+          -133.4
+        ],
+        [
+          12,
+          -284.8
+        ],
+        [
+          16,
+          -382.7
+        ],
+        [
+          19,
+          -345.8
+        ],
+        [
+          103,
+          -225.1
+        ],
+        [
+          123,
+          -520.2
+        ],
+        [
+          133,
+          -538.5
+        ],
+        [
+          145,
+          -229.1
+        ],
+        [
+          148,
+          -275.5
+        ],
+        [
+          152,
+          -253.6
+        ],
+        [
+          156,
+          -244.9
+        ],
+        [
+          159,
+          -290.7
+        ],
+        [
+          163,
+          -396.0
+        ],
+        [
+          168,
+          -367.5
+        ]
+      ]
+    },
+    {
+      "game": 935224365,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 1,
+      "archive_sha256": "c0c962d0cc836042c975dec8fd1bf08aae80540b243398012bd56ccabbd22281",
+      "course": "95ff6b8e3b2cfb2eb056d865966d5adc8f7c5ad1aaec745fdc5b3c14cf9f3872",
+      "ending": "finish",
+      "counts": {
+        "turns": 381,
+        "prior_hits": 286,
+        "geometry_changed": 115,
+        "geometry_hits": 278,
+        "geometry_added_hits": 6,
+        "geometry_lost_hits": 14,
+        "geometry_changed_in_contact": 28,
+        "intercept_changed": 16,
+        "intercept_hits": 285,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 9,
+        "contact_turns": 61,
+        "slowed_by_contact": 52,
+        "sped_up_by_contact": 7
+      },
+      "slowing_contacts": [
+        [
+          4,
+          -102.0
+        ],
+        [
+          7,
+          -260.7
+        ],
+        [
+          8,
+          -335.5
+        ],
+        [
+          9,
+          -217.4
+        ],
+        [
+          38,
+          -545.9
+        ],
+        [
+          43,
+          -148.5
+        ],
+        [
+          46,
+          -198.1
+        ],
+        [
+          49,
+          -218.5
+        ],
+        [
+          75,
+          -127.5
+        ],
+        [
+          76,
+          -181.0
+        ],
+        [
+          78,
+          -190.3
+        ],
+        [
+          80,
+          -162.9
+        ],
+        [
+          83,
+          -222.1
+        ],
+        [
+          86,
+          -259.7
+        ],
+        [
+          91,
+          -167.6
+        ],
+        [
+          93,
+          -422.8
+        ],
+        [
+          103,
+          -557.3
+        ],
+        [
+          120,
+          -330.4
+        ],
+        [
+          123,
+          -204.5
+        ],
+        [
+          125,
+          -234.1
+        ],
+        [
+          137,
+          -835.1
+        ],
+        [
+          150,
+          -518.8
+        ],
+        [
+          170,
+          -575.9
+        ],
+        [
+          197,
+          -255.3
+        ],
+        [
+          206,
+          -304.5
+        ],
+        [
+          219,
+          -376.3
+        ],
+        [
+          245,
+          -291.8
+        ],
+        [
+          247,
+          -248.2
+        ],
+        [
+          267,
+          -155.5
+        ],
+        [
+          273,
+          -143.9
+        ],
+        [
+          278,
+          -179.3
+        ],
+        [
+          282,
+          -458.4
+        ],
+        [
+          284,
+          -279.4
+        ],
+        [
+          285,
+          -177.6
+        ],
+        [
+          286,
+          -196.4
+        ],
+        [
+          288,
+          -185.2
+        ],
+        [
+          289,
+          -190.6
+        ],
+        [
+          290,
+          -198.3
+        ],
+        [
+          292,
+          -420.4
+        ],
+        [
+          295,
+          -254.5
+        ],
+        [
+          298,
+          -338.6
+        ],
+        [
+          301,
+          -605.4
+        ],
+        [
+          309,
+          -552.4
+        ],
+        [
+          317,
+          -517.8
+        ],
+        [
+          324,
+          -673.2
+        ],
+        [
+          354,
+          -627.3
+        ],
+        [
+          360,
+          -341.5
+        ],
+        [
+          363,
+          -277.0
+        ],
+        [
+          368,
+          -146.8
+        ],
+        [
+          372,
+          -127.9
+        ],
+        [
+          374,
+          -107.6
+        ],
+        [
+          377,
+          -233.2
+        ]
+      ]
+    },
+    {
+      "game": 935224589,
+      "opponent": "MLAW",
+      "enemy": 6966515,
+      "seat": 0,
+      "archive_sha256": "b342508eb2bb593c1133cf028295dd345358dc803bf159d7609906f26d92d1bf",
+      "course": "79f8e9d811faa43f82f972276534f909c193fd1b5757900b7446ce20a737f523",
+      "ending": "finish",
+      "counts": {
+        "turns": 209,
+        "prior_hits": 143,
+        "geometry_changed": 46,
+        "geometry_hits": 138,
+        "geometry_added_hits": 2,
+        "geometry_lost_hits": 7,
+        "geometry_changed_in_contact": 13,
+        "intercept_changed": 8,
+        "intercept_hits": 143,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 0,
+        "intercept_changed_in_contact": 5,
+        "contact_turns": 38,
+        "slowed_by_contact": 37
+      },
+      "slowing_contacts": [
+        [
+          18,
+          -251.1
+        ],
+        [
+          25,
+          -258.7
+        ],
+        [
+          31,
+          -426.4
+        ],
+        [
+          34,
+          -211.1
+        ],
+        [
+          35,
+          -155.2
+        ],
+        [
+          37,
+          -199.3
+        ],
+        [
+          39,
+          -274.3
+        ],
+        [
+          41,
+          -296.7
+        ],
+        [
+          44,
+          -441.6
+        ],
+        [
+          49,
+          -215.3
+        ],
+        [
+          51,
+          -279.1
+        ],
+        [
+          53,
+          -414.3
+        ],
+        [
+          55,
+          -201.3
+        ],
+        [
+          57,
+          -198.0
+        ],
+        [
+          59,
+          -264.3
+        ],
+        [
+          61,
+          -480.6
+        ],
+        [
+          63,
+          -758.8
+        ],
+        [
+          65,
+          -505.4
+        ],
+        [
+          72,
+          -208.8
+        ],
+        [
+          73,
+          -169.7
+        ],
+        [
+          74,
+          -153.9
+        ],
+        [
+          77,
+          -224.5
+        ],
+        [
+          81,
+          -251.7
+        ],
+        [
+          85,
+          -207.1
+        ],
+        [
+          86,
+          -170.3
+        ],
+        [
+          87,
+          -154.2
+        ],
+        [
+          109,
+          -1008.9
+        ],
+        [
+          121,
+          -221.7
+        ],
+        [
+          123,
+          -188.7
+        ],
+        [
+          128,
+          -340.1
+        ],
+        [
+          131,
+          -156.6
+        ],
+        [
+          137,
+          -336.5
+        ],
+        [
+          142,
+          -365.0
+        ],
+        [
+          143,
+          -727.3
+        ],
+        [
+          152,
+          -1256.2
+        ],
+        [
+          177,
+          -940.7
+        ],
+        [
+          198,
+          -334.1
+        ]
+      ]
+    },
+    {
+      "game": 935224593,
+      "opponent": "Yizhi1026",
+      "enemy": 6967275,
+      "seat": 0,
+      "archive_sha256": "626f4d1882fc642e74332690936f3ed792bad601f93053d5616c5fe2030f7170",
+      "course": "02111e40858bfd4ae7c399978720d9751dada494dec019d19ba6ed72a1a2fab4",
+      "ending": "finish",
+      "counts": {
+        "turns": 261,
+        "prior_hits": 177,
+        "geometry_changed": 33,
+        "geometry_hits": 174,
+        "geometry_added_hits": 0,
+        "geometry_lost_hits": 3,
+        "geometry_changed_in_contact": 12,
+        "intercept_changed": 4,
+        "intercept_hits": 177,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 0,
+        "intercept_changed_in_contact": 4,
+        "contact_turns": 23,
+        "slowed_by_contact": 22
+      },
+      "slowing_contacts": [
+        [
+          27,
+          -112.1
+        ],
+        [
+          34,
+          -538.4
+        ],
+        [
+          38,
+          -305.6
+        ],
+        [
+          59,
+          -512.0
+        ],
+        [
+          64,
+          -150.0
+        ],
+        [
+          68,
+          -123.6
+        ],
+        [
+          71,
+          -137.6
+        ],
+        [
+          77,
+          -291.5
+        ],
+        [
+          81,
+          -320.4
+        ],
+        [
+          83,
+          -437.3
+        ],
+        [
+          94,
+          -135.3
+        ],
+        [
+          102,
+          -110.2
+        ],
+        [
+          106,
+          -540.5
+        ],
+        [
+          108,
+          -440.7
+        ],
+        [
+          111,
+          -393.1
+        ],
+        [
+          115,
+          -201.5
+        ],
+        [
+          146,
+          -939.4
+        ],
+        [
+          172,
+          -400.8
+        ],
+        [
+          178,
+          -243.5
+        ],
+        [
+          208,
+          -223.4
+        ],
+        [
+          257,
+          -541.1
+        ],
+        [
+          261,
+          -738.6
+        ]
+      ]
+    },
+    {
+      "game": 935224652,
+      "opponent": "Yizhi1026",
+      "enemy": 6967275,
+      "seat": 0,
+      "archive_sha256": "2a9f5a2517e6c9e81a0763e01f0f0aac1d04d47a1a4a54f5393e838312ccb096",
+      "course": "d8ef4a57dad66456a2af4511002c1874c95975b5c18d790deef91dad6450afa3",
+      "ending": "finish",
+      "counts": {
+        "turns": 209,
+        "prior_hits": 158,
+        "geometry_changed": 72,
+        "geometry_hits": 151,
+        "geometry_added_hits": 2,
+        "geometry_lost_hits": 9,
+        "geometry_changed_in_contact": 20,
+        "intercept_changed": 10,
+        "intercept_hits": 154,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 5,
+        "intercept_changed_in_contact": 6,
+        "contact_turns": 33,
+        "slowed_by_contact": 30,
+        "sped_up_by_contact": 1
+      },
+      "slowing_contacts": [
+        [
+          37,
+          -332.1
+        ],
+        [
+          44,
+          -276.8
+        ],
+        [
+          50,
+          -301.8
+        ],
+        [
+          53,
+          -361.7
+        ],
+        [
+          55,
+          -253.2
+        ],
+        [
+          56,
+          -1199.2
+        ],
+        [
+          58,
+          -278.5
+        ],
+        [
+          62,
+          -256.6
+        ],
+        [
+          65,
+          -407.0
+        ],
+        [
+          66,
+          -336.0
+        ],
+        [
+          68,
+          -366.4
+        ],
+        [
+          70,
+          -792.2
+        ],
+        [
+          73,
+          -853.5
+        ],
+        [
+          94,
+          -665.3
+        ],
+        [
+          173,
+          -326.6
+        ],
+        [
+          176,
+          -220.7
+        ],
+        [
+          178,
+          -298.0
+        ],
+        [
+          182,
+          -323.4
+        ],
+        [
+          184,
+          -327.8
+        ],
+        [
+          186,
+          -208.9
+        ],
+        [
+          190,
+          -270.2
+        ],
+        [
+          194,
+          -227.0
+        ],
+        [
+          196,
+          -315.5
+        ],
+        [
+          197,
+          -154.4
+        ],
+        [
+          198,
+          -187.3
+        ],
+        [
+          199,
+          -188.1
+        ],
+        [
+          200,
+          -189.4
+        ],
+        [
+          201,
+          -186.9
+        ],
+        [
+          202,
+          -186.5
+        ],
+        [
+          204,
+          -233.3
+        ]
+      ]
+    },
+    {
+      "game": 935224653,
+      "opponent": "Yizhi1026",
+      "enemy": 6967275,
+      "seat": 1,
+      "archive_sha256": "430ec15838732ba8d295b47dcac954069eb26501824e33dbd01871879190fe9e",
+      "course": "d8ef4a57dad66456a2af4511002c1874c95975b5c18d790deef91dad6450afa3",
+      "ending": "finish",
+      "counts": {
+        "turns": 221,
+        "prior_hits": 164,
+        "geometry_changed": 78,
+        "geometry_hits": 156,
+        "geometry_added_hits": 3,
+        "geometry_lost_hits": 11,
+        "geometry_changed_in_contact": 8,
+        "intercept_changed": 1,
+        "intercept_hits": 163,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 0,
+        "contact_turns": 24,
+        "slowed_by_contact": 20
+      },
+      "slowing_contacts": [
+        [
+          6,
+          -177.1
+        ],
+        [
+          8,
+          -165.2
+        ],
+        [
+          28,
+          -634.9
+        ],
+        [
+          31,
+          -517.1
+        ],
+        [
+          39,
+          -452.7
+        ],
+        [
+          61,
+          -313.6
+        ],
+        [
+          69,
+          -397.6
+        ],
+        [
+          71,
+          -290.0
+        ],
+        [
+          72,
+          -177.9
+        ],
+        [
+          74,
+          -451.1
+        ],
+        [
+          78,
+          -306.4
+        ],
+        [
+          82,
+          -605.9
+        ],
+        [
+          92,
+          -897.3
+        ],
+        [
+          100,
+          -629.2
+        ],
+        [
+          121,
+          -170.8
+        ],
+        [
+          179,
+          -661.1
+        ],
+        [
+          185,
+          -794.1
+        ],
+        [
+          205,
+          -601.3
+        ],
+        [
+          208,
+          -424.1
+        ],
+        [
+          211,
+          -156.6
+        ]
+      ]
+    },
+    {
+      "game": 935225040,
+      "opponent": "Yizhi1026",
+      "enemy": 6967275,
+      "seat": 0,
+      "archive_sha256": "b162d2212d89c1afbb236fa19cd8548f9ff52eb0b5bdd89fc8c779ddc6ecda62",
+      "course": "964218055a3efbe6dbfc387de34709f05ed0de7717558523f5c3661c77bc8615",
+      "ending": "finish",
+      "counts": {
+        "turns": 172,
+        "prior_hits": 118,
+        "geometry_changed": 54,
+        "geometry_hits": 105,
+        "geometry_added_hits": 0,
+        "geometry_lost_hits": 13,
+        "geometry_changed_in_contact": 17,
+        "intercept_changed": 6,
+        "intercept_hits": 118,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 4,
+        "contact_turns": 29,
+        "slowed_by_contact": 24
+      },
+      "slowing_contacts": [
+        [
+          24,
+          -1508.8
+        ],
+        [
+          36,
+          -234.9
+        ],
+        [
+          53,
+          -220.6
+        ],
+        [
+          57,
+          -111.2
+        ],
+        [
+          65,
+          -385.8
+        ],
+        [
+          76,
+          -625.9
+        ],
+        [
+          83,
+          -837.3
+        ],
+        [
+          91,
+          -262.6
+        ],
+        [
+          102,
+          -183.3
+        ],
+        [
+          123,
+          -410.4
+        ],
+        [
+          126,
+          -822.8
+        ],
+        [
+          127,
+          -180.7
+        ],
+        [
+          142,
+          -272.8
+        ],
+        [
+          144,
+          -207.9
+        ],
+        [
+          147,
+          -311.5
+        ],
+        [
+          149,
+          -192.0
+        ],
+        [
+          151,
+          -205.2
+        ],
+        [
+          153,
+          -140.7
+        ],
+        [
+          155,
+          -122.8
+        ],
+        [
+          157,
+          -192.1
+        ],
+        [
+          161,
+          -301.6
+        ],
+        [
+          163,
+          -419.1
+        ],
+        [
+          166,
+          -521.5
+        ],
+        [
+          168,
+          -423.5
+        ]
+      ]
+    },
+    {
+      "game": 935225049,
+      "opponent": "MLAW",
+      "enemy": 6966515,
+      "seat": 1,
+      "archive_sha256": "a67f169aa221a5a02a1e56ffe1b45a30ecd0f640644ec6624c7f665bd388aae5",
+      "course": "ab9f319b78957109a63ffbe309e81082deb9d69ff82927a62485727d5729ec0a",
+      "ending": "finish",
+      "counts": {
+        "turns": 232,
+        "prior_hits": 165,
+        "geometry_changed": 97,
+        "geometry_hits": 158,
+        "geometry_added_hits": 4,
+        "geometry_lost_hits": 11,
+        "geometry_changed_in_contact": 15,
+        "intercept_changed": 7,
+        "intercept_hits": 167,
+        "intercept_added_hits": 2,
+        "intercept_lost_hits": 0,
+        "intercept_changed_in_contact": 5,
+        "contact_turns": 29,
+        "slowed_by_contact": 24,
+        "sped_up_by_contact": 2
+      },
+      "slowing_contacts": [
+        [
+          16,
+          -306.3
+        ],
+        [
+          19,
+          -312.2
+        ],
+        [
+          22,
+          -542.9
+        ],
+        [
+          26,
+          -212.4
+        ],
+        [
+          27,
+          -177.3
+        ],
+        [
+          28,
+          -180.4
+        ],
+        [
+          29,
+          -158.5
+        ],
+        [
+          31,
+          -180.1
+        ],
+        [
+          37,
+          -230.0
+        ],
+        [
+          40,
+          -362.7
+        ],
+        [
+          59,
+          -398.7
+        ],
+        [
+          77,
+          -723.2
+        ],
+        [
+          84,
+          -678.6
+        ],
+        [
+          145,
+          -1158.5
+        ],
+        [
+          151,
+          -466.1
+        ],
+        [
+          156,
+          -186.0
+        ],
+        [
+          159,
+          -303.3
+        ],
+        [
+          163,
+          -268.7
+        ],
+        [
+          166,
+          -263.6
+        ],
+        [
+          172,
+          -275.9
+        ],
+        [
+          209,
+          -567.8
+        ],
+        [
+          215,
+          -671.5
+        ],
+        [
+          218,
+          -576.3
+        ],
+        [
+          221,
+          -445.9
+        ]
+      ]
+    },
+    {
+      "game": 935225065,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "seat": 0,
+      "archive_sha256": "900476295d53926b733ea85e7109a87afd77ba4e36196df8840fc7f43294370e",
+      "course": "632747ef58aa15cbdc2c4d001a6667fae555b296649b08674dd1d188c0307619",
+      "ending": "finish",
+      "counts": {
+        "turns": 246,
+        "prior_hits": 196,
+        "geometry_changed": 58,
+        "geometry_hits": 188,
+        "geometry_added_hits": 1,
+        "geometry_lost_hits": 9,
+        "geometry_changed_in_contact": 10,
+        "intercept_changed": 8,
+        "intercept_hits": 197,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 0,
+        "intercept_changed_in_contact": 3,
+        "contact_turns": 22,
+        "sped_up_by_contact": 3,
+        "slowed_by_contact": 17
+      },
+      "slowing_contacts": [
+        [
+          27,
+          -184.8
+        ],
+        [
+          31,
+          -241.8
+        ],
+        [
+          77,
+          -360.5
+        ],
+        [
+          92,
+          -642.5
+        ],
+        [
+          102,
+          -340.1
+        ],
+        [
+          115,
+          -390.2
+        ],
+        [
+          133,
+          -409.0
+        ],
+        [
+          136,
+          -416.4
+        ],
+        [
+          203,
+          -474.9
+        ],
+        [
+          209,
+          -471.6
+        ],
+        [
+          211,
+          -284.2
+        ],
+        [
+          214,
+          -363.1
+        ],
+        [
+          216,
+          -344.4
+        ],
+        [
+          222,
+          -202.6
+        ],
+        [
+          234,
+          -388.0
+        ],
+        [
+          238,
+          -660.4
+        ],
+        [
+          242,
+          -458.1
+        ]
+      ]
+    },
+    {
+      "game": 935231722,
+      "opponent": "FrancoisB",
+      "enemy": 6967311,
+      "seat": 0,
+      "archive_sha256": "57613ae2f578919946363df0f78d7bfc0977a2fb003903c22c8df8522a3d12d5",
+      "course": "0ec9de72075ff9c6fbfae8912e1571da7eade12f6ff663b6fce3f31341516c26",
+      "ending": "finish",
+      "counts": {
+        "turns": 121,
+        "prior_hits": 67,
+        "geometry_changed": 23,
+        "geometry_hits": 64,
+        "geometry_added_hits": 0,
+        "geometry_lost_hits": 3,
+        "geometry_changed_in_contact": 7,
+        "intercept_changed": 5,
+        "intercept_hits": 67,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 3,
+        "contact_turns": 10,
+        "sped_up_by_contact": 1,
+        "slowed_by_contact": 8
+      },
+      "slowing_contacts": [
+        [
+          33,
+          -428.1
+        ],
+        [
+          36,
+          -537.1
+        ],
+        [
+          57,
+          -487.3
+        ],
+        [
+          82,
+          -459.3
+        ],
+        [
+          93,
+          -639.5
+        ],
+        [
+          97,
+          -349.8
+        ],
+        [
+          99,
+          -269.0
+        ],
+        [
+          103,
+          -281.9
+        ]
+      ]
+    },
+    {
+      "game": 935231723,
+      "opponent": "FrancoisB",
+      "enemy": 6967311,
+      "seat": 1,
+      "archive_sha256": "9020b3bcaa8a56f40ce39431eb6580e0326d37000a6c85edb89a4640cb764634",
+      "course": "0ec9de72075ff9c6fbfae8912e1571da7eade12f6ff663b6fce3f31341516c26",
+      "ending": "finish",
+      "counts": {
+        "turns": 154,
+        "prior_hits": 112,
+        "geometry_changed": 21,
+        "geometry_hits": 109,
+        "geometry_added_hits": 4,
+        "geometry_lost_hits": 7,
+        "geometry_changed_in_contact": 8,
+        "intercept_changed": 5,
+        "intercept_hits": 111,
+        "intercept_added_hits": 1,
+        "intercept_lost_hits": 2,
+        "intercept_changed_in_contact": 3,
+        "contact_turns": 18,
+        "slowed_by_contact": 16,
+        "sped_up_by_contact": 1
+      },
+      "slowing_contacts": [
+        [
+          27,
+          -112.9
+        ],
+        [
+          29,
+          -177.0
+        ],
+        [
+          62,
+          -440.8
+        ],
+        [
+          66,
+          -731.6
+        ],
+        [
+          74,
+          -411.1
+        ],
+        [
+          76,
+          -168.4
+        ],
+        [
+          78,
+          -276.6
+        ],
+        [
+          79,
+          -164.5
+        ],
+        [
+          85,
+          -273.8
+        ],
+        [
+          101,
+          -111.4
+        ],
+        [
+          106,
+          -429.3
+        ],
+        [
+          109,
+          -384.6
+        ],
+        [
+          112,
+          -123.2
+        ],
+        [
+          132,
+          -266.8
+        ],
+        [
+          134,
+          -199.5
+        ],
+        [
+          136,
+          -214.9
+        ]
+      ]
+    },
+    {
+      "game": 935232296,
+      "opponent": "FrancoisB",
+      "enemy": 6967311,
+      "seat": 1,
+      "archive_sha256": "0a20db95f7555b698ace46313d513cab338bf24f1757c33717fc096086b77f83",
+      "course": "8fd818c95673bc245743ba9bf561517a396fb63e8edf60a739f9ad4f1f29cc36",
+      "ending": "finish",
+      "counts": {
+        "turns": 326,
+        "prior_hits": 207,
+        "geometry_changed": 115,
+        "geometry_hits": 193,
+        "geometry_added_hits": 4,
+        "geometry_lost_hits": 18,
+        "geometry_changed_in_contact": 27,
+        "intercept_changed": 9,
+        "intercept_hits": 208,
+        "intercept_added_hits": 2,
+        "intercept_lost_hits": 1,
+        "intercept_changed_in_contact": 4,
+        "contact_turns": 83,
+        "slowed_by_contact": 81
+      },
+      "slowing_contacts": [
+        [
+          8,
+          -256.0
+        ],
+        [
+          12,
+          -206.6
+        ],
+        [
+          19,
+          -224.3
+        ],
+        [
+          21,
+          -159.5
+        ],
+        [
+          23,
+          -240.2
+        ],
+        [
+          26,
+          -451.5
+        ],
+        [
+          29,
+          -184.4
+        ],
+        [
+          31,
+          -218.4
+        ],
+        [
+          35,
+          -557.4
+        ],
+        [
+          38,
+          -179.9
+        ],
+        [
+          39,
+          -186.2
+        ],
+        [
+          41,
+          -163.2
+        ],
+        [
+          43,
+          -162.3
+        ],
+        [
+          44,
+          -198.1
+        ],
+        [
+          46,
+          -478.7
+        ],
+        [
+          49,
+          -609.4
+        ],
+        [
+          52,
+          -596.0
+        ],
+        [
+          55,
+          -216.4
+        ],
+        [
+          56,
+          -136.8
+        ],
+        [
+          57,
+          -168.1
+        ],
+        [
+          58,
+          -151.6
+        ],
+        [
+          60,
+          -317.0
+        ],
+        [
+          73,
+          -255.8
+        ],
+        [
+          75,
+          -217.9
+        ],
+        [
+          79,
+          -371.2
+        ],
+        [
+          82,
+          -437.5
+        ],
+        [
+          118,
+          -130.1
+        ],
+        [
+          124,
+          -138.6
+        ],
+        [
+          126,
+          -445.1
+        ],
+        [
+          129,
+          -585.3
+        ],
+        [
+          132,
+          -508.4
+        ],
+        [
+          134,
+          -249.3
+        ],
+        [
+          135,
+          -155.0
+        ],
+        [
+          138,
+          -288.5
+        ],
+        [
+          145,
+          -304.3
+        ],
+        [
+          148,
+          -151.6
+        ],
+        [
+          150,
+          -195.9
+        ],
+        [
+          156,
+          -616.8
+        ],
+        [
+          162,
+          -321.3
+        ],
+        [
+          169,
+          -441.6
+        ],
+        [
+          174,
+          -210.7
+        ],
+        [
+          175,
+          -135.0
+        ],
+        [
+          176,
+          -161.0
+        ],
+        [
+          178,
+          -364.9
+        ],
+        [
+          179,
+          -312.4
+        ],
+        [
+          180,
+          -240.7
+        ],
+        [
+          207,
+          -489.9
+        ],
+        [
+          210,
+          -177.7
+        ],
+        [
+          217,
+          -879.7
+        ],
+        [
+          226,
+          -377.1
+        ],
+        [
+          232,
+          -502.7
+        ],
+        [
+          239,
+          -179.0
+        ],
+        [
+          241,
+          -233.9
+        ],
+        [
+          242,
+          -180.1
+        ],
+        [
+          243,
+          -180.3
+        ],
+        [
+          244,
+          -199.0
+        ],
+        [
+          246,
+          -458.0
+        ],
+        [
+          250,
+          -653.1
+        ],
+        [
+          254,
+          -414.7
+        ],
+        [
+          257,
+          -766.9
+        ],
+        [
+          261,
+          -186.9
+        ],
+        [
+          265,
+          -212.9
+        ],
+        [
+          267,
+          -211.2
+        ],
+        [
+          269,
+          -206.3
+        ],
+        [
+          271,
+          -325.9
+        ],
+        [
+          272,
+          -160.5
+        ],
+        [
+          273,
+          -197.4
+        ],
+        [
+          274,
+          -196.1
+        ],
+        [
+          275,
+          -193.9
+        ],
+        [
+          276,
+          -193.7
+        ],
+        [
+          277,
+          -191.6
+        ],
+        [
+          278,
+          -194.7
+        ],
+        [
+          279,
+          -180.3
+        ],
+        [
+          280,
+          -190.4
+        ],
+        [
+          282,
+          -171.5
+        ],
+        [
+          283,
+          -178.0
+        ],
+        [
+          284,
+          -184.7
+        ],
+        [
+          286,
+          -378.7
+        ],
+        [
+          289,
+          -251.1
+        ],
+        [
+          292,
+          -375.0
+        ],
+        [
+          294,
+          -104.7
+        ]
+      ]
+    },
+    {
+      "game": 935232297,
+      "opponent": "FrancoisB",
+      "enemy": 6967311,
+      "seat": 0,
+      "archive_sha256": "ce49f192b47f1737274b4623b3320fe854a37904dced201957abe42c09253182",
+      "course": "8fd818c95673bc245743ba9bf561517a396fb63e8edf60a739f9ad4f1f29cc36",
+      "ending": "finish",
+      "counts": {
+        "turns": 264,
+        "prior_hits": 192,
+        "geometry_changed": 52,
+        "geometry_hits": 189,
+        "geometry_added_hits": 5,
+        "geometry_lost_hits": 8,
+        "geometry_changed_in_contact": 11,
+        "intercept_changed": 6,
+        "intercept_hits": 192,
+        "intercept_added_hits": 0,
+        "intercept_lost_hits": 0,
+        "intercept_changed_in_contact": 5,
+        "contact_turns": 25,
+        "slowed_by_contact": 21,
+        "sped_up_by_contact": 3
+      },
+      "slowing_contacts": [
+        [
+          40,
+          -429.3
+        ],
+        [
+          45,
+          -326.0
+        ],
+        [
+          48,
+          -408.3
+        ],
+        [
+          52,
+          -291.1
+        ],
+        [
+          55,
+          -450.5
+        ],
+        [
+          59,
+          -485.4
+        ],
+        [
+          62,
+          -315.3
+        ],
+        [
+          88,
+          -118.1
+        ],
+        [
+          90,
+          -192.2
+        ],
+        [
+          92,
+          -290.4
+        ],
+        [
+          95,
+          -155.6
+        ],
+        [
+          101,
+          -407.5
+        ],
+        [
+          103,
+          -414.5
+        ],
+        [
+          106,
+          -161.6
+        ],
+        [
+          150,
+          -611.3
+        ],
+        [
+          154,
+          -334.0
+        ],
+        [
+          185,
+          -701.1
+        ],
+        [
+          197,
+          -505.9
+        ],
+        [
+          201,
+          -542.1
+        ],
+        [
+          209,
+          -542.3
+        ],
+        [
+          237,
+          -103.8
+        ]
+      ]
+    }
+  ],
+  "totals": {
+    "fenrir": {
+      "turns": 1138,
+      "prior_hits": 780,
+      "geometry_changed": 391,
+      "geometry_hits": 747,
+      "geometry_added_hits": 15,
+      "geometry_lost_hits": 48,
+      "geometry_changed_in_contact": 84,
+      "intercept_changed": 59,
+      "intercept_hits": 773,
+      "intercept_added_hits": 6,
+      "intercept_lost_hits": 13,
+      "intercept_changed_in_contact": 31,
+      "contact_turns": 172,
+      "slowed_by_contact": 159,
+      "sped_up_by_contact": 5
+    },
+    "AllanB": {
+      "turns": 3427,
+      "prior_hits": 2549,
+      "geometry_changed": 907,
+      "geometry_hits": 2473,
+      "geometry_added_hits": 57,
+      "geometry_lost_hits": 133,
+      "geometry_changed_in_contact": 202,
+      "intercept_changed": 105,
+      "intercept_hits": 2541,
+      "intercept_added_hits": 8,
+      "intercept_lost_hits": 16,
+      "intercept_changed_in_contact": 60,
+      "contact_turns": 413,
+      "slowed_by_contact": 352,
+      "sped_up_by_contact": 19
+    },
+    "MLAW": {
+      "turns": 644,
+      "prior_hits": 452,
+      "geometry_changed": 194,
+      "geometry_hits": 429,
+      "geometry_added_hits": 7,
+      "geometry_lost_hits": 30,
+      "geometry_changed_in_contact": 39,
+      "intercept_changed": 21,
+      "intercept_hits": 452,
+      "intercept_added_hits": 2,
+      "intercept_lost_hits": 2,
+      "intercept_changed_in_contact": 13,
+      "contact_turns": 90,
+      "slowed_by_contact": 82,
+      "sped_up_by_contact": 2
+    },
+    "Daporan": {
+      "turns": 1166,
+      "prior_hits": 818,
+      "geometry_changed": 429,
+      "geometry_hits": 775,
+      "geometry_added_hits": 18,
+      "geometry_lost_hits": 61,
+      "geometry_changed_in_contact": 100,
+      "intercept_changed": 53,
+      "intercept_hits": 811,
+      "intercept_added_hits": 2,
+      "intercept_lost_hits": 9,
+      "intercept_changed_in_contact": 25,
+      "contact_turns": 179,
+      "slowed_by_contact": 156,
+      "sped_up_by_contact": 8
+    },
+    "Yizhi1026": {
+      "turns": 863,
+      "prior_hits": 617,
+      "geometry_changed": 237,
+      "geometry_hits": 586,
+      "geometry_added_hits": 5,
+      "geometry_lost_hits": 36,
+      "geometry_changed_in_contact": 57,
+      "intercept_changed": 21,
+      "intercept_hits": 612,
+      "intercept_added_hits": 2,
+      "intercept_lost_hits": 7,
+      "intercept_changed_in_contact": 14,
+      "contact_turns": 109,
+      "slowed_by_contact": 96,
+      "sped_up_by_contact": 1
+    },
+    "FrancoisB": {
+      "turns": 865,
+      "prior_hits": 578,
+      "geometry_changed": 211,
+      "geometry_hits": 555,
+      "geometry_added_hits": 13,
+      "geometry_lost_hits": 36,
+      "geometry_changed_in_contact": 53,
+      "intercept_changed": 25,
+      "intercept_hits": 578,
+      "intercept_added_hits": 4,
+      "intercept_lost_hits": 4,
+      "intercept_changed_in_contact": 15,
+      "contact_turns": 136,
+      "sped_up_by_contact": 5,
+      "slowed_by_contact": 126
+    }
+  }
+}

@@ -25,7 +25,8 @@ def bot_info(directory, label):
     return info
 
 
-def play(directory, modules, seed, seat, rate, mode, record=True, parallel=False):
+def play(directory, modules, seed, seat, rate, mode, record=True, parallel=False,
+         turn_watchdog_ms=None, first_watchdog_ms=None):
     # A single process lifetime resets all file-scope strategy state, including
     # model arenas and hidden beliefs. Its only IPC is the whole-game request/reply.
     env=dict(os.environ)
@@ -35,6 +36,10 @@ def play(directory, modules, seed, seat, rate, mode, record=True, parallel=False
     env['GOMAXPROCS']='2' if parallel else '1'
     teams=modules if seat==0 else modules[::-1]
     first,regular=(15000,5000) if mode=='workload' else (1000,75)
+    if first_watchdog_ms is not None:
+        first=first_watchdog_ms
+    if turn_watchdog_ms is not None:
+        regular=turn_watchdog_ms
     request=dict(Seed=seed,Bots=teams,Record=record,Parallel=parallel,FirstMS=first,TurnMS=regular)
     flags=getattr(subprocess,'CREATE_NO_WINDOW',0)
     if mode=='workload':
@@ -71,6 +76,10 @@ def fixtures(args,mode):
 def run(args):
     if args.jobs<1:
         raise ValueError('Use at least one worker')
+    if args.turn_watchdog_ms is not None and args.turn_watchdog_ms<1:
+        raise ValueError('The turn watchdog must be positive')
+    if args.first_watchdog_ms is not None and args.first_watchdog_ms<1:
+        raise ValueError('The first-turn watchdog must be positive')
     if args.output.exists() and not args.output.is_dir():
         raise ValueError('Expected a directory')
     args.output.mkdir(parents=True,exist_ok=True)
@@ -84,6 +93,10 @@ def run(args):
     plan=fixtures(args,mode)
     manifest=dict(plan=plan,mode=mode,candidate=bots[0],opponent=bots[1],
                   worker=load(args.directory/'worker.json'),parallel_seats=args.parallel_seats)
+    if args.turn_watchdog_ms is not None:
+        manifest['turn_watchdog_ms']=args.turn_watchdog_ms
+    if args.first_watchdog_ms is not None:
+        manifest['first_watchdog_ms']=args.first_watchdog_ms
     if digest(args.directory/'worker.exe')!=manifest['worker']['worker']:
         raise ValueError('Worker binary changed')
     dest=args.output/'manifest.json'
@@ -101,7 +114,8 @@ def run(args):
     modules=[b['module'] for b in bots]
     def race(fixture,seat):
         row,log=play(args.directory,modules,fixture['seed'],seat,fixture['rate_permille'],
-                     mode,parallel=args.parallel_seats)
+                     mode,parallel=args.parallel_seats,turn_watchdog_ms=args.turn_watchdog_ms,
+                     first_watchdog_ms=args.first_watchdog_ms)
         row['tier']=fixture.get('tier')
         return row,log
     with cache.open('a',encoding='utf8') as stream, ThreadPoolExecutor(args.jobs) as pool:
@@ -130,4 +144,6 @@ if __name__=='__main__':
     ap.add_argument('--plan',type=Path)
     ap.add_argument('--tiers',type=Path,default=OUT.parent/'calibration/worker-tiers.json')
     ap.add_argument('--parallel-seats',action='store_true')
+    ap.add_argument('--turn-watchdog-ms',type=int,help='Override the local regular-turn watchdog')
+    ap.add_argument('--first-watchdog-ms',type=int,help='Override the local first-turn watchdog')
     run(ap.parse_args())

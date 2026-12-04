@@ -1,0 +1,186 @@
+{
+  "source_sha256": {
+    "eta": "9c591374339e71611ed2f4f24b8eaefae417fda1c482a6c4eecc039412e78676",
+    "blocking": "5492e89c53daa0ec7d473371ed73dc1653f7b3998d20fd5ef7084f53906e6cbd"
+  },
+  "trials": 256,
+  "window": 24,
+  "rows": [
+    {
+      "game": 934010052,
+      "seat": 0,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "agent": 6951636,
+      "course": "f316daf03074fb4ba11e156a0bf6643d35aa7762825c93b90c3141d1e7d33d09",
+      "anchor": 28,
+      "trigger": "close",
+      "eta": {
+        "own": 10,
+        "opponent": 6,
+        "own_gates": 2,
+        "opponent_gates": 1
+      },
+      "blocking": {
+        "own": 14,
+        "opponent": 6,
+        "own_gates": 2,
+        "opponent_gates": 1
+      }
+    },
+    {
+      "game": 934010053,
+      "seat": 1,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "agent": 6951636,
+      "course": "f316daf03074fb4ba11e156a0bf6643d35aa7762825c93b90c3141d1e7d33d09",
+      "anchor": 24,
+      "trigger": "close",
+      "eta": {
+        "own": 10,
+        "opponent": 3,
+        "own_gates": 2,
+        "opponent_gates": 1
+      },
+      "blocking": {
+        "own": 9,
+        "opponent": 3,
+        "own_gates": 2,
+        "opponent_gates": 1
+      }
+    },
+    {
+      "game": 934028811,
+      "seat": 1,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "agent": 6951636,
+      "course": "c2115df499bd786286ea517fb24beab4a193046bb7f4f41a47a8a6ee4aef9c52",
+      "anchor": 33,
+      "trigger": "close",
+      "eta": {
+        "own": 21,
+        "opponent": 4,
+        "own_gates": 1,
+        "opponent_gates": 1
+      },
+      "blocking": {
+        "own": 15,
+        "opponent": 4,
+        "own_gates": 1,
+        "opponent_gates": 1
+      }
+    },
+    {
+      "game": 934028812,
+      "seat": 0,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "agent": 6951636,
+      "course": "c2115df499bd786286ea517fb24beab4a193046bb7f4f41a47a8a6ee4aef9c52",
+      "anchor": 24,
+      "trigger": "close",
+      "eta": {
+        "own": 25,
+        "opponent": 18,
+        "own_gates": 0,
+        "opponent_gates": 1
+      },
+      "blocking": {
+        "own": 22,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934036375,
+      "seat": 1,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "agent": 6951636,
+      "course": "0792227872ba512e1cfb1290dc952a7db697cf957e7882abf36d2e0538099137",
+      "anchor": 32,
+      "trigger": "close",
+      "eta": {
+        "own": 15,
+        "opponent": 4,
+        "own_gates": 2,
+        "opponent_gates": 2
+      },
+      "blocking": {
+        "own": 22,
+        "opponent": 4,
+        "own_gates": 1,
+        "opponent_gates": 2
+      }
+    },
+    {
+      "game": 934036377,
+      "seat": 0,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "agent": 6951636,
+      "course": "0792227872ba512e1cfb1290dc952a7db697cf957e7882abf36d2e0538099137",
+      "anchor": 24,
+      "trigger": "close",
+      "eta": {
+        "own": 19,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "blocking": {
+        "own": 20,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934042658,
+      "seat": 0,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "agent": 6951636,
+      "course": "34b0b0ad677559fce70151264ac8f4a2f34ac4ef24ccf12fc9a7c94cfe48b28a",
+      "anchor": 24,
+      "trigger": "close",
+      "eta": {
+        "own": 11,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      },
+      "blocking": {
+        "own": 17,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934048444,
+      "seat": 1,
+      "opponent": "AllanB",
+      "enemy": 6836423,
+      "agent": 6951636,
+      "course": "4fd3b6e58a395f12ba9bb6428a25af671eef7a805627d884ce255057cc3e5d4b",
+      "anchor": 24,
+      "trigger": "close",
+      "eta": {
+        "own": 4,
+        "opponent": 10,
+        "own_gates": 3,
+        "opponent_gates": 1
+      },
+      "blocking": {
+        "own": 4,
+        "opponent": 10,
+        "own_gates": 2,
+        "opponent_gates": 1
+      }
+    }
+  ]
+}
