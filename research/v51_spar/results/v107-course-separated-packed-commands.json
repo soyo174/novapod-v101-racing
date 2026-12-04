@@ -1,0 +1,32 @@
+{
+  "raw_sha256": "3ef2ecb986f88087e0a7b973867747e8d40ff1d094667d40b4428055b50e415c",
+  "packed_sha256": "dace0dd5d9a97e40954fec5b01e59a90a7bcdc129b24db78fc56a1bb5e85fb22",
+  "referee_sha256": "7db1c6d2ca7f0a9afcdc05362a56fe474153b81035fa654b446fcb0f2d84f775",
+  "tick_us": 12,
+  "replays": [
+    {
+      "file": "1590394417-0.json",
+      "recording_sha256": "f95d9a8bedbba3b4ccdad7493e5af1f405691cb999bfffabf69c58983a8e65fe",
+      "turns": 100,
+      "commands_sha256": "797d34aea0df47d185c6b0e9784bf646904dfd195b6592418789ad4f3afae670"
+    },
+    {
+      "file": "1590394417-1.json",
+      "recording_sha256": "86961be80e61ad4c47194aa8c8abc24aa2f283773d0f7f9a27ac8a54c3fa02d4",
+      "turns": 100,
+      "commands_sha256": "a54cc235b3d67fc20a74df3e3465b9bbf820769a376d713c9745cb3b8f0f8d97"
+    },
+    {
+      "file": "1240531194-0.json",
+      "recording_sha256": "259fab5b1e7f1e3512e14eee511459c0a022b241fbfd7c3f5adb796b12d5a8cf",
+      "turns": 100,
+      "commands_sha256": "7180b09a55385c27755aff17f81b921a67d5787ff1f0625c89e3ddd34fcccc88"
+    },
+    {
+      "file": "1272943838-1.json",
+      "recording_sha256": "ad02f7ac200eff2e1fc5dbe1dd1b4c5a5364cbf486271b2ee11dc792abc9ab58",
+      "turns": 100,
+      "commands_sha256": "62383d540d4f993f06979d7e6029831d73164882de3e241486019000e1b211ce"
+    }
+  ]
+}

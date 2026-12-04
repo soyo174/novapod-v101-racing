@@ -1,0 +1,49 @@
+{
+  "key": "cc4f6f73eeb0e3111509b60b2997c1990b0e69934f7eadc1",
+  "plan_sha256": "f79442308e0e3260be28ccb37042f2da196f14d2d893dc3a6ade2e74d0c90b3d",
+  "maps": 8,
+  "seats": [
+    0,
+    1
+  ],
+  "games_per_opponent": 16,
+  "excluded_seeds": 674,
+  "excluded_tracks": 654,
+  "candidate": {
+    "module": "mbb17f3683f7951d59702e8114733eaef62e01a88dc7cad768efbac1e0d8d2708",
+    "source": "3ef2ecb986f88087e0a7b973867747e8d40ff1d094667d40b4428055b50e415c",
+    "expanded": "3ef2ecb986f88087e0a7b973867747e8d40ff1d094667d40b4428055b50e415c",
+    "mode": "native",
+    "profile": null
+  },
+  "opponents": {
+    "reference_v20_native": {
+      "module": "m25b9c3fbb84c28fac1d6124365e7854bbea6c3eaaccd304ea1df6ecbcc12c460",
+      "source": "e19a315c6d9c409c414a2727bd9d2ce6a954bda3e9f1d8fe7de9f5fa5017bbc6",
+      "expanded": "e19a315c6d9c409c414a2727bd9d2ce6a954bda3e9f1d8fe7de9f5fa5017bbc6",
+      "mode": "native",
+      "profile": null
+    },
+    "reference_v6_native": {
+      "module": "md7511a7942df9a4db2e38591373ea1f3f7d877ed4f9209e90a74435e6cbf7489",
+      "source": "61c33a1d875141616eb6a2b5ce1ce10799b1d3ef821401c1e9f9d34269359641",
+      "expanded": "61c33a1d875141616eb6a2b5ce1ce10799b1d3ef821401c1e9f9d34269359641",
+      "mode": "native",
+      "profile": null
+    },
+    "v107_search_control_native": {
+      "module": "m5c348f169a29036459a4153f92d10d4cb4274802b57caa1692b98312c6eec216",
+      "source": "68956967af7105ced25ae3afc23329437b15c91249dc5b328ec73fe1b7fbbe0c",
+      "expanded": "68956967af7105ced25ae3afc23329437b15c91249dc5b328ec73fe1b7fbbe0c",
+      "mode": "native",
+      "profile": null
+    }
+  },
+  "worker": {
+    "worker": "56b71eaf2a66ea2205afbf8b221c1184160c856ab3e2ac1c30f380ff3c49062b",
+    "referee": "d044be3891d32abe77bfe0b15126947d02a80b27858209e088c14f4883c68786",
+    "go": "go version go1.27.4 windows/amd64"
+  },
+  "first_ms": 1000,
+  "ordinary_ms": 75
+}

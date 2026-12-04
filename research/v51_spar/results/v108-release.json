@@ -1,0 +1,41 @@
+{
+  "version": "V108",
+  "prepared_at": "2026-12-04T02:20:25.838514+00:00",
+  "source": "versions/novapod_v108_lattice.cpp",
+  "source_sha256": "dace0dd5d9a97e40954fec5b01e59a90a7bcdc129b24db78fc56a1bb5e85fb22",
+  "source_utf16": 99984,
+  "raw_source_sha256": "3ef2ecb986f88087e0a7b973867747e8d40ff1d094667d40b4428055b50e415c",
+  "weights_sha256": "d9761ad8eb73d612dc63d2cf5b5d469b1fb64d51ee6c1f39346f1bb9f7cf466e",
+  "reproduction_archive": "data/v108_racing_reproduction.zip",
+  "archive_sha256": "55c62394ee48bb9ce3c85a18cdad3f318d7a696c7523bfaebd72f0bb4e4ef1e3",
+  "pilot": {
+    "v20": {
+      "published_v107": 10,
+      "v108": 12,
+      "games_per_version": 16,
+      "program_timeouts": 0,
+      "opponent_sha256": "e19a315c6d9c409c414a2727bd9d2ce6a954bda3e9f1d8fe7de9f5fa5017bbc6"
+    },
+    "v6": {
+      "published_v107": 12,
+      "v108": 14,
+      "games_per_version": 16,
+      "program_timeouts": 0,
+      "opponent_sha256": "61c33a1d875141616eb6a2b5ce1ce10799b1d3ef821401c1e9f9d34269359641"
+    }
+  },
+  "codingame": {
+    "puzzle": "mad-pod-racing",
+    "language": "C++",
+    "submission_id": null,
+    "status": "pending",
+    "last_verified_submission": 41902515,
+    "reason": "Local browser could not reach or verify the editor. No submit action was sent."
+  },
+  "qualification": {
+    "status": "pending",
+    "maps": 50,
+    "games_per_opponent": 100,
+    "race_wins_required": 90
+  }
+}

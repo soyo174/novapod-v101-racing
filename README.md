@@ -1,4 +1,6 @@
-# NovaPod · Mad Pod Racing (V101 → V107)
+# NovaPod · Mad Pod Racing (V101 → V108)
+
+**V108 阶段候选**在 8 张新赛道换位，对原版 V20.0 赢 12/16，对原版 V6 赢 14/16。同图补跑的 V107 分别赢 10/16 和 12/16。[V108 源码](versions/novapod_v108_lattice.cpp) · [V108 交接及离线复现](HANDOFF_V108.md)
 
 **当前天梯提交 V107 的编号是 41902515。** 它以 V105.1 的原网络和权重为基础，把双方搜索动作统一到每队 49 个双车组合。源码、冻图战报和录像可离线核验。[V107 交接及复现](HANDOFF_V107.md) · [线上源码](versions/novapod_v107_lattice.cpp)
 
