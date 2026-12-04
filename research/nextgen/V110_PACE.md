@@ -31,6 +31,18 @@
 
 原评分加到 24,000 次后，八个窗口过下一门更晚、五个持平，累计多用 32 拍。等量加入赛程评分后，相对 24,000 次原评分有七个窗口更早、三个更晚、三个持平，累计节省 12 拍。这批位置的局部恢复改善与整局胜负方向不同。赛程评分组同时改变网络权重与物理项，此次结果衡量两者合用。
 
+## 固定 12,000 次拆分评分
+
+原评分重新跑同两张赛道的换位对战。两份实验程序分别将网络叶值乘以 0.25，以及在原网络叶值上加回前次的赛程差和下一门差。只加赛程评分时，普通叶值在超出 ±0.999 时截断，使其留在终局输赢的数值范围内。各组首拍额度均为 126,000，普通回合额度为 12,000。两份实验程序在固定的 32 拍录像输入里均达到对应额度。24 局用独立裁判复放，核对了逐拍观测摘要、终局和回合数。[拆分逐局记录及过门时间](v110_value_ablation_20261204.json)
+
+| 固定 12,000 次 | 对 V20.0 | 对 V65 | 我方过点超时 |
+|---|---:|---:|---:|
+| 原评分复跑 | 3/4 | 4/4 | 0/8 |
+| 只降网络价值系数 | 3/4 | 1/4 | 1/8 |
+| 只加赛程评分 | 1/4 | 0/4 | 4/8 |
+
+只加赛程评分的四个超时都发生在途中。本轮原评分在这四个相同对局均完赛获胜。种子 117796237 对 V20.0 的一号位，两版都在第 11 拍过首门。只加赛程评分版第 97 拍最后一次过门，之后连续 101 拍两辆车都没有再过门。只降网络价值系数的唯一超时发生在同图二号位，这个席位在上轮原评分中也曾过点超时。三组均没有程序等待超时。
+
 ## 复现
 
 在仓库根目录用 GCC 15.2.0 生成并编译。本地实验使用裁判与两个参赛车手同进程的对战工具。V20.0 与 V65 的原始文件摘要和裁判摘要见逐局记录。
@@ -39,6 +51,8 @@
 python research/nextgen/build_v110_pace.py bin/nextgen/v110/visits-12000.cpp --visits 12000 --opening 126000
 python research/nextgen/build_v110_pace.py bin/nextgen/v110/visits-24000.cpp --visits 24000 --opening 126000
 python research/nextgen/build_v110_pace.py bin/nextgen/v110/pace-24000.cpp --visits 24000 --opening 126000 --pace
+python research/nextgen/build_v110_pace.py bin/nextgen/v110/network-only-12000.cpp --visits 12000 --opening 126000 --ablation network-only
+python research/nextgen/build_v110_pace.py bin/nextgen/v110/pace-only-12000.cpp --visits 12000 --opening 126000 --ablation pace-only
 python research/v51_spar/resident/build.py --out bin/nextgen/resident worker
 python research/v51_spar/resident/build.py --out bin/nextgen/resident bot bin/nextgen/v110/pace-24000.cpp v110-pace-24000
 python research/v51_spar/resident/panel.py v110-pace-24000 v20 bin/nextgen/v110/spar/v110-pace-24000-v20 --directory bin/nextgen/resident --panel rhea-eta-dec04-a --maps 2 --jobs 2 --turn-watchdog-ms 1000 --first-watchdog-ms 3000

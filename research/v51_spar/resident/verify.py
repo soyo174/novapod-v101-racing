@@ -21,7 +21,7 @@ def power(value):
     return int(value)
 
 
-def replay(referee, maps, frames):
+def replay(referee, maps, frames, observe_checkpoints=None):
     lines=['###Validate',str(len(maps)//2)]
     lines.extend(f'{x} {y}' for x,y in zip(maps[::2],maps[1::2]))
     for frame in frames:
@@ -36,6 +36,8 @@ def replay(referee, maps, frames):
             seat=int(line.split()[1])
             observation=[int(v) for p in raw[i-4:i] for v in p.split()]
             state.update(struct.pack('<24i',*observation))
+            if observe_checkpoints is not None and seat==0:
+                observe_checkpoints(snapshots[0],observation[5::6])
             snapshots[seat]+=1
     end=next(line for line in reversed(raw) if line.startswith(b'###End ')).split()
     return state.hexdigest(),snapshots,int(end[1]),end[3].decode()

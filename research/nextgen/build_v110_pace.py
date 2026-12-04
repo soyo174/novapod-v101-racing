@@ -10,6 +10,7 @@ REVISION = "14525afb5d49f974727ec30c4f518540042dabd4"
 RAW_PATH = "experiments/novapod_v110_combined_raw.cpp"
 RAW_SHA256 = "ba340fe64d945426ef874d4eca04eb75c38aa163fc5b9131d77405811b114d8b"
 HERE = Path(__file__).resolve().parent
+VALUE_ABLATIONS = ("network-only","pace-only")
 
 
 def original():
@@ -19,9 +20,17 @@ def original():
     return data.decode("utf8")
 
 
-def pace_score(code):
+def pace_score(code, ablation=None):
     head = "F 劲(N&X,I d)"
-    implementation = (HERE/"v110_pace.cpp").read_text("utf8")
+    if ablation=="network-only":
+        implementation = "F paceValue(const G&,F network){return .25f*network;}\n"
+    else:
+        implementation = (HERE/"v110_pace.cpp").read_text("utf8")
+        if ablation=="pace-only":
+            # Retain the full network coefficient. Keep ordinary leaves inside
+            # the terminal win/loss range when the new terms reinforce it.
+            implementation = once(implementation,"return F(.25*network+.08*race+.025*gate);",
+                                  "return std::clamp(F(network+.08*race+.025*gate),-.999f,.999f);")
     code = once(code,head,implementation+"\n"+head)
     # Keep the shipped root value for the time governor and emergency recovery.
     # Shape normal leaf values before the existing checkpoint-timeout override.
@@ -62,10 +71,12 @@ double workMilliseconds(){return phaseBudget*experimentalVisits/visitCap;}''')
                 f"visitCap=n==1?{opening}:{visits};phaseBudget=n==1?700.:54.;樀(n,m,e);")
 
 
-def build(visits=None,opening=65536,pace=False,trace=False):
+def build(visits=None,opening=65536,pace=False,trace=False,ablation=None):
+    if ablation is not None and (ablation not in VALUE_ABLATIONS or pace):
+        raise ValueError("Select one scoring variant")
     code = original()
-    if pace:
-        code = pace_score(code)
+    if pace or ablation:
+        code = pace_score(code,ablation)
     if visits is not None or trace:
         code = visit_counter(code)
         code = once(code,"樀(n,m,e);","experimentalVisits=0;樀(n,m,e);")
@@ -82,10 +93,12 @@ if __name__=="__main__":
     p.add_argument("output",type=Path)
     p.add_argument("--visits",type=int)
     p.add_argument("--opening",type=int,default=65536)
-    p.add_argument("--pace",action="store_true")
+    scoring = p.add_mutually_exclusive_group()
+    scoring.add_argument("--pace",action="store_true")
+    scoring.add_argument("--ablation",choices=VALUE_ABLATIONS)
     p.add_argument("--trace",action="store_true")
     a = p.parse_args()
-    code = build(a.visits,a.opening,a.pace,a.trace).encode()
+    code = build(a.visits,a.opening,a.pace,a.trace,a.ablation).encode()
     a.output.parent.mkdir(exist_ok=True,parents=True)
     a.output.write_bytes(code)
     print(sha256(code).hexdigest())
