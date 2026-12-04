@@ -1,0 +1,268 @@
+{
+  "trials": 256,
+  "horizon": 24,
+  "windows": [
+    {
+      "game": 934006458,
+      "anchor": 24,
+      "original": {
+        "own": 5,
+        "opponent": 3,
+        "own_gates": 2,
+        "opponent_gates": 2
+      },
+      "eta": {
+        "own": 4,
+        "opponent": 3,
+        "own_gates": 2,
+        "opponent_gates": 2
+      }
+    },
+    {
+      "game": 934006458,
+      "anchor": 48,
+      "original": {
+        "own": 15,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "eta": {
+        "own": 14,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934006459,
+      "anchor": 24,
+      "original": {
+        "own": 11,
+        "opponent": 13,
+        "own_gates": 1,
+        "opponent_gates": 1
+      },
+      "eta": {
+        "own": 10,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934006459,
+      "anchor": 48,
+      "original": {
+        "own": 11,
+        "opponent": 3,
+        "own_gates": 1,
+        "opponent_gates": 1
+      },
+      "eta": {
+        "own": 10,
+        "opponent": 3,
+        "own_gates": 1,
+        "opponent_gates": 1
+      }
+    },
+    {
+      "game": 934017439,
+      "anchor": 24,
+      "original": {
+        "own": 5,
+        "opponent": 8,
+        "own_gates": 2,
+        "opponent_gates": 2
+      },
+      "eta": {
+        "own": 3,
+        "opponent": 8,
+        "own_gates": 3,
+        "opponent_gates": 2
+      }
+    },
+    {
+      "game": 934017439,
+      "anchor": 48,
+      "original": {
+        "own": 14,
+        "opponent": 11,
+        "own_gates": 2,
+        "opponent_gates": 1
+      },
+      "eta": {
+        "own": 8,
+        "opponent": 25,
+        "own_gates": 3,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934017440,
+      "anchor": 24,
+      "original": {
+        "own": 2,
+        "opponent": 9,
+        "own_gates": 4,
+        "opponent_gates": 1
+      },
+      "eta": {
+        "own": 2,
+        "opponent": 25,
+        "own_gates": 2,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934017440,
+      "anchor": 48,
+      "original": {
+        "own": 18,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "eta": {
+        "own": 20,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934011087,
+      "anchor": 24,
+      "original": {
+        "own": 6,
+        "opponent": 25,
+        "own_gates": 3,
+        "opponent_gates": 0
+      },
+      "eta": {
+        "own": 7,
+        "opponent": 25,
+        "own_gates": 3,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934011087,
+      "anchor": 48,
+      "original": {
+        "own": 8,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "eta": {
+        "own": 9,
+        "opponent": 25,
+        "own_gates": 3,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934011088,
+      "anchor": 24,
+      "original": {
+        "own": 11,
+        "opponent": 4,
+        "own_gates": 3,
+        "opponent_gates": 2
+      },
+      "eta": {
+        "own": 11,
+        "opponent": 4,
+        "own_gates": 2,
+        "opponent_gates": 2
+      }
+    },
+    {
+      "game": 934011088,
+      "anchor": 48,
+      "original": {
+        "own": 14,
+        "opponent": 10,
+        "own_gates": 2,
+        "opponent_gates": 1
+      },
+      "eta": {
+        "own": 12,
+        "opponent": 9,
+        "own_gates": 2,
+        "opponent_gates": 1
+      }
+    },
+    {
+      "game": 934004157,
+      "anchor": 24,
+      "original": {
+        "own": 14,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "eta": {
+        "own": 7,
+        "opponent": 25,
+        "own_gates": 3,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934004157,
+      "anchor": 48,
+      "original": {
+        "own": 23,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "eta": {
+        "own": 18,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 934004158,
+      "anchor": 24,
+      "original": {
+        "own": 9,
+        "opponent": 3,
+        "own_gates": 2,
+        "opponent_gates": 1
+      },
+      "eta": {
+        "own": 7,
+        "opponent": 3,
+        "own_gates": 3,
+        "opponent_gates": 1
+      }
+    },
+    {
+      "game": 934004158,
+      "anchor": 48,
+      "original": {
+        "own": 11,
+        "opponent": 25,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "eta": {
+        "own": 8,
+        "opponent": 10,
+        "own_gates": 2,
+        "opponent_gates": 1
+      }
+    }
+  ],
+  "totals": {
+    "earlier": 11,
+    "later": 3,
+    "same": 2,
+    "saved": 27
+  }
+}

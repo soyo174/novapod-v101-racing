@@ -31,3 +31,28 @@ g++ -std=c++17 -O3 -static -s bin/nextgen/rhea.cpp -o bin/nextgen/rhea.exe
 python research/nextgen/measure_rhea.py (Get-Command g++).Source bin/nextgen/referee.exe bin/nextgen/rhea_local.json
 python research/nextgen/rhea_replies.py (Get-Command g++).Source bin/nextgen/referee.exe bin/nextgen/rhea_replies_local.json
 ```
+
+## 加入下一道检查点的预计到达拍数
+
+`--eta` 生成独立候选。目标是让己方在赛道上的最远进度再推进一道门。两台车齐头时，任意一台先通过都算完成；落后车辆单纯追平领跑车时不计。六拍模拟中若已经完成，取首次完成的拍数。若还没完成，则取六拍加末端局面到该门的预计剩余拍数。估算沿用物理模型的距离、径向速度、车头方向、侧向速度与护盾推力锁定，未来碰撞仍有不确定性。
+
+两个对手分支分别评分。未终局的分支取 `0.8 × 原价值 + 0.025 × clamp(起点预计拍数 − 轨迹预计总拍数, −8, 8)`，终局继续按真实胜负赋值。这组权重在复演前固定。对手模型、变异规则、六拍视野和两分支合成方式沿用原版。
+
+实验把墙钟停止条件替换为每拍固定 256 或 1,024 次变异。两版从相同观测和随机种子出发，使用相同的变异次数，保留根据各自评分形成的轨迹。每张图取两个席位。前一组复用上轮四张图，确认组另选四张，按赛道坐标摘要核对无交集。每组 504 个普通回合。每次仅替换首拍时，用裁判复演 16 拍，未推进记为第 17 拍，统计改善、退步、持平与累计拍数差。[逐席位首招复演](rhea_eta_results.json)
+
+另在确认组的八局录像第 24、48 拍（从零计）开始，各接管 24 拍，己方双方版本分别逐拍重规划，对手沿用录像指令。未过点记为第 25 拍。两种复演都以各自版本的实际发令驱动物理裁判。[逐窗口结果](rhea_eta_windows.json)
+
+| 赛道组 | 每拍变异次数 | 己方更早／更晚／持平 | 截断后合计节省拍数 |
+|---|---:|---:|---:|
+| 上轮四图 | 256 | 47／33／424 | 97 |
+| 另选四图 | 256 | 64／43／397 | 56 |
+| 上轮四图 | 1,024 | 61／45／398 | 64 |
+| 另选四图 | 1,024 | 71／52／381 | 132 |
+
+连续接管固定为每拍 256 次变异。16 个窗口中，11 个提前、3 个推迟、2 个持平。两版每个窗口都实际过点，平均到达时间由 11.06 拍降至 9.38 拍。按 AllanB、Daporan、MLAW、KawattaTaido 的赛道分别累计节省 4、6、0、17 拍。24 拍内己方领先进度总共推进 28 道门（原版）和 34 道门（候选）。其中 AllanB 的四个连续窗口都快一拍，但同图的 256 次变异单首招复演反而累计慢 37 拍。证据支持将 ETA 版作为下一阶段非 MCTS 基线，尚不能推算对方实时改招后的胜率。
+
+```powershell
+python research/nextgen/build_rhea.py --eta bin/nextgen/rhea_eta.cpp
+python research/nextgen/measure_rhea_eta.py (Get-Command g++).Source bin/nextgen/referee.exe bin/nextgen/rhea_eta_results.json
+python research/nextgen/rhea_eta_windows.py (Get-Command g++).Source bin/nextgen/referee.exe bin/nextgen/rhea_eta_windows.json
+```
