@@ -1,0 +1,1447 @@
+{
+  "regular_cap": 12000,
+  "opening_cap": 126000,
+  "manifest": {
+    "plan": [
+      {
+        "seed": 312409377,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 1276730173,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 2106320524,
+        "rate_permille": 1000,
+        "tier": "native"
+      },
+      {
+        "seed": 1871409342,
+        "rate_permille": 1000,
+        "tier": "native"
+      }
+    ],
+    "mode": "native",
+    "candidate": {
+      "module": "m5114bc770719d9e2e1419573b5a7c2e1c6f358b50299c39ba9c3f686cc770b19",
+      "source": "d278e7a1f8ff006f6b8cf7713921e16e122d4369458a572dd9d236831826e0d0",
+      "expanded": "d278e7a1f8ff006f6b8cf7713921e16e122d4369458a572dd9d236831826e0d0",
+      "mode": "native",
+      "profile": null
+    },
+    "opponent": {
+      "module": "mc6454dfcbafaa5f2cfe57095f6ef28eb223106cf13c9917bb29258000f52444b",
+      "source": "2293e135a7e23982598a87f09c50501036bb593bfe75f3623d12dd1d3c90f021",
+      "expanded": "2293e135a7e23982598a87f09c50501036bb593bfe75f3623d12dd1d3c90f021",
+      "mode": "native",
+      "profile": null
+    },
+    "worker": {
+      "worker": "7dff6772e5a492fa3df0cba1203a1de515ff9995317351200cd2e7ba886c9022",
+      "referee": "d044be3891d32abe77bfe0b15126947d02a80b27858209e088c14f4883c68786",
+      "go": "go version go1.27.4 windows/amd64"
+    },
+    "parallel_seats": false,
+    "turn_watchdog_ms": 1000,
+    "first_watchdog_ms": 3000
+  },
+  "score": {
+    "wins": 4,
+    "losses": 4,
+    "checkpoint_timeouts": 0,
+    "games_replayed": 8,
+    "termination": {
+      "finish": 8
+    }
+  },
+  "courses": {
+    "312409377": [
+      10333,
+      3368,
+      11202,
+      5453,
+      7263,
+      6663,
+      5453,
+      2833
+    ],
+    "1276730173": [
+      4547,
+      2172,
+      7366,
+      4952,
+      3318,
+      7225,
+      14557,
+      7679,
+      10547,
+      5084,
+      13077,
+      2328
+    ],
+    "1871409342": [
+      8002,
+      3267,
+      2664,
+      7014,
+      10064,
+      5960,
+      13911,
+      1919
+    ],
+    "2106320524": [
+      9530,
+      1374,
+      3643,
+      4408,
+      8006,
+      7917,
+      13319,
+      5568
+    ]
+  },
+  "games": [
+    {
+      "seed": 312409377,
+      "seat": 0,
+      "rate_permille": 1000,
+      "won": true,
+      "draw": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 196,
+      "state_sha256": "20ba308ee4a356a672e2991aea3ea3f44f652914401d42d5e5266819c63d340a",
+      "wall_ms": 32791.2226,
+      "first_ms": [
+        1025.9835,
+        1000.3978
+      ],
+      "max_turn_ms": [
+        97.8556,
+        99.7282
+      ],
+      "final_passes": [
+        3,
+        12,
+        9,
+        0
+      ],
+      "offending_seats": [],
+      "tier": "native",
+      "course_sha256": "e9a64421881600ea89abdc6771d72083aed74d37d08e3224b1f74c7a0987d2cb",
+      "replay_verified": true,
+      "ours": {
+        "first_gate": 4,
+        "gate_turns": [
+          4,
+          9,
+          22,
+          31,
+          50,
+          53,
+          60,
+          74,
+          102,
+          109,
+          137,
+          140,
+          148,
+          175,
+          196
+        ],
+        "final_drought": 0,
+        "longest_drought": 28
+      },
+      "theirs": {
+        "first_gate": 11,
+        "gate_turns": [
+          11,
+          25,
+          39,
+          55,
+          70,
+          87,
+          144,
+          163,
+          177
+        ],
+        "final_drought": 19,
+        "longest_drought": 57
+      },
+      "our_checkpoint_timeout": false
+    },
+    {
+      "seed": 312409377,
+      "seat": 1,
+      "rate_permille": 1000,
+      "won": true,
+      "draw": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 175,
+      "state_sha256": "fd7d458552f8300cd9c70e7d4bb953a0f891a3f51628723dbfa472edf839a96f",
+      "wall_ms": 29563.8218,
+      "first_ms": [
+        1021.8403,
+        990.3195
+      ],
+      "max_turn_ms": [
+        92.573,
+        102.6659
+      ],
+      "final_passes": [
+        11,
+        0,
+        12,
+        2
+      ],
+      "offending_seats": [],
+      "tier": "native",
+      "course_sha256": "e9a64421881600ea89abdc6771d72083aed74d37d08e3224b1f74c7a0987d2cb",
+      "replay_verified": true,
+      "ours": {
+        "first_gate": 12,
+        "gate_turns": [
+          12,
+          25,
+          30,
+          67,
+          73,
+          76,
+          77,
+          97,
+          102,
+          132,
+          139,
+          155,
+          164,
+          175
+        ],
+        "final_drought": 0,
+        "longest_drought": 37
+      },
+      "theirs": {
+        "first_gate": 9,
+        "gate_turns": [
+          9,
+          21,
+          27,
+          64,
+          67,
+          75,
+          91,
+          128,
+          140,
+          151,
+          170
+        ],
+        "final_drought": 5,
+        "longest_drought": 37
+      },
+      "our_checkpoint_timeout": false
+    },
+    {
+      "seed": 1276730173,
+      "seat": 0,
+      "rate_permille": 1000,
+      "won": true,
+      "draw": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 358,
+      "state_sha256": "ec9c92076a1c1189d7ed4e26939fc6feda07b1093dae7d09039a852e80d680fe",
+      "wall_ms": 59249.2789,
+      "first_ms": [
+        1006.5696,
+        1014.1711
+      ],
+      "max_turn_ms": [
+        103.416,
+        95.2887
+      ],
+      "final_passes": [
+        18,
+        5,
+        2,
+        15
+      ],
+      "offending_seats": [],
+      "tier": "native",
+      "course_sha256": "d8587d8991a4b601ad484fc6fa7766c270ad01f3bf06d29b763a7e439c6f41bb",
+      "replay_verified": true,
+      "ours": {
+        "first_gate": 8,
+        "gate_turns": [
+          8,
+          12,
+          23,
+          26,
+          42,
+          47,
+          68,
+          78,
+          92,
+          125,
+          137,
+          164,
+          173,
+          177,
+          185,
+          226,
+          236,
+          251,
+          271,
+          287,
+          305,
+          345,
+          358
+        ],
+        "final_drought": 0,
+        "longest_drought": 41
+      },
+      "theirs": {
+        "first_gate": 11,
+        "gate_turns": [
+          11,
+          20,
+          26,
+          28,
+          45,
+          67,
+          76,
+          116,
+          132,
+          166,
+          179,
+          208,
+          240,
+          255,
+          263,
+          288,
+          348
+        ],
+        "final_drought": 10,
+        "longest_drought": 60
+      },
+      "our_checkpoint_timeout": false
+    },
+    {
+      "seed": 1276730173,
+      "seat": 1,
+      "rate_permille": 1000,
+      "won": true,
+      "draw": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 443,
+      "state_sha256": "2e1f7f9790a4e58d647dc518ebe53dbd4e894395cbdf5c51d8283846161b74f5",
+      "wall_ms": 72760.0159,
+      "first_ms": [
+        979.0484,
+        1038.6523
+      ],
+      "max_turn_ms": [
+        99.0488,
+        102.2195
+      ],
+      "final_passes": [
+        3,
+        17,
+        1,
+        18
+      ],
+      "offending_seats": [],
+      "tier": "native",
+      "course_sha256": "d8587d8991a4b601ad484fc6fa7766c270ad01f3bf06d29b763a7e439c6f41bb",
+      "replay_verified": true,
+      "ours": {
+        "first_gate": 10,
+        "gate_turns": [
+          10,
+          17,
+          25,
+          55,
+          91,
+          144,
+          153,
+          162,
+          194,
+          212,
+          236,
+          257,
+          279,
+          293,
+          312,
+          352,
+          373,
+          401,
+          443
+        ],
+        "final_drought": 0,
+        "longest_drought": 53
+      },
+      "theirs": {
+        "first_gate": 10,
+        "gate_turns": [
+          10,
+          12,
+          18,
+          38,
+          73,
+          90,
+          138,
+          154,
+          167,
+          175,
+          210,
+          213,
+          223,
+          271,
+          283,
+          300,
+          322,
+          357,
+          371,
+          395
+        ],
+        "final_drought": 48,
+        "longest_drought": 48
+      },
+      "our_checkpoint_timeout": false
+    },
+    {
+      "seed": 1871409342,
+      "seat": 0,
+      "rate_permille": 1000,
+      "won": false,
+      "draw": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 250,
+      "state_sha256": "8e9cca4a03fb305d5ae3d2850543eae37713e9fe582b7362cdeb16385798a38a",
+      "wall_ms": 40009.0027,
+      "first_ms": [
+        1018.3572,
+        1040.2739
+      ],
+      "max_turn_ms": [
+        104.922,
+        121.3571
+      ],
+      "final_passes": [
+        11,
+        2,
+        0,
+        12
+      ],
+      "offending_seats": [],
+      "tier": "native",
+      "course_sha256": "e8b76f8fa98dc4ee5d00fba4ac348f64307deb9bc6b9fe4ec9a8b6b5a90aabc3",
+      "replay_verified": true,
+      "ours": {
+        "first_gate": 10,
+        "gate_turns": [
+          10,
+          13,
+          27,
+          33,
+          85,
+          93,
+          102,
+          138,
+          164,
+          180,
+          189,
+          229,
+          250
+        ],
+        "final_drought": 0,
+        "longest_drought": 52
+      },
+      "theirs": {
+        "first_gate": 15,
+        "gate_turns": [
+          15,
+          29,
+          35,
+          55,
+          64,
+          103,
+          134,
+          158,
+          167,
+          192,
+          199,
+          250
+        ],
+        "final_drought": 0,
+        "longest_drought": 51
+      },
+      "our_checkpoint_timeout": false
+    },
+    {
+      "seed": 1871409342,
+      "seat": 1,
+      "rate_permille": 1000,
+      "won": false,
+      "draw": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 250,
+      "state_sha256": "8f776d9488db9869f7b6362de8ffb1d39075ef94e5326145416ba65bc14bf068",
+      "wall_ms": 37540.6014,
+      "first_ms": [
+        1035.0474,
+        981.3046
+      ],
+      "max_turn_ms": [
+        128.6805,
+        150.1459
+      ],
+      "final_passes": [
+        12,
+        4,
+        11,
+        4
+      ],
+      "offending_seats": [],
+      "tier": "native",
+      "course_sha256": "e8b76f8fa98dc4ee5d00fba4ac348f64307deb9bc6b9fe4ec9a8b6b5a90aabc3",
+      "replay_verified": true,
+      "ours": {
+        "first_gate": 21,
+        "gate_turns": [
+          21,
+          23,
+          36,
+          51,
+          63,
+          70,
+          89,
+          120,
+          129,
+          158,
+          168,
+          194,
+          200,
+          202,
+          243
+        ],
+        "final_drought": 7,
+        "longest_drought": 41
+      },
+      "theirs": {
+        "first_gate": 11,
+        "gate_turns": [
+          11,
+          13,
+          28,
+          33,
+          34,
+          74,
+          93,
+          141,
+          152,
+          164,
+          171,
+          189,
+          196,
+          210,
+          248,
+          250
+        ],
+        "final_drought": 0,
+        "longest_drought": 48
+      },
+      "our_checkpoint_timeout": false
+    },
+    {
+      "seed": 2106320524,
+      "seat": 0,
+      "rate_permille": 1000,
+      "won": false,
+      "draw": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 259,
+      "state_sha256": "76d44a3d0b8ab2e23a8937a0b9fe272a147c12de7011ed8c8e33bb18d27f76c0",
+      "wall_ms": 42626.5553,
+      "first_ms": [
+        1057.1172,
+        988.4639
+      ],
+      "max_turn_ms": [
+        106.8562,
+        98.9334
+      ],
+      "final_passes": [
+        2,
+        11,
+        2,
+        12
+      ],
+      "offending_seats": [],
+      "tier": "native",
+      "course_sha256": "de6c06cc3bc986b009197bab2d447f07ea14b22a4bfb532b5676e04df9731661",
+      "replay_verified": true,
+      "ours": {
+        "first_gate": 10,
+        "gate_turns": [
+          10,
+          13,
+          25,
+          33,
+          56,
+          90,
+          185,
+          194,
+          219,
+          222,
+          229,
+          248,
+          255
+        ],
+        "final_drought": 4,
+        "longest_drought": 95
+      },
+      "theirs": {
+        "first_gate": 12,
+        "gate_turns": [
+          12,
+          15,
+          23,
+          30,
+          42,
+          50,
+          58,
+          101,
+          174,
+          185,
+          193,
+          222,
+          232,
+          259
+        ],
+        "final_drought": 0,
+        "longest_drought": 73
+      },
+      "our_checkpoint_timeout": false
+    },
+    {
+      "seed": 2106320524,
+      "seat": 1,
+      "rate_permille": 1000,
+      "won": false,
+      "draw": false,
+      "end": "referee",
+      "reason": "finish",
+      "turns": 273,
+      "state_sha256": "02a4d51f2b43d97a19ebd69f6c7ecf729cab7be11469e9a5bceb2a48700792e1",
+      "wall_ms": 46267.7143,
+      "first_ms": [
+        981.1076,
+        1007.6919
+      ],
+      "max_turn_ms": [
+        111.3071,
+        107.3038
+      ],
+      "final_passes": [
+        12,
+        4,
+        0,
+        11
+      ],
+      "offending_seats": [],
+      "tier": "native",
+      "course_sha256": "de6c06cc3bc986b009197bab2d447f07ea14b22a4bfb532b5676e04df9731661",
+      "replay_verified": true,
+      "ours": {
+        "first_gate": 21,
+        "gate_turns": [
+          21,
+          34,
+          63,
+          78,
+          137,
+          184,
+          206,
+          222,
+          243,
+          252,
+          261
+        ],
+        "final_drought": 12,
+        "longest_drought": 59
+      },
+      "theirs": {
+        "first_gate": 11,
+        "gate_turns": [
+          11,
+          15,
+          32,
+          41,
+          79,
+          116,
+          150,
+          153,
+          180,
+          201,
+          214,
+          218,
+          248,
+          257,
+          266,
+          273
+        ],
+        "final_drought": 0,
+        "longest_drought": 38
+      },
+      "our_checkpoint_timeout": false
+    }
+  ],
+  "fixed_work_timing": {
+    "original": {
+      "runs": {
+        "935221899": [
+          [
+            1,
+            126000,
+            771.624
+          ],
+          [
+            2,
+            12000,
+            61.083
+          ],
+          [
+            3,
+            12000,
+            73.868
+          ],
+          [
+            4,
+            12000,
+            66.283
+          ],
+          [
+            5,
+            12000,
+            54.826
+          ],
+          [
+            6,
+            12000,
+            60.919
+          ],
+          [
+            7,
+            12000,
+            55.032
+          ],
+          [
+            8,
+            12000,
+            59.143
+          ],
+          [
+            9,
+            12000,
+            53.36
+          ],
+          [
+            10,
+            12000,
+            54.409
+          ],
+          [
+            11,
+            12000,
+            54.849
+          ],
+          [
+            12,
+            12000,
+            64.368
+          ],
+          [
+            13,
+            12000,
+            64.657
+          ],
+          [
+            14,
+            12000,
+            59.491
+          ],
+          [
+            15,
+            12000,
+            59.707
+          ],
+          [
+            16,
+            12000,
+            65.639
+          ],
+          [
+            17,
+            12000,
+            62.234
+          ],
+          [
+            18,
+            12000,
+            56.871
+          ],
+          [
+            19,
+            12000,
+            52.573
+          ],
+          [
+            20,
+            12000,
+            59.013
+          ],
+          [
+            21,
+            12000,
+            55.628
+          ],
+          [
+            22,
+            12000,
+            50.859
+          ],
+          [
+            23,
+            12000,
+            51.0
+          ],
+          [
+            24,
+            12000,
+            56.195
+          ],
+          [
+            25,
+            12000,
+            56.358
+          ],
+          [
+            26,
+            12000,
+            56.329
+          ],
+          [
+            27,
+            12000,
+            58.398
+          ],
+          [
+            28,
+            12000,
+            59.213
+          ],
+          [
+            29,
+            12000,
+            78.307
+          ],
+          [
+            30,
+            12000,
+            61.719
+          ],
+          [
+            31,
+            12000,
+            58.411
+          ],
+          [
+            32,
+            12000,
+            67.353
+          ]
+        ],
+        "935221989": [
+          [
+            1,
+            126000,
+            715.15
+          ],
+          [
+            2,
+            12000,
+            55.001
+          ],
+          [
+            3,
+            12000,
+            63.411
+          ],
+          [
+            4,
+            12000,
+            53.014
+          ],
+          [
+            5,
+            12000,
+            61.372
+          ],
+          [
+            6,
+            12000,
+            61.038
+          ],
+          [
+            7,
+            12000,
+            54.896
+          ],
+          [
+            8,
+            12000,
+            63.73
+          ],
+          [
+            9,
+            12000,
+            73.915
+          ],
+          [
+            10,
+            12000,
+            55.056
+          ],
+          [
+            11,
+            12000,
+            55.092
+          ],
+          [
+            12,
+            12000,
+            54.704
+          ],
+          [
+            13,
+            12000,
+            62.466
+          ],
+          [
+            14,
+            12000,
+            57.051
+          ],
+          [
+            15,
+            12000,
+            60.3
+          ],
+          [
+            16,
+            12000,
+            55.982
+          ],
+          [
+            17,
+            12000,
+            53.175
+          ],
+          [
+            18,
+            12000,
+            63.635
+          ],
+          [
+            19,
+            12000,
+            64.748
+          ],
+          [
+            20,
+            12000,
+            65.72
+          ],
+          [
+            21,
+            12000,
+            61.478
+          ],
+          [
+            22,
+            12000,
+            55.234
+          ],
+          [
+            23,
+            12000,
+            61.004
+          ],
+          [
+            24,
+            12000,
+            55.032
+          ],
+          [
+            25,
+            12000,
+            53.791
+          ],
+          [
+            26,
+            12000,
+            65.441
+          ],
+          [
+            27,
+            12000,
+            73.786
+          ],
+          [
+            28,
+            12000,
+            63.48
+          ],
+          [
+            29,
+            12000,
+            59.551
+          ],
+          [
+            30,
+            12000,
+            63.757
+          ],
+          [
+            31,
+            12000,
+            71.564
+          ],
+          [
+            32,
+            12000,
+            60.555
+          ]
+        ]
+      },
+      "stats": {
+        "ordinary_median_ms": 59.521,
+        "regular_full_cap": 62,
+        "regular_count": 62
+      }
+    },
+    "sym_d1": {
+      "runs": {
+        "935221899": [
+          [
+            1,
+            126000,
+            773.227
+          ],
+          [
+            2,
+            12000,
+            65.4
+          ],
+          [
+            3,
+            12000,
+            60.131
+          ],
+          [
+            4,
+            12000,
+            74.648
+          ],
+          [
+            5,
+            12000,
+            71.899
+          ],
+          [
+            6,
+            12000,
+            62.764
+          ],
+          [
+            7,
+            12000,
+            67.109
+          ],
+          [
+            8,
+            12000,
+            66.41
+          ],
+          [
+            9,
+            12000,
+            57.605
+          ],
+          [
+            10,
+            12000,
+            63.414
+          ],
+          [
+            11,
+            12000,
+            63.974
+          ],
+          [
+            12,
+            12000,
+            55.936
+          ],
+          [
+            13,
+            12000,
+            55.858
+          ],
+          [
+            14,
+            12000,
+            68.739
+          ],
+          [
+            15,
+            12000,
+            56.659
+          ],
+          [
+            16,
+            12000,
+            58.04
+          ],
+          [
+            17,
+            12000,
+            63.188
+          ],
+          [
+            18,
+            12000,
+            65.681
+          ],
+          [
+            19,
+            12000,
+            58.247
+          ],
+          [
+            20,
+            12000,
+            63.749
+          ],
+          [
+            21,
+            12000,
+            63.584
+          ],
+          [
+            22,
+            12000,
+            56.63
+          ],
+          [
+            23,
+            12000,
+            67.217
+          ],
+          [
+            24,
+            12000,
+            70.491
+          ],
+          [
+            25,
+            12000,
+            64.163
+          ],
+          [
+            26,
+            12000,
+            56.347
+          ],
+          [
+            27,
+            12000,
+            64.684
+          ],
+          [
+            28,
+            12000,
+            67.843
+          ],
+          [
+            29,
+            12000,
+            73.71
+          ],
+          [
+            30,
+            12000,
+            54.875
+          ],
+          [
+            31,
+            12000,
+            64.396
+          ],
+          [
+            32,
+            12000,
+            56.584
+          ]
+        ],
+        "935221989": [
+          [
+            1,
+            126000,
+            933.985
+          ],
+          [
+            2,
+            12000,
+            66.828
+          ],
+          [
+            3,
+            12000,
+            62.9
+          ],
+          [
+            4,
+            12000,
+            70.12
+          ],
+          [
+            5,
+            12000,
+            61.505
+          ],
+          [
+            6,
+            12000,
+            67.499
+          ],
+          [
+            7,
+            12000,
+            65.753
+          ],
+          [
+            8,
+            12000,
+            52.985
+          ],
+          [
+            9,
+            12000,
+            68.577
+          ],
+          [
+            10,
+            12000,
+            63.293
+          ],
+          [
+            11,
+            12000,
+            71.331
+          ],
+          [
+            12,
+            12000,
+            69.441
+          ],
+          [
+            13,
+            12000,
+            63.214
+          ],
+          [
+            14,
+            12000,
+            65.835
+          ],
+          [
+            15,
+            12000,
+            62.975
+          ],
+          [
+            16,
+            12000,
+            59.6
+          ],
+          [
+            17,
+            12000,
+            63.849
+          ],
+          [
+            18,
+            12000,
+            57.805
+          ],
+          [
+            19,
+            12000,
+            66.811
+          ],
+          [
+            20,
+            12000,
+            61.775
+          ],
+          [
+            21,
+            12000,
+            60.991
+          ],
+          [
+            22,
+            12000,
+            68.515
+          ],
+          [
+            23,
+            12000,
+            55.936
+          ],
+          [
+            24,
+            12000,
+            61.941
+          ],
+          [
+            25,
+            12000,
+            62.562
+          ],
+          [
+            26,
+            12000,
+            58.277
+          ],
+          [
+            27,
+            12000,
+            64.264
+          ],
+          [
+            28,
+            12000,
+            60.445
+          ],
+          [
+            29,
+            12000,
+            68.046
+          ],
+          [
+            30,
+            12000,
+            68.574
+          ],
+          [
+            31,
+            12000,
+            58.57
+          ],
+          [
+            32,
+            12000,
+            52.227
+          ]
+        ]
+      },
+      "stats": {
+        "ordinary_median_ms": 63.499,
+        "regular_full_cap": 62,
+        "regular_count": 62
+      }
+    }
+  },
+  "ladder_format_pack": {
+    "source_sha256": "9623a966b1c0bfa6734c57f532a8228902def1a5a6596f9c0ecf4a8b39415f11",
+    "packed_sha256": "f51a9892b158b3a548a9e7a9074829a5cfe9411670d3f487b4822ba800ec283a",
+    "preprocessed_sha256": "d9d6842d879e50b518c5c5b5869e644042c61d99369a48922dc2dbc9bb84c5d9",
+    "tokens": 467661,
+    "raw_pack_units": 100915,
+    "final_pack_units": 99990,
+    "private_names": {
+      "reviewRootAlternatives": "亦",
+      "firstFreshSearchNode": "也",
+      "experimentalVisits": "丈",
+      "primeOpeningMatrix": "仇",
+      "rootOpponentPolicy": "买",
+      "VisitSquareRoots": "乿",
+      "sameLatticeChild": "仗",
+      "workMilliseconds": "丂",
+      "LatticeSteering": "了",
+      "limitRevolution": "串",
+      "rootReviewValue": "仪",
+      "stepLatticeMove": "乀",
+      "latticeCommand": "亍",
+      "fourViewValue": "亜",
+      "initialVisits": "亙",
+      "sameViewValue": "云",
+      "steeringEpoch": "习",
+      "searchTimeUp": "亟",
+      "widenLattice": "乴",
+      "phaseBudget": "乾",
+      "shortlisted": "丧",
+      "contenders": "丅",
+      "rivalOrder": "丘",
+      "rootPolicy": "亻",
+      "incumbent": "丹",
+      "magnitude": "亖",
+      "refreshed": "亓",
+      "rivalMass": "中",
+      "deadline": "丸",
+      "expected": "份",
+      "features": "仹",
+      "forecast": "仱",
+      "visitCap": "亂",
+      "actions": "乧",
+      "command": "亿",
+      "present": "亼",
+      "replies": "乡",
+      "action": "丆",
+      "cached": "仠",
+      "logits": "仝",
+      "priors": "乩"
+    },
+    "weights_sha256": "d9761ad8eb73d612dc63d2cf5b5d469b1fb64d51ee6c1f39346f1bb9f7cf466e"
+  },
+  "ladder_format_replay_timing": {
+    "935221899": {
+      "turns": 24,
+      "first_ms": 925.623,
+      "max_regular_ms": 66.323,
+      "regular_over_75ms": 0
+    },
+    "935221989": {
+      "turns": 24,
+      "first_ms": 845.031,
+      "max_regular_ms": 66.142,
+      "regular_over_75ms": 0
+    }
+  },
+  "symmetry_value_and_priors_checked_on": [
+    935221899,
+    935222492,
+    935221989,
+    935221990
+  ],
+  "referee_sha256": "47c3f0c30463038d02ea75918a195ea00a7f7756fa593228a6c6adf734d8dfc3"
+}
