@@ -1,0 +1,140 @@
+{
+  "baseline_sha256": "b8bec45f272ac8dbc9a21446a65082e029b3a6ca8d971f50b5e6e650ef308e24",
+  "candidate_sha256": "6430d0a93fb75ac1425006f5076a9b53d237ab5a2dd59111841f5b5807611248",
+  "candidate_utf16": 111235,
+  "checked_batched_leaves": 428696,
+  "budgets": {
+    "8.5": {
+      "games": {
+        "934004483": {
+          "serial": [
+            156925,
+            155124
+          ],
+          "cross_branch": [
+            165535,
+            166490
+          ]
+        },
+        "934010833": {
+          "cross_branch": [
+            164203,
+            165414
+          ],
+          "serial": [
+            155821,
+            154445
+          ]
+        },
+        "934002697": {
+          "serial": [
+            155352,
+            155221
+          ],
+          "cross_branch": [
+            162085,
+            164707
+          ]
+        },
+        "934008382": {
+          "cross_branch": [
+            169464,
+            171954
+          ],
+          "serial": [
+            159375,
+            157926
+          ]
+        }
+      },
+      "paired_runs_faster": 8,
+      "median_paired_visit_ratio": 1.0622081971473691,
+      "serial": {
+        "ordinary_turns": 504,
+        "visits": 1250189,
+        "median_ms": 8.628,
+        "p95_ms": 8.707,
+        "max_ms": 8.822,
+        "batched_leaves": 0,
+        "scalar_fallback_leaves": 0,
+        "full_batch_fraction": null
+      },
+      "cross_branch": {
+        "ordinary_turns": 504,
+        "visits": 1329852,
+        "median_ms": 8.6335,
+        "p95_ms": 8.714,
+        "max_ms": 8.805,
+        "batched_leaves": 1295844,
+        "scalar_fallback_leaves": 8,
+        "full_batch_fraction": 0.9999938264554903
+      }
+    },
+    "38": {
+      "games": {
+        "934004483": {
+          "serial": [
+            687808,
+            670025
+          ],
+          "cross_branch": [
+            719815,
+            728412
+          ]
+        },
+        "934010833": {
+          "cross_branch": [
+            689970,
+            706673
+          ],
+          "serial": [
+            664014,
+            658425
+          ]
+        },
+        "934002697": {
+          "serial": [
+            671908,
+            651107
+          ],
+          "cross_branch": [
+            721120,
+            710212
+          ]
+        },
+        "934008382": {
+          "cross_branch": [
+            748557,
+            753408
+          ],
+          "serial": [
+            699554,
+            695195
+          ]
+        }
+      },
+      "paired_runs_faster": 8,
+      "median_paired_visit_ratio": 1.0732600340365983,
+      "serial": {
+        "ordinary_turns": 504,
+        "visits": 5398036,
+        "median_ms": 38.118,
+        "p95_ms": 38.191,
+        "max_ms": 38.349,
+        "batched_leaves": 0,
+        "scalar_fallback_leaves": 0,
+        "full_batch_fraction": null
+      },
+      "cross_branch": {
+        "ordinary_turns": 504,
+        "visits": 5778167,
+        "median_ms": 38.118,
+        "p95_ms": 38.196,
+        "max_ms": 38.311,
+        "batched_leaves": 5754732,
+        "scalar_fallback_leaves": 11,
+        "full_batch_fraction": 0.9999980885332325
+      }
+    }
+  }
+}

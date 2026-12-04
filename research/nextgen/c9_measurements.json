@@ -1,0 +1,373 @@
+{
+  "baseline_sha256": "b8bec45f272ac8dbc9a21446a65082e029b3a6ca8d971f50b5e6e650ef308e24",
+  "candidate_sha256": "99a7ebed7f9da0baef7e66fdf943ec34ea0dde986e69d12eb4ddb6cbb522e898",
+  "replay_index_sha256": "082604cdf1b18e4d4e440e4632e8fc99d2ab97fdd9d901131969e267a7c59aab",
+  "games": [
+    934002697,
+    934002699,
+    934003025,
+    934003026,
+    934003335,
+    934003337,
+    934004157,
+    934004158,
+    934004483,
+    934004484,
+    934005338,
+    934005339,
+    934006235,
+    934006236,
+    934006458,
+    934006459,
+    934008382,
+    934008383,
+    934008959,
+    934008960,
+    934010052,
+    934010053,
+    934010541,
+    934010542,
+    934010833,
+    934010834,
+    934011087,
+    934011088,
+    934012600,
+    934012601,
+    934013850,
+    934013851,
+    934014126,
+    934014127,
+    934014351,
+    934014352,
+    934015950,
+    934015951,
+    934017439,
+    934017440,
+    934018522,
+    934019386,
+    934019387,
+    934020442,
+    934020443,
+    934020725,
+    934020726,
+    934021363,
+    934021587,
+    934021589,
+    934023184,
+    934023185,
+    934023202,
+    934023203,
+    934023491,
+    934023492,
+    934024844,
+    934024845,
+    934025076,
+    934025077,
+    934026471,
+    934026472,
+    934027075,
+    934027076,
+    934027646,
+    934027649,
+    934028562,
+    934028563,
+    934028811,
+    934028812,
+    934030835,
+    934030837,
+    934031156,
+    934031157,
+    934032599,
+    934032600,
+    934032938,
+    934032939,
+    934032942,
+    934032944,
+    934033285,
+    934033287,
+    934034806,
+    934034807,
+    934036065,
+    934036066,
+    934036375,
+    934036377,
+    934038631,
+    934038633,
+    934038924,
+    934038925,
+    934041010,
+    934041013,
+    934042658,
+    934045022,
+    934045023,
+    934045916,
+    934045917,
+    934048060,
+    934048062,
+    934048208,
+    934048209,
+    934048443,
+    934048444
+  ],
+  "outcomes": {
+    "L": 54,
+    "W": 51
+  },
+  "game_count": 105,
+  "turns": 31455,
+  "budgets": {
+    "900": {
+      "eligible_turns": 922,
+      "searched_turns": 399,
+      "any_path": 213,
+      "all_three_before": 58,
+      "all_three_after": 58,
+      "coverage_improved": 1,
+      "changed_first_action": 0
+    },
+    "3600": {
+      "eligible_turns": 922,
+      "searched_turns": 399,
+      "any_path": 269,
+      "all_three_before": 170,
+      "all_three_after": 183,
+      "coverage_improved": 15,
+      "changed_first_action": 4
+    }
+  },
+  "changes": [
+    {
+      "game": 934004484,
+      "turn": 322,
+      "timer": 12,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 8,
+      "after": 8,
+      "emergency_override": false
+    },
+    {
+      "game": 934004484,
+      "turn": 323,
+      "timer": 11,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 8,
+      "after": 8,
+      "emergency_override": false
+    },
+    {
+      "game": 934004484,
+      "turn": 324,
+      "timer": 10,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 0,
+      "after": 0,
+      "emergency_override": false
+    },
+    {
+      "game": 934008382,
+      "turn": 469,
+      "timer": 16,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 16,
+      "after": 40,
+      "emergency_override": false,
+      "fixed_command_forks": {
+        "recorded": {
+          "horizon": 16,
+          "first_team_gate": null
+        },
+        "original_rescue": {
+          "horizon": 16,
+          "first_team_gate": null
+        },
+        "team_rescue": {
+          "horizon": 16,
+          "first_team_gate": null
+        }
+      }
+    },
+    {
+      "game": 934008382,
+      "turn": 470,
+      "timer": 15,
+      "steps": 3600,
+      "old": 1,
+      "new": 2,
+      "before": 40,
+      "after": 16,
+      "emergency_override": false,
+      "fixed_command_forks": {
+        "recorded": {
+          "horizon": 16,
+          "first_team_gate": null
+        },
+        "original_rescue": {
+          "horizon": 16,
+          "first_team_gate": null
+        },
+        "team_rescue": {
+          "horizon": 16,
+          "first_team_gate": null
+        }
+      }
+    },
+    {
+      "game": 934008382,
+      "turn": 471,
+      "timer": 14,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 16,
+      "after": 16,
+      "emergency_override": false
+    },
+    {
+      "game": 934008382,
+      "turn": 473,
+      "timer": 12,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 16,
+      "after": 19,
+      "emergency_override": false,
+      "fixed_command_forks": {
+        "recorded": {
+          "horizon": 13,
+          "first_team_gate": null
+        },
+        "original_rescue": {
+          "horizon": 13,
+          "first_team_gate": null
+        },
+        "team_rescue": {
+          "horizon": 13,
+          "first_team_gate": null
+        }
+      }
+    },
+    {
+      "game": 934010053,
+      "turn": 161,
+      "timer": 15,
+      "steps": 3600,
+      "old": 1,
+      "new": 2,
+      "before": 16,
+      "after": 16,
+      "emergency_override": false
+    },
+    {
+      "game": 934010834,
+      "turn": 182,
+      "timer": 11,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 11,
+      "after": 11,
+      "emergency_override": false
+    },
+    {
+      "game": 934017440,
+      "turn": 191,
+      "timer": 13,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 19,
+      "after": 19,
+      "emergency_override": false
+    },
+    {
+      "game": 934020725,
+      "turn": 180,
+      "timer": 14,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 0,
+      "after": 0,
+      "emergency_override": false
+    },
+    {
+      "game": 934020725,
+      "turn": 189,
+      "timer": 5,
+      "steps": 900,
+      "old": 1,
+      "new": 2,
+      "before": 8,
+      "after": 8,
+      "emergency_override": false
+    },
+    {
+      "game": 934023185,
+      "turn": 240,
+      "timer": 14,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 26,
+      "after": 2,
+      "emergency_override": false,
+      "fixed_command_forks": {
+        "recorded": {
+          "horizon": 15,
+          "first_team_gate": null
+        },
+        "original_rescue": {
+          "horizon": 15,
+          "first_team_gate": null
+        },
+        "team_rescue": {
+          "horizon": 15,
+          "first_team_gate": null
+        }
+      }
+    },
+    {
+      "game": 934023203,
+      "turn": 119,
+      "timer": 13,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 2,
+      "after": 2,
+      "emergency_override": false
+    },
+    {
+      "game": 934026471,
+      "turn": 345,
+      "timer": 16,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 1,
+      "after": 1,
+      "emergency_override": false
+    },
+    {
+      "game": 934048209,
+      "turn": 220,
+      "timer": 11,
+      "steps": 3600,
+      "old": 2,
+      "new": 3,
+      "before": 10,
+      "after": 10,
+      "emergency_override": false
+    }
+  ],
+  "condition": "Recorded observations and commands; rescue only. Previous tree value defaults to zero."
+}

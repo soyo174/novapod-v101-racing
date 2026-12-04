@@ -1,0 +1,89 @@
+{
+  "baseline_sha256": "b8bec45f272ac8dbc9a21446a65082e029b3a6ca8d971f50b5e6e650ef308e24",
+  "excluded": "opening turns, terminal children and previously cached children",
+  "counting": "New nonterminal children grouped by same parent per decision; perfect hindsight grouping.",
+  "budgets": {
+    "8.5": {
+      "games": {
+        "934004483": {
+          "turns": 63,
+          "parents": 51432,
+          "leaves": 148445,
+          "batches": 65301,
+          "single_child_parents": 23738
+        },
+        "934010833": {
+          "turns": 63,
+          "parents": 49181,
+          "leaves": 147213,
+          "batches": 63731,
+          "single_child_parents": 22673
+        },
+        "934002697": {
+          "turns": 63,
+          "parents": 50715,
+          "leaves": 154489,
+          "batches": 66050,
+          "single_child_parents": 22987
+        },
+        "934008382": {
+          "turns": 63,
+          "parents": 54222,
+          "leaves": 161545,
+          "batches": 70108,
+          "single_child_parents": 24964
+        }
+      },
+      "totals": {
+        "turns": 252,
+        "parents": 205550,
+        "leaves": 611692,
+        "batches": 265190,
+        "single_child_parents": 94362,
+        "occupied_fraction": 0.576654474150609,
+        "useful_children_per_batch": 2.306617896602436
+      }
+    },
+    "38": {
+      "games": {
+        "934004483": {
+          "turns": 63,
+          "parents": 244042,
+          "leaves": 677763,
+          "batches": 301352,
+          "single_child_parents": 108851
+        },
+        "934010833": {
+          "turns": 63,
+          "parents": 230568,
+          "leaves": 645252,
+          "batches": 284277,
+          "single_child_parents": 100580
+        },
+        "934002697": {
+          "turns": 63,
+          "parents": 236820,
+          "leaves": 668024,
+          "batches": 292216,
+          "single_child_parents": 100815
+        },
+        "934008382": {
+          "turns": 63,
+          "parents": 238606,
+          "leaves": 685942,
+          "batches": 301002,
+          "single_child_parents": 107457
+        }
+      },
+      "totals": {
+        "turns": 252,
+        "parents": 950036,
+        "leaves": 2676981,
+        "batches": 1178847,
+        "single_child_parents": 417703,
+        "occupied_fraction": 0.5677117132248715,
+        "useful_children_per_batch": 2.270846852899486
+      }
+    }
+  }
+}

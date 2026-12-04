@@ -1,0 +1,115 @@
+{
+  "baseline_sha256": "b8bec45f272ac8dbc9a21446a65082e029b3a6ca8d971f50b5e6e650ef308e24",
+  "candidate_sha256": "dcf4becef3e466a282274fddb9736b32fbdbcab5eab7beda9393189c2b91a66c",
+  "candidate_utf16": 105983,
+  "compiler": "15.2.0",
+  "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "flags": [
+    "-std=c++17",
+    "-O3",
+    "-static",
+    "-s",
+    "-finput-charset=UTF-8",
+    "-fexec-charset=UTF-8"
+  ],
+  "timing_unit": "nanoseconds per four inputs",
+  "timed_batches_per_block": 16,
+  "alternating_blocks_per_position": 4,
+  "fixed_clock_step_us": 25,
+  "budget_ms": [
+    130,
+    8.5
+  ],
+  "timings": {
+    "value": {
+      "paired_blocks": 1024,
+      "serial_median_ns": 7875.0,
+      "batch_median_ns": 6562.5,
+      "median_paired_speedup": 1.2
+    },
+    "policy_and_value": {
+      "paired_blocks": 1024,
+      "serial_median_ns": 8562.5,
+      "batch_median_ns": 7250.0,
+      "median_paired_speedup": 1.181
+    }
+  },
+  "games": {
+    "934004483": {
+      "turns": 64,
+      "matched_commands": 128,
+      "timing": {
+        "0": {
+          "paired_blocks": 256,
+          "serial_median_ns": 7875.0,
+          "batch_median_ns": 6562.5,
+          "median_paired_speedup": 1.2
+        },
+        "1": {
+          "paired_blocks": 256,
+          "serial_median_ns": 8562.5,
+          "batch_median_ns": 7250.0,
+          "median_paired_speedup": 1.181
+        }
+      },
+      "archive_sha256": "c4d0292db8c80692606c2fddcd35394be9c9be80508fda5d82f051efd0f84de3"
+    },
+    "934010833": {
+      "turns": 64,
+      "matched_commands": 128,
+      "timing": {
+        "0": {
+          "paired_blocks": 256,
+          "serial_median_ns": 7875.0,
+          "batch_median_ns": 6562.5,
+          "median_paired_speedup": 1.1981
+        },
+        "1": {
+          "paired_blocks": 256,
+          "serial_median_ns": 8562.5,
+          "batch_median_ns": 7250.0,
+          "median_paired_speedup": 1.181
+        }
+      },
+      "archive_sha256": "6f0b2fd01fdb85ff0c1d228a1962950211a32edd8981209d72b726f7ce83a2bf"
+    },
+    "934002697": {
+      "turns": 64,
+      "matched_commands": 128,
+      "timing": {
+        "0": {
+          "paired_blocks": 256,
+          "serial_median_ns": 7875.0,
+          "batch_median_ns": 6562.5,
+          "median_paired_speedup": 1.2
+        },
+        "1": {
+          "paired_blocks": 256,
+          "serial_median_ns": 8562.5,
+          "batch_median_ns": 7250.0,
+          "median_paired_speedup": 1.181
+        }
+      },
+      "archive_sha256": "c1259d3ee85a59391bf9b0e0f086da42e7b679dc2eaf646252b7bb305b3a0c4c"
+    },
+    "934008382": {
+      "turns": 64,
+      "matched_commands": 128,
+      "timing": {
+        "0": {
+          "paired_blocks": 256,
+          "serial_median_ns": 7875.0,
+          "batch_median_ns": 6562.5,
+          "median_paired_speedup": 1.2
+        },
+        "1": {
+          "paired_blocks": 256,
+          "serial_median_ns": 8562.5,
+          "batch_median_ns": 7250.0,
+          "median_paired_speedup": 1.181
+        }
+      },
+      "archive_sha256": "8081d4a8a2f1845095320e0b727882e20e0fb4221706dee13eacf1e14f317e6d"
+    }
+  }
+}
