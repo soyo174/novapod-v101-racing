@@ -12,7 +12,7 @@ from reactive_gate_forks import start, send, read
 
 WINDOW=24
 
-def window(referee, exe, env, log, anchor):
+def window(referee, exe, env, log, anchor, *, length=WINDOW, count_all_pods=False):
     seat=next(a["index"] for a in log["agents"] if a.get("me"))
     tape=[[f["stdout"].splitlines()[:2] for f in log["frames"] if f.get("agent")==s and "stdout" in f] for s in range(2)]
     coords=next(k[4:].split() for k in log["game_options"].splitlines() if k.startswith("map="))
@@ -24,14 +24,15 @@ def window(referee, exe, env, log, anchor):
             setup=[read(ref),read(ref)]
             setup.extend(read(ref) for _ in range(int(setup[1])))
             if s==seat:send(bot,"\n".join(setup)+"\n")
-        previous=None;passed=[0]*4;initial=None;first=[WINDOW+1]*2
+        previous=None;passed=[0]*4;initial=None;first=[length+1]*2
+        aggregate=sum if count_all_pods else max
         def observe(delta):
-            now=[max(passed[0:2]),max(passed[2:4])]
+            now=[aggregate(passed[0:2]),aggregate(passed[2:4])]
             for s in range(2):
                 if now[s]>initial[s]:first[s]=min(first[s],delta)
             return dict(own=first[seat],opponent=first[1-seat],own_gates=now[seat]-initial[seat],
                         opponent_gates=now[1-seat]-initial[1-seat])
-        for turn in range(anchor+WINDOW+1):
+        for turn in range(anchor+length+1):
             for s in range(2):
                 header=read(ref)
                 if header.startswith("###End"):
@@ -46,10 +47,10 @@ def window(referee, exe, env, log, anchor):
                     if previous is not None:
                         passed=[n+(a!=b) for n,a,b in zip(passed,previous,nxt)]
                     previous=nxt
-                    if turn==anchor:initial=[max(passed[:2]),max(passed[2:])]
+                    if turn==anchor:initial=[aggregate(passed[:2]),aggregate(passed[2:])]
                     if turn>anchor:
                         result=observe(turn-anchor)
-                        if turn==anchor+WINDOW:return result
+                        if turn==anchor+length:return result
                 recorded=[" ".join(row.split()[:3]) for row in tape[s][turn]]
                 moves=recorded
                 if s==seat:

@@ -1,0 +1,74 @@
+{
+  "trials": 12000,
+  "horizon": 43,
+  "fixed_work_sha256": {
+    "v110": "2293e135a7e23982598a87f09c50501036bb593bfe75f3623d12dd1d3c90f021",
+    "rescue": "7fcfcdf70e40a6d96885a513118c71a7b3a4963193582394d86507598e267791"
+  },
+  "rows": [
+    {
+      "game": 935221989,
+      "anchor": 223,
+      "v110": {
+        "own": 15,
+        "opponent": 44,
+        "own_gates": 4,
+        "opponent_gates": 0
+      },
+      "rescue": {
+        "own": 15,
+        "opponent": 44,
+        "own_gates": 4,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 935222492,
+      "anchor": 77,
+      "v110": {
+        "own": 21,
+        "opponent": 10,
+        "own_gates": 4,
+        "opponent_gates": 1
+      },
+      "rescue": {
+        "own": 23,
+        "opponent": 10,
+        "own_gates": 4,
+        "opponent_gates": 1
+      }
+    },
+    {
+      "game": 935222587,
+      "anchor": 218,
+      "v110": {
+        "own": 28,
+        "opponent": 44,
+        "own_gates": 2,
+        "opponent_gates": 0
+      },
+      "rescue": {
+        "own": 34,
+        "opponent": 44,
+        "own_gates": 1,
+        "opponent_gates": 0
+      }
+    },
+    {
+      "game": 935222922,
+      "anchor": 135,
+      "v110": {
+        "own": 40,
+        "opponent": 44,
+        "own_gates": 1,
+        "opponent_gates": 0
+      },
+      "rescue": {
+        "own": 37,
+        "opponent": 44,
+        "own_gates": 2,
+        "opponent_gates": 0
+      }
+    }
+  ]
+}
