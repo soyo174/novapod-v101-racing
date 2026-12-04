@@ -1,0 +1,39 @@
+{
+  "total_games": 10029,
+  "frozen_games": 6000,
+  "dataset_sha256": "6d7e40eb9167961bb850d891abb4aa11611087952e719b7b43caa6ca72cd7578",
+  "assets": [
+    {
+      "file": "route1-games-01-of-04.zip",
+      "games": 2507,
+      "bytes": 770676169,
+      "sha256": "bbf1e863fabb322f786a2c1c4df5bf7e9f8b1ca101d090591441ef08227e1aed",
+      "first": "00000-valid.npz",
+      "last": "02506-train.npz"
+    },
+    {
+      "file": "route1-games-02-of-04.zip",
+      "games": 2507,
+      "bytes": 772590536,
+      "sha256": "64fd97ff9314e53dbb8f104922548215025303d3a07929c0051c039babb48e5d",
+      "first": "02507-train.npz",
+      "last": "05013-train.npz"
+    },
+    {
+      "file": "route1-games-03-of-04.zip",
+      "games": 2507,
+      "bytes": 772300395,
+      "sha256": "ddea807f84c68af274971507738b960b579c5b5b600b5d0d0ab7dd0e8a66e4cb",
+      "first": "05014-train.npz",
+      "last": "11091-train.npz"
+    },
+    {
+      "file": "route1-games-04-of-04.zip",
+      "games": 2508,
+      "bytes": 779188588,
+      "sha256": "b5432d7ee8ff1ea1ca63dbf5a44668afb405f865b33d3a5a0ea96c73790abd83",
+      "first": "11092-train.npz",
+      "last": "13599-train.npz"
+    }
+  ]
+}

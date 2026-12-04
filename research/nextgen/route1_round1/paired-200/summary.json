@@ -1,0 +1,42 @@
+[
+  {
+    "candidate": "route1-v110",
+    "opponent": "original-v110",
+    "wins": 31,
+    "draws": 0,
+    "losses": 19,
+    "win_rate": 0.62,
+    "runtime_timeouts": 0,
+    "checkpoint_timeout_losses": 4
+  },
+  {
+    "candidate": "route1-v110",
+    "opponent": "sb-v65",
+    "wins": 31,
+    "draws": 0,
+    "losses": 19,
+    "win_rate": 0.62,
+    "runtime_timeouts": 0,
+    "checkpoint_timeout_losses": 2
+  },
+  {
+    "candidate": "route1-v65",
+    "opponent": "original-v110",
+    "wins": 31,
+    "draws": 0,
+    "losses": 19,
+    "win_rate": 0.62,
+    "runtime_timeouts": 0,
+    "checkpoint_timeout_losses": 5
+  },
+  {
+    "candidate": "route1-v65",
+    "opponent": "sb-v65",
+    "wins": 29,
+    "draws": 0,
+    "losses": 21,
+    "win_rate": 0.58,
+    "runtime_timeouts": 0,
+    "checkpoint_timeout_losses": 6
+  }
+]
