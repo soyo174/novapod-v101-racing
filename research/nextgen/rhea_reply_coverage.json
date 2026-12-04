@@ -1,0 +1,50 @@
+{
+  "tolerance": "both pods within 2 degrees of clipped turn and 10 requested thrust; special commands exact",
+  "games": {
+    "934048443": {
+      "turns": 63,
+      "first_match": 18,
+      "either_match": 36
+    },
+    "934048444": {
+      "turns": 63,
+      "first_match": 26,
+      "either_match": 28
+    },
+    "934045022": {
+      "turns": 63,
+      "first_match": 17,
+      "either_match": 36
+    },
+    "934045023": {
+      "turns": 63,
+      "first_match": 18,
+      "either_match": 34
+    },
+    "934048060": {
+      "turns": 63,
+      "first_match": 20,
+      "either_match": 27
+    },
+    "934048062": {
+      "turns": 63,
+      "first_match": 24,
+      "either_match": 32
+    },
+    "934048208": {
+      "turns": 63,
+      "first_match": 9,
+      "either_match": 19
+    },
+    "934048209": {
+      "turns": 63,
+      "first_match": 8,
+      "either_match": 17
+    }
+  },
+  "totals": {
+    "turns": 504,
+    "first_match": 140,
+    "either_match": 229
+  }
+}

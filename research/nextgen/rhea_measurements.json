@@ -1,0 +1,169 @@
+{
+  "source_sha256": "0ac15d72c82be8813801d017285841d987001d3ae3f224e87eb3ab76a083d08f",
+  "utf16": 92464,
+  "baseline_sha256": "b8bec45f272ac8dbc9a21446a65082e029b3a6ca8d971f50b5e6e650ef308e24",
+  "budgets": {
+    "8.5": {
+      "games": {
+        "934048443": {
+          "changed": 63,
+          "candidate_better": 12,
+          "serial_better": 14,
+          "equal": 37,
+          "earlier_own_gate": 6,
+          "later_own_gate": 13
+        },
+        "934048444": {
+          "changed": 63,
+          "candidate_better": 14,
+          "serial_better": 17,
+          "equal": 32,
+          "earlier_own_gate": 9,
+          "later_own_gate": 17
+        },
+        "934045022": {
+          "changed": 63,
+          "candidate_better": 10,
+          "serial_better": 10,
+          "equal": 43,
+          "earlier_own_gate": 5,
+          "later_own_gate": 8
+        },
+        "934045023": {
+          "changed": 63,
+          "candidate_better": 5,
+          "serial_better": 7,
+          "equal": 51,
+          "earlier_own_gate": 2,
+          "later_own_gate": 4
+        },
+        "934048060": {
+          "changed": 63,
+          "candidate_better": 9,
+          "serial_better": 5,
+          "equal": 49,
+          "earlier_own_gate": 5,
+          "later_own_gate": 6
+        },
+        "934048062": {
+          "changed": 63,
+          "candidate_better": 14,
+          "serial_better": 15,
+          "equal": 34,
+          "earlier_own_gate": 6,
+          "later_own_gate": 6
+        },
+        "934048208": {
+          "changed": 63,
+          "candidate_better": 11,
+          "serial_better": 19,
+          "equal": 33,
+          "earlier_own_gate": 5,
+          "later_own_gate": 6
+        },
+        "934048209": {
+          "changed": 63,
+          "candidate_better": 13,
+          "serial_better": 23,
+          "equal": 27,
+          "earlier_own_gate": 11,
+          "later_own_gate": 21
+        }
+      },
+      "turns": 504,
+      "median_trials": 224.0,
+      "max_ms": 8.309,
+      "p95_ms": 8.289,
+      "serial_p95_ms": 8.748,
+      "totals": {
+        "changed": 504,
+        "candidate_better": 88,
+        "serial_better": 110,
+        "equal": 306,
+        "earlier_own_gate": 49,
+        "later_own_gate": 81
+      }
+    },
+    "38": {
+      "games": {
+        "934048443": {
+          "changed": 63,
+          "candidate_better": 17,
+          "serial_better": 15,
+          "equal": 31,
+          "earlier_own_gate": 5,
+          "later_own_gate": 14
+        },
+        "934048444": {
+          "changed": 63,
+          "candidate_better": 17,
+          "serial_better": 19,
+          "equal": 27,
+          "earlier_own_gate": 12,
+          "later_own_gate": 18
+        },
+        "934045022": {
+          "changed": 63,
+          "candidate_better": 10,
+          "serial_better": 21,
+          "equal": 32,
+          "earlier_own_gate": 5,
+          "later_own_gate": 21
+        },
+        "934045023": {
+          "changed": 63,
+          "candidate_better": 6,
+          "serial_better": 7,
+          "equal": 50,
+          "earlier_own_gate": 3,
+          "later_own_gate": 5
+        },
+        "934048060": {
+          "changed": 63,
+          "candidate_better": 7,
+          "serial_better": 8,
+          "equal": 48,
+          "earlier_own_gate": 5,
+          "later_own_gate": 8
+        },
+        "934048062": {
+          "changed": 63,
+          "candidate_better": 15,
+          "serial_better": 16,
+          "equal": 32,
+          "earlier_own_gate": 5,
+          "later_own_gate": 9
+        },
+        "934048208": {
+          "changed": 63,
+          "candidate_better": 10,
+          "serial_better": 22,
+          "equal": 31,
+          "earlier_own_gate": 6,
+          "later_own_gate": 10
+        },
+        "934048209": {
+          "changed": 63,
+          "candidate_better": 24,
+          "serial_better": 22,
+          "equal": 17,
+          "earlier_own_gate": 14,
+          "later_own_gate": 24
+        }
+      },
+      "turns": 504,
+      "median_trials": 1047.0,
+      "max_ms": 37.804,
+      "p95_ms": 37.793,
+      "serial_p95_ms": 38.217,
+      "totals": {
+        "changed": 504,
+        "candidate_better": 106,
+        "serial_better": 130,
+        "equal": 268,
+        "earlier_own_gate": 55,
+        "later_own_gate": 109
+      }
+    }
+  }
+}
