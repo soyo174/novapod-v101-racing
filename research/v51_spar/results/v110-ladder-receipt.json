@@ -1,0 +1,21 @@
+{
+  "submission_id": 41908921,
+  "previous_verified_submission": 41908908,
+  "version": "V110",
+  "puzzle": "mad-pod-racing",
+  "language": "C++",
+  "submitted_at": "2026-12-04T03:58:43.850Z",
+  "source": "versions/novapod_v110_lattice.cpp",
+  "raw_source": "experiments/novapod_v110_combined_raw.cpp",
+  "source_utf16": 99988,
+  "source_sha256": "14c46e29e58c5e44cdab42c00eb113a343ae231cedcf3d038e47d696cf746e04",
+  "server_source_sha256": "14c46e29e58c5e44cdab42c00eb113a343ae231cedcf3d038e47d696cf746e04",
+  "current": true,
+  "progress_observed_at": "2026-12-04T03:58:47.738466+00:00",
+  "progress": {
+    "submission_id": 41908921,
+    "in_progress": true,
+    "percentage": 0,
+    "league": "Legend"
+  }
+}
