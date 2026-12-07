@@ -59,5 +59,16 @@
     "description": "Recompute shield mixture on reused root edges and isolate QRE probes",
     "status": "SUBMITTED, server source verified, local compile and smoke passed",
     "receipt": "research/novazero_v114/results/v114_1_fix_ladder_receipt.json"
+  },
+  {
+    "file": "versions/novapod_v114_mpc_quantized_800_60.cpp",
+    "utf16_code_units": 99977,
+    "bytes": 241620,
+    "sha256": "bf55a6d29e1eaf681deb1d540e6268a80a3c8b9302559549de589d8c2d884658",
+    "cg_submission_id": 41937187,
+    "version": "V114.1-MPC-quantized",
+    "description": "V114.1 search with a four-step MPC root proposal and re-encoded quantized weights; 800ms/60ms",
+    "status": "SUBMITTED, server source verified, local compile and smoke passed, first-turn program timeouts observed on CodinGame",
+    "receipt": "research/novazero_v114/results/v114_mpc_quantized_800_60_ladder_receipt.json"
   }
 ]

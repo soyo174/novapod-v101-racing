@@ -1,7 +1,7 @@
 import os
 import re, subprocess, sys, time
 from pathlib import Path
-from collections import Counter
+from collections import Counter, defaultdict
 
 NZ = Path(os.environ.get("NOVAZERO_WORK", Path(__file__).resolve().parents[1]))
 ZIG = Path(os.environ.get("ZIG_EXE", "zig"))
@@ -342,36 +342,40 @@ def minify_cpp(src_path: Path, out_path: Path, max_macros: int = 900, prod_mode:
         n = len(toks)
         fmask = compute_fmacro_mask(toks, fmacro_names)
 
-        # Count safe n-grams k=1..9 (NEVER alias TRUE_FMACRO_PREFIX tokens!)
-        cand_counts = Counter()
+        # Index the actual matches once so candidate scoring need not scan the body again.
+        matches = defaultdict(list)
+        masked = [0]
+        for value in fmask:
+            masked.append(masked[-1] + value)
+        sentinel = toks.index(W_SENTINEL)
         for i in range(n):
             t0_ = toks[i]
             if t0_ != W_SENTINEL and t0_ not in fmacro_names and not t0_.startswith(TRUE_FMACRO_PREFIX):
                 L0_ = utf16_len(t0_)
                 if L0_ >= 3 or (L0_ == 2 and is_word(t0_)):
-                    cand_counts[(t0_,)] += 1
+                    matches[(t0_,)].append(i)
 
         # Multi-token patterns (outside fmacro_mask, PLUS complete LOOP_SYM(v,ub) calls!)
         for k in range(2, 10):
             for i in range(n - k + 1):
-                bad = False
-                for j in range(i, i + k):
-                    if toks[j] == W_SENTINEL:
-                        bad = True; break
-                    if fmask[j]:
-                        if not (toks[i] == LOOP_SYM and j >= i and toks[i+k-1] == ')' and not any(fmask[i-1:i] if i>0 else []) and not any(fmask[i+k:i+k+1] if i+k<n else [])):
-                            bad = True; break
-                if bad:
+                end = i + k
+                if i <= sentinel < end:
+                    continue
+                if masked[i] != masked[end] and not (
+                    toks[i] == LOOP_SYM and toks[end - 1] == ')' and
+                    (i == 0 or not fmask[i - 1]) and (end == n or not fmask[end])
+                ):
                     continue
                 pat = tuple(toks[i:i+k])
-                cand_counts[pat] += 1
+                matches[pat].append(i)
 
         best_gain = 0
         best_pat = None
         best_rep_str = None
 
         top_cands = []
-        for pat, approx_cnt in cand_counts.items():
+        for pat, positions in matches.items():
+            approx_cnt = len(positions)
             if approx_cnt < 2:
                 continue
             if len(pat) > 1 and not pat_has_balanced_parens_around_comma(pat):
@@ -401,18 +405,17 @@ def minify_cpp(src_path: Path, out_path: Path, max_macros: int = 900, prod_mode:
             if ub <= best_gain:
                 break
             k = len(pat)
-            i = 0; cnt = 0; extra_sp = 0
-            while i <= n - k:
-                if span_ok(i, k) and tuple(toks[i:i+k]) == pat:
-                    old_l = 1 if (i > 0 and need_space(toks[i-1], toks[i])) else 0
-                    old_r = 1 if (i + k < n and need_space(toks[i+k-1], toks[i+k])) else 0
-                    new_l = 1 if (i > 0 and need_space(toks[i-1], 'X')) else 0
-                    new_r = 1 if (i + k < n and need_space('X', toks[i+k])) else 0
-                    extra_sp += (new_l - old_l) + (new_r - old_r)
-                    cnt += 1
-                    i += k
-                else:
-                    i += 1
+            end = 0; cnt = 0; extra_sp = 0
+            for i in matches[pat]:
+                if i < end:
+                    continue
+                old_l = 1 if (i > 0 and need_space(toks[i-1], toks[i])) else 0
+                old_r = 1 if (i + k < n and need_space(toks[i+k-1], toks[i+k])) else 0
+                new_l = 1 if (i > 0 and need_space(toks[i-1], 'X')) else 0
+                new_r = 1 if (i + k < n and need_space('X', toks[i+k])) else 0
+                extra_sp += (new_l - old_l) + (new_r - old_r)
+                cnt += 1
+                end = i + k
             if cnt < 2:
                 continue
             gain = cnt * (L - 1) - extra_sp - (11 + L)
@@ -440,7 +443,7 @@ def minify_cpp(src_path: Path, out_path: Path, max_macros: int = 900, prod_mode:
         toks = new_toks
         if (step + 1) % 100 == 0:
             code_u16 = sum(utf16_len(f"#define {m} {v}\n") for m, v in macros) + utf16_len(join_tokens(toks))
-            print(f"  step {step+1}: tokens={len(toks)}, code_only={code_u16:,} UTF-16 (last gain={best_gain}, {best_rep_str!r})", flush=True)
+            print(f"  step {step+1}: tokens={len(toks)}, code_only={code_u16:,} UTF-16 (last gain={best_gain}, {ascii(best_rep_str)})", flush=True)
 
     hdr_str = "\n".join(headers) + "\n"
     def_str = "".join(f"#define {m} {v}\n" for m, v in macros)

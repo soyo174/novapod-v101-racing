@@ -152,3 +152,33 @@ python local/series.py blind_report.json v114_raw.exe <opponent.exe> `
 ```powershell
 python research/novazero_v114/scripts/pack_v114_1_fix.py --out v114_1_fix_repacked.cpp
 ```
+
+## 6. V114.1 量化 MPC 版
+
+CodinGame 41937184、41937187 保存的源码都与本节归档的提交文件一致。首回合预算为 800 ms，后续每回合 60 ms，总计 99,977 个 UTF-16 代码单元。两次天梯评测都观察到了首回合程序超时，回执记录了已核对的场次。 [提交源码](versions/novapod_v114_mpc_quantized_800_60.cpp) [提交回执](research/novazero_v114/results/v114_mpc_quantized_800_60_ladder_receipt.json)
+
+从仓库根目录使用 Python 3.12 重新打包。脚本从 V114.1 修正版归档读取量化权重，在 V114 可读源码上加入 MPC 根节点候选。生成文件的 SHA-256 应与回执一致。
+
+```powershell
+python research/novazero_v114/scripts/pack_mpc_quantized.py v114_mpc_quantized_800_60.cpp
+Get-FileHash v114_mpc_quantized_800_60.cpp -Algorithm SHA256
+```
+
+使用支持 AVX2、FMA 和 BMI2 的 x86-64 机器编译，并用固定开局检查是否输出两条赛车指令。
+
+```bash
+g++ -std=gnu++17 -O2 -static -mavx2 -mfma -mbmi2 -finput-charset=UTF-8 \
+  versions/novapod_v114_mpc_quantized_800_60.cpp -o v114_mpc
+./v114_mpc <<'EOF'
+3
+4
+3000 3000
+13000 3000
+13000 7000
+3000 7000
+3000 3000 0 0 -1 1
+3000 3800 0 0 -1 1
+3000 2200 0 0 -1 1
+3000 4600 0 0 -1 1
+EOF
+```
