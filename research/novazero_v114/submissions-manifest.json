@@ -70,5 +70,15 @@
     "description": "V114.1 search with a four-step MPC root proposal and re-encoded quantized weights; 800ms/60ms",
     "status": "SUBMITTED, server source verified, local compile and smoke passed, first-turn program timeouts observed on CodinGame",
     "receipt": "research/novazero_v114/results/v114_mpc_quantized_800_60_ladder_receipt.json"
+  },
+  {
+    "file": "versions/novapod_v114_mpc_full_context_stream_pruned.cpp",
+    "utf16_code_units": 102733,
+    "bytes": 249172,
+    "sha256": "8da9d92a68a2e36cc6049c0489577c4c58aa27c522cb5e8949eab96e8a033a48",
+    "cg_submission_id": null,
+    "version": "V114.1-MPC-full-context-stream",
+    "description": "Four-step MPC root proposals with the full Gen-6 weights packed losslessly and unused macros removed",
+    "status": "LOCAL EXPERIMENT, local C++17 compile and opening smoke passed, 2,733 UTF-16 code units above the CodinGame limit"
   }
 ]

@@ -182,3 +182,7 @@ g++ -std=gnu++17 -O2 -static -mavx2 -mfma -mbmi2 -finput-charset=UTF-8 \
 3000 4600 0 0 -1 1
 EOF
 ```
+
+## 7. V114.1 完整权重 MPC 压缩版
+
+这一版保留完整 Gen-6 权重并做无损压缩。整包为 102,733 个 UTF-16 代码单元，比 CodinGame 的 100,000 上限多 2,733。使用上一节的编译参数和固定开局重新验证，程序正常输出两条赛车指令。 [打包源码](versions/novapod_v114_mpc_full_context_stream_pruned.cpp) [文件校验值](research/novazero_v114/submissions-manifest.json)
