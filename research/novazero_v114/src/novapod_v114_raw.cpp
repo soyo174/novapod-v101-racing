@@ -37,16 +37,54 @@ Y om[2][8]={};for(I k=0;k<2;k++)for(I q=0;q<7;q++)om[k][q]=m[1][k][V5_KEEP7[q]];
 X.k[1]=bk<7>(d,w,ol?ol:l+49,om,f,cn(X,1));
 }  F ev(N&X,I  d) {  const  G&g =X.g  ; if(   g.К){X.tm=1;
  X.v   =0;   X. k  [0]   = X. k[ 1]     =0;    return  0 ;}X.tm  =0;    alignas (64)F f[OD ] ;F  l[113] ;I  o[ 4]   ;F  ol[49] ={}   ; if(  !d  ){ if(  !*F49)   for ( int   r  =0;  r< (7) ;r  ++)      for ( int   s  =0;  s< (7);s  ++)  F49[7*r+ s] =7* V5_FLIP7 [ r] + V5_FLIP7 [ s] ; memset (l,0, sizeof  l) ;F  s=0,v  =0;    for ( int   u  =0;  u<(2);u  ++) {xf(g,u,f,u?0:o);  for ( int   m  =0;  m<(2);m  ++) { if(   m)  v5_mirror_obs(f) ;F  t[113] ;NET. forward (f ,t,&v);s+=u?-v:v  ;F *q=u?ol:l;  for ( int   a  =0;  a<(49);a  ++)  q[a]+=t[m?F49[a]:a] ;}}   X.v =s*.25f;   for ( int   i  =0;  i< (49) ;i  ++)   l  [i] *=.5f,ol  [i] *=.5f; memcpy (RL,l,49* sizeof (F) );}   else { if(  d& 1) {xf(g,1,f,o) ;NET. forward (f ,0,& X.v ); X.v =- X.v ;swp(o  [0] , o[ 2]  );swp(o[ 1] ,o[ 3] ); X. k  [0]   = X. k[ 1]     =0; } else {xf(g,0,f,o) ;NET. forward (f ,l,& X.v   );} }dv(g,X.v);
-if(!d&&H2>=0){F s2=0,v2=0;for(I u=0;u<2;u++){xf(HF[H2].g,u,f);NET.forward(f,0,&v2);s2+=u?-v2:v2;}v2=s2*.5f;dv(HF[H2].g,v2);X.v=(1.f-W2)*X.v+W2*v2;}   for ( int   k  =0;  k< (4) ;k  ++)    X.o[ k] =o[ k]   ; if(  !(d& 1) )bp(X,d,l,d?0:ol) ; return    X.v   ;}   __attribute__ ((always_inline))  inline   I А(const N&X,I a,I b,I d){I i=UN++;N&Z=PL[i];Z.tm=stp(X.g,Z.g,X.o,a,b);D r=0;Z.n=1;Z.Σ=-1;Z.cw=0;
-if(Z.tm)Z.v=0,Z.k[0]=Z.k[1]=0,r=Z.g.η==DRAW?0:Z.g.η?-1:1;else ev(Z,d);
-if(d==1&&H2>=0){
-  G g2;B t2=stp(HF[H2].g,g2,X.o,a,b);F w1=1.f-W2,r2=t2?(g2.η==DRAW?0.f:(g2.η?-1.f:1.f)):0.f;
-  if(Z.tm&&t2)r=w1*r+W2*r2;
-  else if(Z.tm){r=w1*r;Z.g=g2;Z.tm=0;Z.cw=(Y)mx(1,(I)(W2*255.f+.5f));ev(Z,d);}
-  else if(t2){r=W2*r2;Z.cw=(Y)mx(1,(I)(w1*255.f+.5f));}
-  else{alignas(64)F f2[OD];F v2=0.f;xf(g2,1,f2);NET.forward(f2,0,&v2);v2=-v2;dv(g2,v2);Z.v=w1*Z.v+W2*v2;}
+if(!d&&H2>=0){F s2=0,v2=0;for(I u=0;u<2;u++){xf(HF[H2].g,u,f);NET.forward(f,0,&v2);s2+=u?-v2:v2;}v2=s2*.5f;dv(HF[H2].g,v2);X.v=(1.f-W2)*X.v+W2*v2;}   for ( int   k  =0;  k< (4) ;k  ++)    X.o[ k] =o[ k]   ; if(  !(d& 1) )bp(X,d,l,d?0:ol) ; return    X.v   ;}
+inline void mixShieldReply(N& child,const N& parent,I a,I b){
+    G alternate;
+    const B terminal=stp(HF[H2].g,alternate,parent.o,a,b);
+    const F primaryWeight=1.f-W2;
+    const F alternateReward=terminal?(alternate.η==DRAW?0.f:(alternate.η?-1.f:1.f)):0.f;
+    if(child.tm&&terminal){
+        child.r=primaryWeight*child.r+W2*alternateReward;
+    }else if(child.tm){
+        child.r*=primaryWeight;
+        child.g=alternate;
+        child.tm=0;
+        child.cw=(Y)mx(1,(I)(W2*255.f+.5f));
+        ev(child,1);
+    }else if(terminal){
+        child.r=W2*alternateReward;
+        child.cw=(Y)mx(1,(I)(primaryWeight*255.f+.5f));
+    }else{
+        alignas(64) F features[OD];
+        F alternateValue=0.f;
+        xf(alternate,1,features);
+        NET.forward(features,0,&alternateValue);
+        alternateValue=-alternateValue;
+        dv(alternate,alternateValue);
+        child.v=primaryWeight*child.v+W2*alternateValue;
+    }
 }
-Z.r=r;return i;}   __attribute__ ((always_inline))  inline   F vs(F v  ){ return  .30f+.70f*( 1.f -v*v) ;}   __attribute__ ((always_inline))  inline   I pk(  const  N &X, I p ,F q){ const  A*c= cn(X ,p) ;I  n=X.k[p],b=0  ;F  f=(p?- X.v : X.v )-T.f*vs( X.v ),e=- 1e30f ;   for ( int   t  =0;  t< ( n) ;t  ++)   if(  F s= c[ t]  .N? c[ t]  .W/ c[ t]  .N+q* c[ t]  .P/(1+ c[ t]  .N):f+q* c[ t]  .P;s>e)e=s,b=t  ; return   b;}B it(){ I a [ 128 ],b[ 128 ],c[ 128 ],d=0,x=0  ;F  V; for (;;){N&X=PL[x] ; if(   d== 128 ||X.tm){V= X.v ; break   ;} if(  ! X. k  [0]   ){  alignas (64)F f[OD ] ;F  l[113],v0;xf(X.g,0,f) ;NET. forward (f ,l,&v0);dv(X.g,v0) ;F dv1=(d==1&&H2>=0)?0.f:.5f*(v0-X.v); X.v +=dv1  ; if(   X.n== 1) {F u=dv1;   for (I  t=d  -1 ;t>=0;t--) {u*=T.g;N&q=PL[a[ t] ];cn(q, 0) [b[ t] ].W+=u;cn(q, 1) [ c[ t]  ].W-=u  ;}}  bp(X,d,l   );}   if(  ! X. k  [0]   ||! X. k[ 1]   ){V= X.v ; break ;}F q=(d?T.y:T. x) *sqrtf(X. n) *vs( X.v ) ;I  i=pk(X,0,q),j=pk(X,1,q),k=(x? X. k  [0]   :KM)* X. k[ 1]     ; if(   X.Σ< 0) { if(  KU+k>KC)  return  0 ;X. Σ=KU;KU+=k; memset (KD +X.Σ, -1 ,k*4  );}  I s=X.Σ+i* X. k[ 1]   +j;a[d]=x;b[d]=i;c[d]=j;d++ ; if(   KD[ s] < 0) { if(  UN>=CN)  return  0 ;KD[ s] =А(X, cn(X , 0)   [i] .a, cn(X , 1) [ j] .a, d) ;V=PL[KD[ s] ].v; break   ;} if(   PL[KD[ s] ].tm){V  =0;   break ;}x=KD[ s] ;}   for (I  t=d  -1 ;t>=0;t--) {N&X=PL[a[ t] ];const N&C=PL[KD[X.Σ+b[t]*X.k[1]+c[t]]];V=C.r+T.g*swf(C)*V; auto &p= cn(X , 0) [b[ t] ],&q= cn(X , 1) [ c[ t]  ];p.N++;p.W+=V;q.N++;q.W-=V;X.n++;} return  1;}B rw(I г,I v,B е,D d,B s= 0) {N&Ψ=*PL  ;I  n=Ψ. k  [0]  ,М=Ψ. k[ 1]    ;I  e=s?3:6,Ъ= mn(  e,KM- n)   ; if(   Ъ<= 0|| !n||!М||UN+ 128 >CN)  return  0   ; if(   Ψ.Σ< 0) {I k=KM*М  ; if(   KU+k>KC)  return  0 ;Ψ. Σ=KU;KU+=k; memset (KD +Ψ.Σ, -1 ,k*4  );}    const  G&g =Ψ.g;B S[ 4] ; v5_sh_leg_all (g,S);D O[  2] [25]   ;I  ς[  2] [25] ,X[  2] [25] ,E[  2] [25] ;B Ы[  2] [25]   ={} ;  for ( int   Λ  =0;  Λ<(2);Λ  ++) {I Σ=Ψ.o[Λ];   const  P &p = g.Β [Σ];Y M0[8];ζ(p,S[Σ],M0);   for ( int   ι  =0;  ι<(25);ι  ++)  {ς[ Λ][ι] =p2(g,Σ,Ψ. o[ 2]  ,!Λ,ι,O[ Λ][ι] );B ok=ι<8?M0[ι]:ς[ Λ][ι] ==TB?( p.Θ &&! p.Ν ):ς[ Λ][ι]   ==TS ?S[Σ]:1;Ы[ Λ][ι] =ok;E[ Λ][ι] =ι;   for ( int   t  =0;  t< (ι);t  ++)   if(  ok&&Ы[Λ][ t] &&ς[Λ][ t] ==ς[ Λ][ι] &&  fabs (Δ (O[Λ][ t] ,O[ Λ][ι] ))<.004){E[ Λ][ι] =E[Λ][ t] ; break   ;}}     for ( int   ι  =0;  ι<(25);ι  ++)  { if(  ι<8&&ι!=4){X[ Λ][ι] =ι<4?ι:ι  -1 ; continue ;} I r =1;D l=1e100;   for ( int   j  =0;  j< (7) ;j  ++)  { I b = V5_KEEP7 [ j]   ; if(  !Ы[Λ] [b] ) continue ;D Ь=  fabs (Δ (O[ Λ][ι] ,O[Λ] [b] )) ; if(   ς[ Λ][ι] !=ς[Λ] [b] )Ь+=(ς[ Λ][ι] < 0||  ς[Λ] [b] < 0) ?1e6:5.  ; if(   Ь<l)l=Ь,r=j;}X[ Λ][ι] =r  ;}}  B ж[25][25] ={}   ;I  Э[192],m  =0;   auto  L= [&] ( I a , I b   ){ if(   m>=192||!Ы  [0] [a]||!Ы[ 1]   [b] ) return ;a=E  [0] [a];b=E[ 1]   [b]   ; if(   ж[a] [b] ) return ;ж[a] [b] =1;Э[m  ++]= (a<<5)|b;} ;   for ( int   i  =0;  i< ( n)   ;i  ++)   { I r ,y;χ( RC  [0]    [i] .a,r,y);ж[E  [0] [ r] ][E[ 1] [y]]=1;}
+__attribute__((always_inline)) inline void initEdge(N& child,const N& parent,I a,I b,I depth){
+    child.tm=stp(parent.g,child.g,parent.o,a,b);
+    child.n=1;
+    child.Σ=-1;
+    child.cw=0;
+    child.r=0.f;
+    if(child.tm){
+        child.k[0]=child.k[1]=0;
+        child.v=0.f;
+        child.r=child.g.η==DRAW?0.f:(child.g.η?-1.f:1.f);
+    }else{
+        ev(child,depth);
+    }
+    if(depth==1&&H2>=0)mixShieldReply(child,parent,a,b);
+}
+__attribute__((always_inline)) inline I А(const N& parent,I a,I b,I depth){
+    const I index=UN++;
+    initEdge(PL[index],parent,a,b,depth);
+    return index;
+}
+   __attribute__ ((always_inline))  inline   F vs(F v  ){ return  .30f+.70f*( 1.f -v*v) ;}   __attribute__ ((always_inline))  inline   I pk(  const  N &X, I p ,F q){ const  A*c= cn(X ,p) ;I  n=X.k[p],b=0  ;F  f=(p?- X.v : X.v )-T.f*vs( X.v ),e=- 1e30f ;   for ( int   t  =0;  t< ( n) ;t  ++)   if(  F s= c[ t]  .N? c[ t]  .W/ c[ t]  .N+q* c[ t]  .P/(1+ c[ t]  .N):f+q* c[ t]  .P;s>e)e=s,b=t  ; return   b;}B it(){ I a [ 128 ],b[ 128 ],c[ 128 ],d=0,x=0  ;F  V; for (;;){N&X=PL[x] ; if(   d== 128 ||X.tm){V= X.v ; break   ;} if(  ! X. k  [0]   ){  alignas (64)F f[OD ] ;F  l[113],v0;xf(X.g,0,f) ;NET. forward (f ,l,&v0);dv(X.g,v0) ;F dv1=(d==1&&H2>=0)?0.f:.5f*(v0-X.v); X.v +=dv1  ; if(   X.n== 1) {F u=dv1;   for (I  t=d  -1 ;t>=0;t--) {u*=T.g;N&q=PL[a[ t] ];cn(q, 0) [b[ t] ].W+=u;cn(q, 1) [ c[ t]  ].W-=u  ;}}  bp(X,d,l   );}   if(  ! X. k  [0]   ||! X. k[ 1]   ){V= X.v ; break ;}F q=(d?T.y:T. x) *sqrtf(X. n) *vs( X.v ) ;I  i=pk(X,0,q),j=pk(X,1,q),k=(x? X. k  [0]   :KM)* X. k[ 1]     ; if(   X.Σ< 0) { if(  KU+k>KC)  return  0 ;X. Σ=KU;KU+=k; memset (KD +X.Σ, -1 ,k*4  );}  I s=X.Σ+i* X. k[ 1]   +j;a[d]=x;b[d]=i;c[d]=j;d++ ; if(   KD[ s] < 0) { if(  UN>=CN)  return  0 ;KD[ s] =А(X, cn(X , 0)   [i] .a, cn(X , 1) [ j] .a, d) ;V=PL[KD[ s] ].v; break   ;} if(   PL[KD[ s] ].tm){V  =0;   break ;}x=KD[ s] ;}   for (I  t=d  -1 ;t>=0;t--) {N&X=PL[a[ t] ];const N&C=PL[KD[X.Σ+b[t]*X.k[1]+c[t]]];V=C.r+T.g*swf(C)*V; auto &p= cn(X , 0) [b[ t] ],&q= cn(X , 1) [ c[ t]  ];p.N++;p.W+=V;q.N++;q.W-=V;X.n++;} return  1;}B rw(I г,I v,B е,D d,B s= 0) {N&Ψ=*PL  ;I  n=Ψ. k  [0]  ,М=Ψ. k[ 1]    ;I  e=s?3:6,Ъ= mn(  e,KM- n)   ; if(   Ъ<= 0|| !n||!М||UN+ 128 >CN)  return  0   ; if(   Ψ.Σ< 0) {I k=KM*М  ; if(   KU+k>KC)  return  0 ;Ψ. Σ=KU;KU+=k; memset (KD +Ψ.Σ, -1 ,k*4  );}    const  G&g =Ψ.g;B S[ 4] ; v5_sh_leg_all (g,S);D O[  2] [25]   ;I  ς[  2] [25] ,X[  2] [25] ,E[  2] [25] ;B Ы[  2] [25]   ={} ;  for ( int   Λ  =0;  Λ<(2);Λ  ++) {I Σ=Ψ.o[Λ];   const  P &p = g.Β [Σ];Y M0[8];ζ(p,S[Σ],M0);   for ( int   ι  =0;  ι<(25);ι  ++)  {ς[ Λ][ι] =p2(g,Σ,Ψ. o[ 2]  ,!Λ,ι,O[ Λ][ι] );B ok=ι<8?M0[ι]:ς[ Λ][ι] ==TB?( p.Θ &&! p.Ν ):ς[ Λ][ι]   ==TS ?S[Σ]:1;Ы[ Λ][ι] =ok;E[ Λ][ι] =ι;   for ( int   t  =0;  t< (ι);t  ++)   if(  ok&&Ы[Λ][ t] &&ς[Λ][ t] ==ς[ Λ][ι] &&  fabs (Δ (O[Λ][ t] ,O[ Λ][ι] ))<.004){E[ Λ][ι] =E[Λ][ t] ; break   ;}}     for ( int   ι  =0;  ι<(25);ι  ++)  { if(  ι<8&&ι!=4){X[ Λ][ι] =ι<4?ι:ι  -1 ; continue ;} I r =1;D l=1e100;   for ( int   j  =0;  j< (7) ;j  ++)  { I b = V5_KEEP7 [ j]   ; if(  !Ы[Λ] [b] ) continue ;D Ь=  fabs (Δ (O[ Λ][ι] ,O[Λ] [b] )) ; if(   ς[ Λ][ι] !=ς[Λ] [b] )Ь+=(ς[ Λ][ι] < 0||  ς[Λ] [b] < 0) ?1e6:5.  ; if(   Ь<l)l=Ь,r=j;}X[ Λ][ι] =r  ;}}  B ж[25][25] ={}   ;I  Э[192],m  =0;   auto  L= [&] ( I a , I b   ){ if(   m>=192||!Ы  [0] [a]||!Ы[ 1]   [b] ) return ;a=E  [0] [a];b=E[ 1]   [b]   ; if(   ж[a] [b] ) return ;ж[a] [b] =1;Э[m  ++]= (a<<5)|b;} ;   for ( int   i  =0;  i< ( n)   ;i  ++)   { I r ,y;χ( RC  [0]    [i] .a,r,y);ж[E  [0] [ r] ][E[ 1] [y]]=1;}
   for ( int   a  =0;  a<(8);a  ++)    for ( int   b  =0;  b<(8);b  ++)  L( a,b ) ;I  B0[  2] = { -1 , -1 } ;   for ( int   i  =0;  i< ( n)   ;i  ++)   { if(  B0  [0] < 0||   RC  [0]    [i] .N> RC  [0]  [B0  [0] ].N)B0[ 1] =B0  [0] ,B0  [0] =i;  else   if(   B0[ 1] < 0||   RC  [0]    [i] .N> RC  [0]  [B0[ 1] ].N)B0[ 1] =i;}   for ( int   z  =0;  z< (2);z  ++)   if(  B0[z]>= 0) { I r ,y;χ( RC  [0]  [B0[z]].a,r,y);  for (I  ι=8;ι<25;ι  ++)  L(ι,y),L(r,ι  );}  L(16,18);L(18,16);L(16,16) ; if(  ! m)    return  0 ;A&bg= RC  [0]  [*B0] ;F  V=bg.N?bg.W/bg.N:Ψ.v; struct  W{ I a ,b  ;F  v,k;B  operator <( const  W&y) const { return  k>y.k  ;}} ;W J0[192] ;I  q=0  ;I  д=(v!=г&&v>= 0&&  v<М)?2:1  ;F  W0=д==1? 1.f :(е?.86f:.72f);  alignas (64)F f[OD ];  for ( int   б  =0;  б<( m) ;б  ++) { if( ! 0&& !(б&7)&& ms() >= d)   break   ;I  u=Э[б],a=u>>5,b=u&31,c=Ш( a,b ) ;F  Ю= 0.f ;  for ( int   в  =0;  в<(д);в  ++) {I к= RC[ 1]  [в?v:г].a;G h;B л=stp(g,h,Ψ.o,c,к) ;F  j= 0.f   ; if(   л)j=h.η== DRAW ? 0.f :(h.η?- 1.f : 1.f ); else {xf(h,1,f) ;F  z= 0.f   ;NET. forward (f ,0,&z);j=-z;dv(h,j  );}  if(H2>=0){
   G h2;B l2=stp(HF[H2].g,h2,Ψ.o,c,к);F j2=0.f;
   if(l2)j2=h2.η==DRAW?0.f:(h2.η?-1.f:1.f);
@@ -61,7 +99,10 @@ if(HN>=2&&HF[1].c<1.5){
     for(I j=0;j<2;j++)if(Ζ(μ(CU.Β[2+k])-μ(CU.Β[j]))<256e4)df=1;
   if(df)H2=1,W2=(F)(1./(1.+exp(HF[1].c)));
 }
-}I mt(){  const  N &Z=*PL  ; if(   UN<2||Z.Σ< 0)   return   -1   ;I  m= -1 ,k=Z. k  [0]  *Z. k[ 1]  ;D e=1e30;   for ( int   z  =0;  z< (k);z  ++) {I c=KD[Z.Σ+z] ; if(   c<= 0||  c>=UN|| PL[c] .tm|| PL[c] .n<25) continue ;  const  N &W= PL[c] ;  const  G&g =W.g  ; if(   g.α!= CU.  α|| g.Ε   [0] !=  CU.  Ε  [0]  || g.Ε [ 1] != CU.  Ε[ 1] ) continue ;D p=0,v=0,h  =0;  B o=1  ;   for ( int   k  =0;  k< (4) ;k  ++)   {  const  P &y= g.Β [ k] ,&q= CU.   Β[ k]  ;o&=y.J==q.J&&y.Ν==q.Ν&&y.Θ==q.Θ&&y.Γ==q.Γ;p= mx(  p, fabs (y.x-q. x) + fabs (y.y-q.y));v= mx(  v, fabs (y.Ω-q.Ω)+ fabs (y.β-q.β));h= mx(  h,  fabs (Δ (y.γ,q.γ))  );}   if(  !o||p>20||v>14||h>.065) continue   ; if(   D s=p+1.5*v+ 100 *h;s<e||(s==e&&W.n>PL[m]. n) )e=s,m=c;} ME=e;return m;}I kp(I m){N&n=*P2;n={};n.g=CU;n.n=1;n.Σ=-1;ev(n,0);const N&o=PL[m];I p[2][KM],r[2]={};memset(p,-1,sizeof p);B ex=ME<1e-4&&H2<0,bt=0,okm[K1][K1]={};
+}I mt(){  const  N &Z=*PL  ; if(   UN<2||Z.Σ< 0)   return   -1   ;I  m= -1 ,k=Z. k  [0]  *Z. k[ 1]  ;D e=1e30;   for ( int   z  =0;  z< (k);z  ++) {I c=KD[Z.Σ+z] ; if(   c<= 0||  c>=UN|| PL[c] .tm|| PL[c] .n<25) continue ;  const  N &W= PL[c] ;  const  G&g =W.g  ; if(   g.α!= CU.  α|| g.Ε   [0] !=  CU.  Ε  [0]  || g.Ε [ 1] != CU.  Ε[ 1] ) continue ;D p=0,v=0,h  =0;  B o=1  ;   for ( int   k  =0;  k< (4) ;k  ++)   {  const  P &y= g.Β [ k] ,&q= CU.   Β[ k]  ;o&=y.J==q.J&&y.Ν==q.Ν&&y.Θ==q.Θ&&y.Γ==q.Γ;p= mx(  p, fabs (y.x-q. x) + fabs (y.y-q.y));v= mx(  v, fabs (y.Ω-q.Ω)+ fabs (y.β-q.β));h= mx(  h,  fabs (Δ (y.γ,q.γ))  );}   if(  !o||p>20||v>14||h>.065) continue   ; if(   D s=p+1.5*v+ 100 *h;s<e||(s==e&&W.n>PL[m]. n) )e=s,m=c;} ME=e;return m;}I kp(I m){N&n=*P2;n={};n.g=CU;n.n=1;n.Σ=-1;ev(n,0);const N&o=PL[m];I p[2][KM],r[2]={};memset(p,-1,sizeof p);const B ambiguous=H2>=0;
+B ex=ME<1e-4&&!ambiguous,bt=0,okm[K1][K1]={};
+struct RootEstimate{F r,v;Y cw;};
+RootEstimate estimates[K1][K1];
 if(!n.tm&&n.k[0]&&n.k[1])for(I t=0;t<2;t++){B s=o.o[2*t]!=n.o[2*t],w=o.o[2-2*t]!=n.o[2-2*t];for(I i=0;i<o.k[t];i++){const A&x=o.c[t][i];if((s&&x.a>47)||((s|w)&&(x.a&7)>5))continue;I a=s?((x.a&7)<<3)|(x.a>>3):x.a;for(I j=0;j<n.k[t];j++)if(A&y=cn(n,t)[j];a==y.a){p[t][i]=j;if(ex&&x.N){I k=mx(1,(I)(x.N*.85f));y.N=k;y.W=x.W*k/x.N;r[t]+=k;}break;}}}
 if(!ex){
   if(mn(CU.Ε[0],CU.Ε[1])<=8)bt=1;
@@ -69,23 +110,85 @@ if(!ex){
   if(!bt&&o.Σ>=0)for(I i=0;i<o.k[0];i++)if(p[0][i]>=0)for(I j=0;j<o.k[1];j++)if(p[1][j]>=0)if(I c=KD[o.Σ+i*o.k[1]+j];c>0){
     const N&C=PL[c];
     if(C.tm){bt=1;continue;}
-    I ni=p[0][i],nj=p[1][j];G g1;B t1=stp(CU,g1,n.o,RC[0][ni].a,RC[1][nj].a);
+    if(ambiguous&&ms()>=2.)continue;
+    const I ni=p[0][i],nj=p[1][j];
+    const I action=RC[0][ni].a,reply=RC[1][nj].a;
+    G g1;B t1=stp(CU,g1,n.o,action,reply);
     B ok=!t1&&g1.Ε[0]==C.g.Ε[0]&&g1.Ε[1]==C.g.Ε[1]&&g1.υ[0]==C.g.υ[0]&&g1.υ[1]==C.g.υ[1];
     for(I k=0;k<4&&ok;k++){const P&y=g1.Β[k],&q=C.g.Β[k];ok&=y.J==q.J&&y.Γ==q.Γ&&y.Ν==q.Ν&&y.Θ==q.Θ&&fabs(y.x-q.x)+fabs(y.y-q.y)<=80.&&fabs(y.Ω-q.Ω)+fabs(y.β-q.β)<=60.;}
-    if(ok){okm[i][j]=1;I en=C.n;F ew=C.v;for(I k=0;k<C.k[0];k++)ew+=C.c[0][k].W;F tw=en*C.r+T.g*swf(C)*ew;I dk=mx(1,(I)(en*.85f));F dw=tw*dk/en;RC[0][ni].N+=dk;RC[0][ni].W+=dw;RC[1][nj].N+=dk;RC[1][nj].W-=dw;r[0]+=dk;r[1]+=dk;}
+    if(!ok)continue;
+    const N* estimate=&C;
+    N current;
+    if(ambiguous){
+      current.g=g1;
+      current.r=0.f;
+      current.cw=0;
+      ev(current,1);
+      mixShieldReply(current,n,action,reply);
+      estimates[i][j]={current.r,current.v,current.cw};
+      estimate=&current;
+    }
+    okm[i][j]=1;
+    const I visits=C.n;
+    F continuation=estimate->v;
+    for(I k=0;k<C.k[0];k++)continuation+=C.c[0][k].W;
+    const F total=visits*estimate->r+T.g*swf(*estimate)*continuation;
+    const I retained=mx(1,(I)(visits*.85f));
+    const F discounted=total*retained/visits;
+    RC[0][ni].N+=retained;
+    RC[0][ni].W+=discounted;
+    RC[1][nj].N+=retained;
+    RC[1][nj].W-=discounted;
+    r[0]+=retained;
+    r[1]+=retained;
   }
 }
 I a=r[0],b=r[1];
 if(bt||mn(a,b)<20||a*2<b||b*2<a){for(I t=0;t<2;t++)for(A&x:RC[t])x.N=x.W=0;*PL=n;UN=1;KU=0;return 0;}
 n.n=1+a;I e=KM*n.k[1],u=1,w=e,h=0,q=0,l=mn(CN/2,24000);n.Σ=0;memset(K2,-1,e*4);auto θ=[&](I c){P2[u]=PL[c];P2[u].Σ=-1;QU[q++]=c;return u++;};
-if(o.Σ>=0)for(I i=0;i<o.k[0];i++)if(p[0][i]>=0)for(I j=0;j<o.k[1];j++)if(p[1][j]>=0&&(ex||okm[i][j]))if(I c=KD[o.Σ+i*o.k[1]+j];c>0&&u<l)K2[p[0][i]*n.k[1]+p[1][j]]=θ(c);
+if(o.Σ>=0)for(I i=0;i<o.k[0];i++)for(I j=0;j<o.k[1];j++){
+    if(p[0][i]<0||p[1][j]<0||(!ex&&!okm[i][j]))continue;
+    const I child=KD[o.Σ+i*o.k[1]+j];
+    if(child<=0||u>=l)continue;
+    const I kept=θ(child);
+    K2[p[0][i]*n.k[1]+p[1][j]]=kept;
+    if(ambiguous){
+      const RootEstimate& estimate=estimates[i][j];
+      P2[kept].r=estimate.r;
+      P2[kept].v=estimate.v;
+      P2[kept].cw=estimate.cw;
+    }
+}
  while (h<q  ){ if(  ! 0&& !(h&63)&& ms()>=2. ) break   ;I  i=QU[h],d=++h;  const  N &O=PL  [i]   ; if(   O.Σ< 0||  O.tm) continue   ;I  k=O. k  [0]  *O. k[ 1]    ; if(   w+k>KC/2) break   ;I  g=w;w+=k;P2[d].Σ=g;   for ( int   s  =0;  s< (k);s  ++) {I c=KD[O.Σ+ s] ;K2[g+s]=c>0&&(ex?(PL[c].n>1||PL[c].tm):(PL[c].n>1&&!PL[c].tm))&&u<l?θ(c):-1;}}  swp(PL,P2);swp(KD,K2);UN=u;KU=w  ; return   u;}I dc(I&O,D dl=1e9){N&Z=*PL;A*u=RC[0],*v=RC[1];I b=0,o=0;for(I t=0;t<Z.k[0];t++){const A&x=u[t],&y=u[b];if(x.N>y.N||(x.N==y.N&&x.N&&x.W>y.W))b=t;}for(I j=0;j<Z.k[1];j++)if(v[j].N>v[o].N)o=j;O=o;if(ms()>=dl||Z.Σ<0||Z.n<16||Z.k[0]<2||Z.k[1]<2||!u[b].N||!v[o].N)return b;I h=mx(3,(Z.n-1)/100),a[2][KM],K[2]={},m[2]={b,o};F W[KM*KM]={};D p[2][KM],L[2][KM],S[2][KM],V[2][KM],z[KM];
 for(I t=0;t<2;t++){for(I i=0;i<Z.k[t];i++)if(RC[t][i].N>=h||i==m[t])a[t][K[t]++]=i;for(I i=0;i<K[t];i++)for(I j=i+1;j<K[t];j++)if(RC[t][a[t][j]].N>RC[t][a[t][i]].N)swp(a[t][i],a[t][j]);}
 I r=K[0],c=K[1];if(r<2||!c)return b;
 D pd=dl-.6;
-for(I k=0;k<r;k++)for(I l=0;l<c;l++){I i=a[0][k],j=a[1][l],s=Z.Σ+i*Z.k[1]+j;if(KD[s]<0&&UN<CN&&ms()<pd){I q=KD[s]=А(Z,u[i].a,v[j].a,1);const N&X=PL[q];F pv=X.r+T.g*swf(X)*X.v;u[i].N++;u[i].W+=pv;v[j].N++;v[j].W-=pv;Z.n++;}}
 for(I t=0;t<2;t++)for(I k=0;k<K[t];k++)L[t][k]=p[t][k]=log(RC[t][a[t][k]].N+1e-12);
-for(I k=0;k<r;k++)for(I l=0;l<c;l++){I i=a[0][k],j=a[1][l],q=KD[Z.Σ+i*Z.k[1]+j];F f=(F)Κ((D)mn(u[i].W/u[i].N,-v[j].W/v[j].N),-.90,.90),&y=W[k*c+l];if(q<0)y=f;else if(PL[q].tm)y=PL[q].r;else{const N&X=PL[q];F w=X.v;I n=1;for(I t=0;t<X.k[0];t++)w+=X.c[0][t].W,n+=X.c[0][t].N;y=X.r+T.g*swf(X)*(w/n);}}F l=*W,g=*W;   for ( int   i  =0;  i< (r*c) ;i  ++)   l= mn(  l,W  [i] ),g= mx(  g,W  [i] ); const  D rv=.02*vs(Z.v);D d=rv/(rv+.625*(g-l+ 1e-9 )); auto  f=[](D*x,I n,D*q){D m=*x,s=0  ;   for ( int   i  =0;  i< ( n)   ;i  ++)    m= mx(  m,x  [i] ) ;   for ( int   i  =0;  i< ( n)   ;i  ++)    s+=(q  [i] =exp(x  [i] - m) ) ;   for ( int   i  =0;  i< ( n)   ;i  ++)    q  [i] /=s;};    for ( int   s  =0;  s< (2);s  ++)   f(L[ s] ,K[ s] ,S[ s] );   for(int q=0;q<(600);q++){if(!(q&15)&&ms()>=dl)break;D w  =0;      for ( int   t  =0;  t< (2);t  ++)       for ( int   s  =0;  s< (2);s  ++)  {D*y=t?L[ s] :z,*x=(t?V:S)[1- s] ;   for ( int   i  =0;  i< (K[ s] ) ;i  ++)  {D o  =0;     for ( int   j  =0;  j< (K[1- s] ) ;j  ++)   o+=W[s?j*c+i:i*c+ j] *x[ j] ;D k=d*(p[ s]   [i] +(s?-o:o)/rv-L[ s]   [i] );y  [i] =L[ s]   [i] +k  ; if(   t)w= mx(  w, fabs (k) );}  f(y,K[ s] ,(t?S:V)[ s]    );}   if(   w< 1e-6 ) break ;}I q[  2]   ={}  ;    for ( int   s  =0;  s< (2);s  ++)      for ( int   i  =0;  i< (K[ s] ) ;i  ++)    if(  S[ s]   [i] >S[ s] [q[ s] ])q[ s] =i;O=a[ 1] [q[ 1] ] ; return   a  [0] [q  [0] ];}D bud(I n){return n==1?(EB1>0?EB1:950.):(EB>0?EB:62.);}  template <class T > void  al(T*&p,I  n) {p=(T*)malloc(n* sizeof (T) );} } int  main(){ using   namespace  sb; auto  rd=[](I&x  ){ return   scanf("%d",& x) >0;} ; if(  !rd(LP)||!rd(NP))  return  0 ;   for ( int   i  =0;  i< (2*NP) ;i  ++)    if( !rd(XY  [i] ))  return  0 ;  for (I  n=1;;n  ++) { for(I p=0;p<4;p++){for(I j=0;j<6;j++){if(!rd(Z0[p][j]))return 0;if(!p&&!j)T0=ns();}Z0[p][4]%=360;} if(   n> 1&&  TE)EG=EG*.75+Κ(T0>TE?(T0-TE)* 1e-6 : 0.,   0.,  80.)*.25  ; if(   n== 1) { auto  g=[]( const   char *k){ auto  e=getenv(k) ; return   e?atof(e): -1. ;};EB=g("MPR_BUDGET");EB1=g("MPR_BUDGET1") ; if(  !NET.load(NN_WEIGHTS))  return  0 ;TR.init(LP,NP,XY);al(PL,CN);al(P2,CN);al(KD,KC);al(K2,KC);al(QU,CN  );}  sy( n)   ;I  a=0,i=0,r=0,u=0,o=0,wm=0  ;F  v  =0;  M m[ 2] ,e[  2]   ={}  ;
+for(I k=0;k<r;k++)for(I l=0;l<c;l++){
+    const I i=a[0][k],j=a[1][l],q=KD[Z.Σ+i*Z.k[1]+j];
+    F& y=W[k*c+l];
+    if(q<0){
+      if(ms()<pd){
+        N probe;
+        initEdge(probe,Z,u[i].a,v[j].a,1);
+        y=probe.r+T.g*swf(probe)*probe.v;
+      }else{
+        y=(F)Κ((D)mn(u[i].W/u[i].N,-v[j].W/v[j].N),-.90,.90);
+      }
+    }else if(PL[q].tm){
+      y=PL[q].r;
+    }else{
+      const N& X=PL[q];
+      F w=X.v;
+      I n=1;
+      for(I t=0;t<X.k[0];t++){
+        w+=X.c[0][t].W;
+        n+=X.c[0][t].N;
+      }
+      y=X.r+T.g*swf(X)*(w/n);
+    }
+}
+F l=*W,g=*W;   for ( int   i  =0;  i< (r*c) ;i  ++)   l= mn(  l,W  [i] ),g= mx(  g,W  [i] ); const  D rv=.02*vs(Z.v);D d=rv/(rv+.625*(g-l+ 1e-9 )); auto  f=[](D*x,I n,D*q){D m=*x,s=0  ;   for ( int   i  =0;  i< ( n)   ;i  ++)    m= mx(  m,x  [i] ) ;   for ( int   i  =0;  i< ( n)   ;i  ++)    s+=(q  [i] =exp(x  [i] - m) ) ;   for ( int   i  =0;  i< ( n)   ;i  ++)    q  [i] /=s;};    for ( int   s  =0;  s< (2);s  ++)   f(L[ s] ,K[ s] ,S[ s] );   for(int q=0;q<(600);q++){if(!(q&15)&&ms()>=dl)break;D w  =0;      for ( int   t  =0;  t< (2);t  ++)       for ( int   s  =0;  s< (2);s  ++)  {D*y=t?L[ s] :z,*x=(t?V:S)[1- s] ;   for ( int   i  =0;  i< (K[ s] ) ;i  ++)  {D o  =0;     for ( int   j  =0;  j< (K[1- s] ) ;j  ++)   o+=W[s?j*c+i:i*c+ j] *x[ j] ;D k=d*(p[ s]   [i] +(s?-o:o)/rv-L[ s]   [i] );y  [i] =L[ s]   [i] +k  ; if(   t)w= mx(  w, fabs (k) );}  f(y,K[ s] ,(t?S:V)[ s]    );}   if(   w< 1e-6 ) break ;}I q[  2]   ={}  ;    for ( int   s  =0;  s< (2);s  ++)      for ( int   i  =0;  i< (K[ s] ) ;i  ++)    if(  S[ s]   [i] >S[ s] [q[ s] ])q[ s] =i;O=a[ 1] [q[ 1] ] ; return   a  [0] [q  [0] ];}D bud(I n){return n==1?(EB1>0?EB1:950.):(EB>0?EB:62.);}  template <class T > void  al(T*&p,I  n) {p=(T*)malloc(n* sizeof (T) );} } int  main(){ using   namespace  sb; auto  rd=[](I&x  ){ return   scanf("%d",& x) >0;} ; if(  !rd(LP)||!rd(NP))  return  0 ;   for ( int   i  =0;  i< (2*NP) ;i  ++)    if( !rd(XY  [i] ))  return  0 ;  for (I  n=1;;n  ++) { for(I p=0;p<4;p++){for(I j=0;j<6;j++){if(!rd(Z0[p][j]))return 0;if(!p&&!j)T0=ns();}Z0[p][4]%=360;} if(   n> 1&&  TE)EG=EG*.75+Κ(T0>TE?(T0-TE)* 1e-6 : 0.,   0.,  80.)*.25  ; if(   n== 1) { auto  g=[]( const   char *k){ auto  e=getenv(k) ; return   e?atof(e): -1. ;};EB=g("MPR_BUDGET");EB1=g("MPR_BUDGET1") ; if(  !NET.load(NN_WEIGHTS))  return  0 ;TR.init(LP,NP,XY);al(PL,CN);al(P2,CN);al(KD,KC);al(K2,KC);al(QU,CN  );}  sy( n)   ;I  a=0,i=0,r=0,u=0,o=0,wm=0  ;F  v  =0;  M m[ 2] ,e[  2]   ={}  ;
 D b=bud(n);
 D Я=0,з=0  ;I  q[  2] = { -1 , -1 },t=  CU.  Ε  [0]    ; if(  !r  ){ if(   I c=n>1?mt(): -1 ;c> 0)  u=kp(c);
  else {UN=1;KU  =0; *PL  ={} ;PL->g=CU;PL->n=1;PL->Σ= -1 ;ev(*PL,0  );}      for ( int   k  =0;  k< (2) ;k  ++)     if(  I x=q[ k] ;x>= 0) { auto &Z=*PL  ;I  j  =0;   while (j<Z. k  [0]  && RC  [0]  [ j] .a!= x)  j++ ; if(   j<KM  ){ if(   j==Z. k  [0]  ) RC  [0]  [Z. k  [0]    ++]= {.15f,0,0,x}; else   RC  [0]  [ j] .P= mx(   RC  [0]  [ j] .P,.15f  );} }I l=n==1?0:0;Я=b;D о=ms(),н=0.,dl=b-(n==1?8.:4.);

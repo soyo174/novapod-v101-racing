@@ -140,3 +140,15 @@ $env:MPR_BUDGET1 = "380"
 python local/series.py blind_report.json v114_raw.exe <opponent.exe> `
   --maps 20 --jobs 4 --active-turns 4 --referee <referee.exe>
 ```
+
+## 5. V114.1 修正版
+
+[提交源码](versions/novapod_v114_1_fix_submit.cpp) 对应 CodinGame 41936156，共 99,968 个 UTF‑16 代码单元。双护盾下复用子树时重算首拍收益，QRE 探针只更新当前求解的矩阵。服务器保存的源码摘要和本地结果见[提交回执](research/novazero_v114/results/v114_1_fix_ladder_receipt.json)。
+
+本地 24 张赛道换位首测 48 局，原版与修正版分别有 4 次和 0 次过点超时。补齐程序超时截断的 5 个席位后，修正版场内战绩为 26 胜 22 负。
+
+以下命令从可读源码打包，并从归档的 41935363 提交稿提取同一份量化权重。输出可按回执中的 SHA‑256 校验。
+
+```powershell
+python research/novazero_v114/scripts/pack_v114_1_fix.py --out v114_1_fix_repacked.cpp
+```

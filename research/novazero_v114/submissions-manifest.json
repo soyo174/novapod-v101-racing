@@ -47,5 +47,17 @@
     "utf16_len": 99913,
     "quantization": "l0=79_i15_p15_v47_b16 (top1=33.67%, mse_z=0.76287)",
     "status": "SUBMITTED (#41935363, CG GCC 11.2.0 VM PASS, bad=[], 20-turn mean=58.17ms max=58.23ms, all 16 review fixes)"
+  },
+  {
+    "file": "versions/novapod_v114_1_fix_submit.cpp",
+    "utf16_code_units": 99968,
+    "bytes": 242902,
+    "sha256": "46257e7bdf69d695a374d90b7f17c65e154085ee4e2785dfeb11e00b5e2e78e1",
+    "cg_submission_id": 41936156,
+    "version": "V114.1-fix",
+    "network_payload_sha256": "426c16b2f87736a5d2e53dadf8f363c7dca3a204fb6d2b09cb1474c6839e9c2c",
+    "description": "Recompute shield mixture on reused root edges and isolate QRE probes",
+    "status": "SUBMITTED, server source verified, local compile and smoke passed",
+    "receipt": "research/novazero_v114/results/v114_1_fix_ladder_receipt.json"
   }
 ]
