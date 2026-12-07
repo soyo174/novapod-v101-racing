@@ -1,0 +1,98 @@
+[
+  {
+    "file": "blind_v113a_vs_sbv66_40g.json",
+    "opponent": "spar_sbv66",
+    "games": 40,
+    "wins": 16,
+    "draws": 2,
+    "losses": 22,
+    "win_rate_pct": 42.5,
+    "turn_timeouts_me": 0,
+    "cpto_me": 5,
+    "cpto_opp": 3
+  },
+  {
+    "file": "blind_v113a_vs_v20_sbv65_40g.json",
+    "opponent": "holdout_v20_budget",
+    "games": 40,
+    "wins": 32,
+    "draws": 1,
+    "losses": 7,
+    "win_rate_pct": 81.25,
+    "turn_timeouts_me": 0,
+    "cpto_me": 2,
+    "cpto_opp": 2
+  },
+  {
+    "file": "blind_v113a_vs_v20_sbv65_40g.json",
+    "opponent": "spar_sbv6",
+    "games": 40,
+    "wins": 33,
+    "draws": 0,
+    "losses": 7,
+    "win_rate_pct": 82.5,
+    "turn_timeouts_me": 0,
+    "cpto_me": 2,
+    "cpto_opp": 5
+  },
+  {
+    "file": "duel40_v113a2_norl.json",
+    "opponent": "spar_sbv66",
+    "games": 40,
+    "wins": 18,
+    "draws": 0,
+    "losses": 22,
+    "win_rate_pct": 45.0,
+    "turn_timeouts_me": 3,
+    "cpto_me": 6,
+    "cpto_opp": 2
+  },
+  {
+    "file": "blind_v114_vs_sbv66.json",
+    "opponent": "spar_sbv66",
+    "games": 40,
+    "wins": 24,
+    "draws": 0,
+    "losses": 16,
+    "win_rate_pct": 60.0,
+    "turn_timeouts_me": 0,
+    "cpto_me": 6,
+    "cpto_opp": 2
+  },
+  {
+    "file": "blind_v114_vs_v113a2.json",
+    "opponent": "ab_v113a2_norl",
+    "games": 40,
+    "wins": 26,
+    "draws": 0,
+    "losses": 14,
+    "win_rate_pct": 65.0,
+    "turn_timeouts_me": 0,
+    "cpto_me": 1,
+    "cpto_opp": 7
+  },
+  {
+    "file": "blind_v114_vs_v20_sbv65.json",
+    "opponent": "holdout_v20_budget",
+    "games": 40,
+    "wins": 34,
+    "draws": 0,
+    "losses": 6,
+    "win_rate_pct": 85.0,
+    "turn_timeouts_me": 0,
+    "cpto_me": 0,
+    "cpto_opp": 7
+  },
+  {
+    "file": "blind_v114_vs_v20_sbv65.json",
+    "opponent": "spar_sbv6",
+    "games": 40,
+    "wins": 34,
+    "draws": 0,
+    "losses": 6,
+    "win_rate_pct": 85.0,
+    "turn_timeouts_me": 0,
+    "cpto_me": 1,
+    "cpto_opp": 8
+  }
+]

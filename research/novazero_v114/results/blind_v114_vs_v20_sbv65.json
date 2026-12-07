@@ -1,0 +1,2405 @@
+{
+  "source_file": "blind_v114_vs_v20_sbv65.json",
+  "matches": [
+    {
+      "seed": 421294410,
+      "seat": 0,
+      "won": true,
+      "turns": 139,
+      "end": "referee",
+      "max_turn_ms": [
+        26.66,
+        26.59
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        6,
+        2,
+        1,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        23,
+        47
+      ],
+      "final_passes": [
+        9,
+        2,
+        2,
+        6
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 421294410,
+      "seat": 1,
+      "won": true,
+      "turns": 170,
+      "end": "referee",
+      "max_turn_ms": [
+        26.62,
+        26.62
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        3,
+        2,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        42,
+        54
+      ],
+      "final_passes": [
+        2,
+        5,
+        2,
+        9
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 421294410,
+      "seat": 1,
+      "won": false,
+      "turns": 179,
+      "end": "referee",
+      "max_turn_ms": [
+        31.02,
+        26.78
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        3,
+        6,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        31,
+        28
+      ],
+      "final_passes": [
+        9,
+        5,
+        7,
+        0
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 421294410,
+      "seat": 0,
+      "won": false,
+      "turns": 183,
+      "end": "referee",
+      "max_turn_ms": [
+        26.55,
+        30.98
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        0,
+        2,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        35,
+        50
+      ],
+      "final_passes": [
+        8,
+        2,
+        3,
+        9
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 870250687,
+      "seat": 0,
+      "won": true,
+      "turns": 259,
+      "end": "referee",
+      "max_turn_ms": [
+        26.6,
+        31.59
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        1,
+        4,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        59,
+        60
+      ],
+      "final_passes": [
+        8,
+        1,
+        7,
+        1
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 870250687,
+      "seat": 1,
+      "won": true,
+      "turns": 238,
+      "end": "referee",
+      "max_turn_ms": [
+        31.03,
+        30.77
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        3,
+        1,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        19,
+        25
+      ],
+      "final_passes": [
+        10,
+        3,
+        1,
+        12
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 870250687,
+      "seat": 1,
+      "won": false,
+      "turns": 231,
+      "end": "referee",
+      "max_turn_ms": [
+        26.67,
+        26.85
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        6,
+        1,
+        1,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        27,
+        37
+      ],
+      "final_passes": [
+        12,
+        1,
+        1,
+        11
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 870250687,
+      "seat": 0,
+      "won": true,
+      "turns": 262,
+      "end": "referee",
+      "max_turn_ms": [
+        26.64,
+        26.48
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        4,
+        5,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        37,
+        37
+      ],
+      "final_passes": [
+        1,
+        12,
+        11,
+        1
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 2025918157,
+      "seat": 0,
+      "won": true,
+      "turns": 174,
+      "end": "referee",
+      "max_turn_ms": [
+        26.77,
+        26.69
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        6,
+        1,
+        5,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        34,
+        34
+      ],
+      "final_passes": [
+        9,
+        1,
+        6,
+        1
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 2025918157,
+      "seat": 1,
+      "won": true,
+      "turns": 158,
+      "end": "referee",
+      "max_turn_ms": [
+        26.75,
+        26.61
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        2,
+        5,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        45,
+        31
+      ],
+      "final_passes": [
+        5,
+        2,
+        9,
+        3
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 2025918157,
+      "seat": 1,
+      "won": false,
+      "turns": 174,
+      "end": "referee",
+      "max_turn_ms": [
+        30.96,
+        26.53
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        5,
+        1,
+        6
+      ],
+      "longest_team_idle_by_100": [
+        45,
+        32
+      ],
+      "final_passes": [
+        2,
+        9,
+        1,
+        8
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 2025918157,
+      "seat": 0,
+      "won": true,
+      "turns": 252,
+      "end": "referee",
+      "max_turn_ms": [
+        26.7,
+        30.95
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        0,
+        0,
+        2
+      ],
+      "longest_team_idle_by_100": [
+        61,
+        75
+      ],
+      "final_passes": [
+        9,
+        0,
+        0,
+        6
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 240401527,
+      "seat": 1,
+      "won": true,
+      "turns": 193,
+      "end": "referee",
+      "max_turn_ms": [
+        30.91,
+        26.79
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        2,
+        0,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        45,
+        28
+      ],
+      "final_passes": [
+        8,
+        4,
+        1,
+        12
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 240401527,
+      "seat": 0,
+      "won": true,
+      "turns": 207,
+      "end": "referee",
+      "max_turn_ms": [
+        26.52,
+        30.87
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        6,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        28,
+        32
+      ],
+      "final_passes": [
+        1,
+        12,
+        0,
+        8
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 240401527,
+      "seat": 0,
+      "won": true,
+      "turns": 266,
+      "end": "referee",
+      "max_turn_ms": [
+        30.84,
+        26.6
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        0,
+        5,
+        0,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        25,
+        27
+      ],
+      "final_passes": [
+        0,
+        12,
+        1,
+        7
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 240401527,
+      "seat": 1,
+      "won": true,
+      "turns": 213,
+      "end": "referee",
+      "max_turn_ms": [
+        26.51,
+        26.58
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        6,
+        2,
+        7
+      ],
+      "longest_team_idle_by_100": [
+        24,
+        21
+      ],
+      "final_passes": [
+        1,
+        10,
+        3,
+        12
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 922810162,
+      "seat": 0,
+      "won": true,
+      "turns": 157,
+      "end": "referee",
+      "max_turn_ms": [
+        26.58,
+        33.96
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        6,
+        4,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        30,
+        27
+      ],
+      "final_passes": [
+        1,
+        12,
+        8,
+        0
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 922810162,
+      "seat": 1,
+      "won": true,
+      "turns": 274,
+      "end": "referee",
+      "max_turn_ms": [
+        33.68,
+        26.69
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        0,
+        3,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        40,
+        46
+      ],
+      "final_passes": [
+        4,
+        8,
+        1,
+        12
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 922810162,
+      "seat": 0,
+      "won": true,
+      "turns": 244,
+      "end": "referee",
+      "max_turn_ms": [
+        26.57,
+        26.59
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        68,
+        57
+      ],
+      "final_passes": [
+        12,
+        1,
+        2,
+        9
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 922810162,
+      "seat": 1,
+      "won": false,
+      "turns": 230,
+      "end": "referee",
+      "max_turn_ms": [
+        26.82,
+        26.75
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        1,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        49,
+        55
+      ],
+      "final_passes": [
+        12,
+        2,
+        2,
+        10
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 450900820,
+      "seat": 0,
+      "won": true,
+      "turns": 154,
+      "end": "referee",
+      "max_turn_ms": [
+        26.41,
+        30.86
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        7,
+        1,
+        0,
+        3
+      ],
+      "longest_team_idle_by_100": [
+        40,
+        47
+      ],
+      "final_passes": [
+        11,
+        1,
+        0,
+        3
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 450900820,
+      "seat": 0,
+      "won": true,
+      "turns": 129,
+      "end": "referee",
+      "max_turn_ms": [
+        26.65,
+        26.55
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        7,
+        2,
+        6,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        31,
+        22
+      ],
+      "final_passes": [
+        12,
+        3,
+        9,
+        0
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 450900820,
+      "seat": 1,
+      "won": true,
+      "turns": 210,
+      "end": "referee",
+      "max_turn_ms": [
+        26.54,
+        26.68
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        3,
+        2,
+        0,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        36,
+        45
+      ],
+      "final_passes": [
+        5,
+        3,
+        1,
+        12
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 450900820,
+      "seat": 1,
+      "won": true,
+      "turns": 222,
+      "end": "referee",
+      "max_turn_ms": [
+        30.91,
+        26.63
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        0,
+        5,
+        5,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        40,
+        34
+      ],
+      "final_passes": [
+        3,
+        7,
+        12,
+        2
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 763569996,
+      "seat": 0,
+      "won": true,
+      "turns": 220,
+      "end": "referee",
+      "max_turn_ms": [
+        26.46,
+        30.98
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        6,
+        3,
+        4,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        19,
+        28
+      ],
+      "final_passes": [
+        12,
+        3,
+        6,
+        1
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 763569996,
+      "seat": 0,
+      "won": true,
+      "turns": 169,
+      "end": "referee",
+      "max_turn_ms": [
+        26.63,
+        26.58
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        8,
+        0,
+        7
+      ],
+      "longest_team_idle_by_100": [
+        17,
+        23
+      ],
+      "final_passes": [
+        3,
+        12,
+        0,
+        9
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 763569996,
+      "seat": 1,
+      "won": true,
+      "turns": 150,
+      "end": "referee",
+      "max_turn_ms": [
+        26.43,
+        26.42
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        2,
+        0,
+        6
+      ],
+      "longest_team_idle_by_100": [
+        51,
+        29
+      ],
+      "final_passes": [
+        4,
+        2,
+        1,
+        6
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 763569996,
+      "seat": 1,
+      "won": true,
+      "turns": 243,
+      "end": "referee",
+      "max_turn_ms": [
+        31.06,
+        26.45
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        3,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        66,
+        45
+      ],
+      "final_passes": [
+        1,
+        7,
+        0,
+        12
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1823806253,
+      "seat": 0,
+      "won": true,
+      "turns": 311,
+      "end": "referee",
+      "max_turn_ms": [
+        26.46,
+        30.85
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        6,
+        2,
+        4,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        31,
+        42
+      ],
+      "final_passes": [
+        18,
+        4,
+        9,
+        2
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1823806253,
+      "seat": 1,
+      "won": true,
+      "turns": 295,
+      "end": "referee",
+      "max_turn_ms": [
+        30.89,
+        26.48
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        0,
+        3,
+        0,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        37,
+        42
+      ],
+      "final_passes": [
+        0,
+        12,
+        1,
+        18
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1823806253,
+      "seat": 0,
+      "won": true,
+      "turns": 322,
+      "end": "referee",
+      "max_turn_ms": [
+        26.65,
+        26.44
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        68,
+        85
+      ],
+      "final_passes": [
+        3,
+        18,
+        0,
+        13
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1823806253,
+      "seat": 1,
+      "won": true,
+      "turns": 363,
+      "end": "referee",
+      "max_turn_ms": [
+        26.56,
+        26.61
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        4,
+        3,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        50,
+        57
+      ],
+      "final_passes": [
+        3,
+        17,
+        18,
+        3
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1347216631,
+      "seat": 0,
+      "won": true,
+      "turns": 215,
+      "end": "referee",
+      "max_turn_ms": [
+        26.52,
+        30.87
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        0,
+        3,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        35,
+        63
+      ],
+      "final_passes": [
+        12,
+        1,
+        9,
+        0
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1347216631,
+      "seat": 0,
+      "won": false,
+      "turns": 202,
+      "end": "referee",
+      "max_turn_ms": [
+        26.63,
+        26.59
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        2,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        65,
+        37
+      ],
+      "final_passes": [
+        10,
+        3,
+        1,
+        12
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1347216631,
+      "seat": 1,
+      "won": false,
+      "turns": 208,
+      "end": "referee",
+      "max_turn_ms": [
+        30.88,
+        27.16
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        7,
+        3,
+        0,
+        7
+      ],
+      "longest_team_idle_by_100": [
+        30,
+        24
+      ],
+      "final_passes": [
+        12,
+        3,
+        0,
+        10
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 281967556,
+      "seat": 0,
+      "won": true,
+      "turns": 193,
+      "end": "referee",
+      "max_turn_ms": [
+        26.43,
+        30.85
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        0,
+        9,
+        2,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        22,
+        42
+      ],
+      "final_passes": [
+        0,
+        12,
+        2,
+        5
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1347216631,
+      "seat": 1,
+      "won": true,
+      "turns": 307,
+      "end": "referee",
+      "max_turn_ms": [
+        26.71,
+        26.61
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        2,
+        2,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        73,
+        56
+      ],
+      "final_passes": [
+        2,
+        10,
+        12,
+        2
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 281967556,
+      "seat": 1,
+      "won": true,
+      "turns": 265,
+      "end": "referee",
+      "max_turn_ms": [
+        30.88,
+        26.54
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        1,
+        0,
+        6
+      ],
+      "longest_team_idle_by_100": [
+        41,
+        22
+      ],
+      "final_passes": [
+        14,
+        1,
+        2,
+        18
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 281967556,
+      "seat": 0,
+      "won": true,
+      "turns": 286,
+      "end": "referee",
+      "max_turn_ms": [
+        26.54,
+        26.53
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        5,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        33,
+        29
+      ],
+      "final_passes": [
+        3,
+        11,
+        0,
+        8
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1214657263,
+      "seat": 0,
+      "won": false,
+      "turns": 173,
+      "end": "referee",
+      "max_turn_ms": [
+        26.71,
+        31.66
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        1,
+        5,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        38,
+        51
+      ],
+      "final_passes": [
+        7,
+        2,
+        9,
+        0
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 281967556,
+      "seat": 1,
+      "won": true,
+      "turns": 318,
+      "end": "referee",
+      "max_turn_ms": [
+        26.56,
+        26.62
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        1,
+        1,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        45,
+        58
+      ],
+      "final_passes": [
+        12,
+        1,
+        1,
+        13
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1214657263,
+      "seat": 0,
+      "won": true,
+      "turns": 169,
+      "end": "referee",
+      "max_turn_ms": [
+        26.69,
+        27.85
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        67,
+        64
+      ],
+      "final_passes": [
+        2,
+        9,
+        6,
+        1
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1214657263,
+      "seat": 1,
+      "won": true,
+      "turns": 193,
+      "end": "referee",
+      "max_turn_ms": [
+        31.08,
+        26.59
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        3,
+        3,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        78,
+        70
+      ],
+      "final_passes": [
+        2,
+        8,
+        9,
+        1
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1214657263,
+      "seat": 1,
+      "won": true,
+      "turns": 172,
+      "end": "referee",
+      "max_turn_ms": [
+        26.43,
+        26.44
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        3,
+        1,
+        0,
+        3
+      ],
+      "longest_team_idle_by_100": [
+        69,
+        71
+      ],
+      "final_passes": [
+        7,
+        1,
+        0,
+        9
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 161212769,
+      "seat": 0,
+      "won": true,
+      "turns": 293,
+      "end": "referee",
+      "max_turn_ms": [
+        26.51,
+        30.97
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        6,
+        1,
+        0,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        22,
+        22
+      ],
+      "final_passes": [
+        15,
+        1,
+        1,
+        10
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 161212769,
+      "seat": 0,
+      "won": true,
+      "turns": 272,
+      "end": "referee",
+      "max_turn_ms": [
+        26.84,
+        26.44
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "longest_team_idle_by_100": [
+        27,
+        41
+      ],
+      "final_passes": [
+        10,
+        2,
+        0,
+        6
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 161212769,
+      "seat": 1,
+      "won": true,
+      "turns": 274,
+      "end": "referee",
+      "max_turn_ms": [
+        31.04,
+        26.57
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        3,
+        1,
+        1,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        52,
+        40
+      ],
+      "final_passes": [
+        10,
+        1,
+        1,
+        15
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 161212769,
+      "seat": 1,
+      "won": true,
+      "turns": 326,
+      "end": "referee",
+      "max_turn_ms": [
+        26.57,
+        26.64
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        1,
+        1,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        30,
+        26
+      ],
+      "final_passes": [
+        9,
+        1,
+        2,
+        13
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 883386953,
+      "seat": 1,
+      "won": true,
+      "turns": 199,
+      "end": "referee",
+      "max_turn_ms": [
+        32.06,
+        26.98
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        5,
+        1,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        28,
+        30
+      ],
+      "final_passes": [
+        2,
+        5,
+        2,
+        5
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 883386953,
+      "seat": 0,
+      "won": true,
+      "turns": 262,
+      "end": "referee",
+      "max_turn_ms": [
+        26.84,
+        31.32
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        2,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        19,
+        37
+      ],
+      "final_passes": [
+        12,
+        3,
+        2,
+        6
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 883386953,
+      "seat": 0,
+      "won": false,
+      "turns": 325,
+      "end": "referee",
+      "max_turn_ms": [
+        26.67,
+        26.59
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        2,
+        4,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        24,
+        30
+      ],
+      "final_passes": [
+        10,
+        5,
+        12,
+        0
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1019487333,
+      "seat": 0,
+      "won": true,
+      "turns": 144,
+      "end": "referee",
+      "max_turn_ms": [
+        26.49,
+        30.9
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        3,
+        4,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        17,
+        23
+      ],
+      "final_passes": [
+        9,
+        3,
+        8,
+        3
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 883386953,
+      "seat": 1,
+      "won": true,
+      "turns": 327,
+      "end": "referee",
+      "max_turn_ms": [
+        26.67,
+        27.09
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        0,
+        4,
+        1,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        33,
+        37
+      ],
+      "final_passes": [
+        3,
+        9,
+        2,
+        12
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1019487333,
+      "seat": 1,
+      "won": true,
+      "turns": 209,
+      "end": "referee",
+      "max_turn_ms": [
+        30.92,
+        26.52
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        1,
+        1,
+        6
+      ],
+      "longest_team_idle_by_100": [
+        37,
+        29
+      ],
+      "final_passes": [
+        6,
+        2,
+        1,
+        9
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1019487333,
+      "seat": 1,
+      "won": false,
+      "turns": 132,
+      "end": "referee",
+      "max_turn_ms": [
+        26.59,
+        26.77
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        3,
+        1,
+        2
+      ],
+      "longest_team_idle_by_100": [
+        68,
+        69
+      ],
+      "final_passes": [
+        1,
+        4,
+        1,
+        2
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1019487333,
+      "seat": 0,
+      "won": true,
+      "turns": 197,
+      "end": "referee",
+      "max_turn_ms": [
+        27.13,
+        26.75
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        1,
+        1,
+        2
+      ],
+      "longest_team_idle_by_100": [
+        27,
+        38
+      ],
+      "final_passes": [
+        9,
+        1,
+        1,
+        3
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 715031772,
+      "seat": 0,
+      "won": true,
+      "turns": 185,
+      "end": "referee",
+      "max_turn_ms": [
+        30.98,
+        31.43
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        6,
+        3,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        41,
+        42
+      ],
+      "final_passes": [
+        1,
+        12,
+        4,
+        2
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 715031772,
+      "seat": 1,
+      "won": true,
+      "turns": 140,
+      "end": "referee",
+      "max_turn_ms": [
+        26.57,
+        26.59
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "longest_team_idle_by_100": [
+        61,
+        57
+      ],
+      "final_passes": [
+        2,
+        1,
+        0,
+        4
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 715031772,
+      "seat": 0,
+      "won": true,
+      "turns": 174,
+      "end": "referee",
+      "max_turn_ms": [
+        26.56,
+        26.57
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        2,
+        0,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        33,
+        25
+      ],
+      "final_passes": [
+        12,
+        2,
+        0,
+        8
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 715031772,
+      "seat": 1,
+      "won": true,
+      "turns": 198,
+      "end": "referee",
+      "max_turn_ms": [
+        31.62,
+        26.64
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        0,
+        4,
+        5,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        42,
+        30
+      ],
+      "final_passes": [
+        1,
+        8,
+        12,
+        0
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 747362473,
+      "seat": 0,
+      "won": true,
+      "turns": 241,
+      "end": "referee",
+      "max_turn_ms": [
+        26.54,
+        32.48
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        4,
+        3,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        51,
+        58
+      ],
+      "final_passes": [
+        1,
+        8,
+        4,
+        1
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 747362473,
+      "seat": 1,
+      "won": true,
+      "turns": 326,
+      "end": "referee",
+      "max_turn_ms": [
+        26.54,
+        28.87
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        0,
+        4,
+        1,
+        6
+      ],
+      "longest_team_idle_by_100": [
+        32,
+        29
+      ],
+      "final_passes": [
+        0,
+        11,
+        2,
+        15
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 747362473,
+      "seat": 0,
+      "won": true,
+      "turns": 369,
+      "end": "referee",
+      "max_turn_ms": [
+        26.53,
+        26.81
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        3,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        27,
+        29
+      ],
+      "final_passes": [
+        14,
+        3,
+        0,
+        9
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 747362473,
+      "seat": 1,
+      "won": false,
+      "turns": 421,
+      "end": "referee",
+      "max_turn_ms": [
+        30.98,
+        26.69
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        2,
+        1,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        43,
+        29
+      ],
+      "final_passes": [
+        15,
+        5,
+        3,
+        14
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 822585058,
+      "seat": 0,
+      "won": true,
+      "turns": 292,
+      "end": "referee",
+      "max_turn_ms": [
+        26.54,
+        30.95
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        2,
+        1,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        47,
+        65
+      ],
+      "final_passes": [
+        18,
+        2,
+        6,
+        3
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 822585058,
+      "seat": 1,
+      "won": true,
+      "turns": 247,
+      "end": "referee",
+      "max_turn_ms": [
+        30.94,
+        26.64
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        5,
+        0,
+        6
+      ],
+      "longest_team_idle_by_100": [
+        39,
+        38
+      ],
+      "final_passes": [
+        1,
+        8,
+        0,
+        11
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1494538172,
+      "seat": 0,
+      "won": true,
+      "turns": 161,
+      "end": "referee",
+      "max_turn_ms": [
+        31.07,
+        31.07
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        7,
+        4,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        21,
+        40
+      ],
+      "final_passes": [
+        1,
+        9,
+        4,
+        0
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 822585058,
+      "seat": 0,
+      "won": true,
+      "turns": 383,
+      "end": "referee",
+      "max_turn_ms": [
+        27.98,
+        26.85
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        0,
+        5,
+        0,
+        6
+      ],
+      "longest_team_idle_by_100": [
+        46,
+        33
+      ],
+      "final_passes": [
+        2,
+        18,
+        1,
+        15
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 822585058,
+      "seat": 1,
+      "won": true,
+      "turns": 320,
+      "end": "referee",
+      "max_turn_ms": [
+        27.77,
+        26.94
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        4,
+        3,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        48,
+        79
+      ],
+      "final_passes": [
+        1,
+        12,
+        18,
+        1
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1494538172,
+      "seat": 1,
+      "won": true,
+      "turns": 228,
+      "end": "referee",
+      "max_turn_ms": [
+        31.0,
+        26.54
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        4,
+        6,
+        1
+      ],
+      "longest_team_idle_by_100": [
+        36,
+        23
+      ],
+      "final_passes": [
+        3,
+        6,
+        12,
+        3
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1494538172,
+      "seat": 0,
+      "won": true,
+      "turns": 233,
+      "end": "referee",
+      "max_turn_ms": [
+        26.73,
+        26.57
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        5,
+        1,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        27,
+        21
+      ],
+      "final_passes": [
+        2,
+        12,
+        4,
+        9
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1299439533,
+      "seat": 0,
+      "won": true,
+      "turns": 161,
+      "end": "referee",
+      "max_turn_ms": [
+        26.45,
+        31.28
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        2,
+        7,
+        6,
+        2
+      ],
+      "longest_team_idle_by_100": [
+        20,
+        22
+      ],
+      "final_passes": [
+        2,
+        12,
+        8,
+        2
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1494538172,
+      "seat": 1,
+      "won": true,
+      "turns": 236,
+      "end": "referee",
+      "max_turn_ms": [
+        26.46,
+        26.56
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        5,
+        1,
+        6
+      ],
+      "longest_team_idle_by_100": [
+        45,
+        40
+      ],
+      "final_passes": [
+        2,
+        5,
+        2,
+        12
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1299439533,
+      "seat": 0,
+      "won": true,
+      "turns": 130,
+      "end": "referee",
+      "max_turn_ms": [
+        26.54,
+        26.53
+      ],
+      "reason": "checkpoint_timeout",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        1,
+        0,
+        2
+      ],
+      "longest_team_idle_by_100": [
+        39,
+        71
+      ],
+      "final_passes": [
+        5,
+        1,
+        0,
+        2
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1299439533,
+      "seat": 1,
+      "won": true,
+      "turns": 222,
+      "end": "referee",
+      "max_turn_ms": [
+        31.03,
+        26.77
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        5,
+        2,
+        5,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        35,
+        33
+      ],
+      "final_passes": [
+        11,
+        4,
+        12,
+        0
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1299439533,
+      "seat": 1,
+      "won": true,
+      "turns": 230,
+      "end": "referee",
+      "max_turn_ms": [
+        26.7,
+        26.61
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        0,
+        3,
+        0,
+        5
+      ],
+      "longest_team_idle_by_100": [
+        61,
+        40
+      ],
+      "final_passes": [
+        0,
+        11,
+        0,
+        12
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1316489698,
+      "seat": 0,
+      "won": true,
+      "turns": 303,
+      "end": "referee",
+      "max_turn_ms": [
+        26.48,
+        30.97
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        1,
+        1,
+        3
+      ],
+      "longest_team_idle_by_100": [
+        34,
+        46
+      ],
+      "final_passes": [
+        15,
+        1,
+        2,
+        7
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1316489698,
+      "seat": 1,
+      "won": true,
+      "turns": 322,
+      "end": "referee",
+      "max_turn_ms": [
+        30.94,
+        26.76
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        3,
+        0,
+        0,
+        4
+      ],
+      "longest_team_idle_by_100": [
+        39,
+        29
+      ],
+      "final_passes": [
+        11,
+        1,
+        2,
+        15
+      ],
+      "opponent": "holdout_v20_budget"
+    },
+    {
+      "seed": 1316489698,
+      "seat": 0,
+      "won": true,
+      "turns": 315,
+      "end": "referee",
+      "max_turn_ms": [
+        26.66,
+        26.86
+      ],
+      "reason": "finish",
+      "measured_turns": 100,
+      "passes_by_100": [
+        4,
+        1,
+        0,
+        3
+      ],
+      "longest_team_idle_by_100": [
+        26,
+        37
+      ],
+      "final_passes": [
+        15,
+        1,
+        2,
+        9
+      ],
+      "opponent": "spar_sbv6"
+    },
+    {
+      "seed": 1316489698,
+      "seat": 1,
+      "won": false,
+      "turns": 500,
+      "end": "referee",
+      "max_turn_ms": [
+        29.34,
+        26.81
+      ],
+      "reason": "turn_limit",
+      "measured_turns": 100,
+      "passes_by_100": [
+        1,
+        4,
+        3,
+        0
+      ],
+      "longest_team_idle_by_100": [
+        49,
+        63
+      ],
+      "final_passes": [
+        7,
+        13,
+        11,
+        3
+      ],
+      "opponent": "spar_sbv6"
+    }
+  ]
+}

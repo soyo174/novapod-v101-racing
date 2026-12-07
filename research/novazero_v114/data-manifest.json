@@ -1,0 +1,117 @@
+{
+  "format": "flat IEEE-754 float16 binary, 550 values/record (1,100 bytes/sample)",
+  "record_layout": {
+    "0..223": "x_own[224] (OBS_DIM_V5 features from team 0 POV)",
+    "224..447": "x_opp[224] (OBS_DIM_V5 features from team 1 POV)",
+    "448..496": "pi_us[49]  (7x7 joint Nash+visit target over V5_KEEP7, -1 for illegal)",
+    "497..545": "pi_op[49]  (7x7 joint Nash+visit target over V5_KEEP7, -1 for illegal)",
+    "546": "v_mcts     (0.5*v_nash + 0.5*v_vis in [-1, 1])",
+    "547": "z          (true referee outcome +1 / -1)",
+    "548": "is_deep    (1.0 on deep_vis turns, 0.0 on fast_vis turns)",
+    "549": "turn       (1-based turn index)"
+  },
+  "anti_overfitting": "All 45 official eval seeds (eval_seeds_base25.json + eval_seeds_holdout20.json) are strictly excluded at map generation time; 30% of tracks are procedural random 3-6 CP tracks; zero sparring/holdout bots are ever used for training.",
+  "total_games": 175000,
+  "total_samples": 10722466,
+  "total_bytes": 11794712600,
+  "shards": [
+    {
+      "file": "gen1_20k.f16",
+      "bytes": 1405154300,
+      "samples": 1277413,
+      "rec_len": 550,
+      "dtype": "float16",
+      "sha256": "3570f5cc703e1191e370949769fdbcf0a40792fcc98d1ca2281aaab895500dc9",
+      "reproduce_cmd": "novazero_sp --weights w_gen0_v105_1.txt --out gen1_20k.f16 --games 20000 --threads 10 --fast-vis 64 --deep-vis 320 --deep-prob 0.25 --cf-prob 0.06"
+    },
+    {
+      "file": "gen2_25k_nash.f16",
+      "bytes": 1813301600,
+      "samples": 1648456,
+      "rec_len": 550,
+      "dtype": "float16",
+      "sha256": "19549c3d81cd076ed7967de1f09ae5bee606fe25f3b9b5f3a47cd3fe5859bd93",
+      "reproduce_cmd": "novazero_sp --weights nz_g1_nb3_5b_weights.txt --out gen2_25k_nash.f16 --games 25000 --threads 10 --fast-vis 96 --deep-vis 512 --deep-prob 0.25 --cf-prob 0.06"
+    },
+    {
+      "file": "gen3_30k_nash.f16",
+      "bytes": 2080012000,
+      "samples": 1890920,
+      "rec_len": 550,
+      "dtype": "float16",
+      "sha256": "15894a0c5e8363f47504c46895653903b9b8681672e0493372c702739254b976",
+      "reproduce_cmd": "novazero_sp --weights nz_g2_nb3_5b_weights.txt --out gen3_30k_nash.f16 --games 30000 --threads 10 --fast-vis 128 --deep-vis 640 --deep-prob 0.25 --cf-prob 0.06"
+    },
+    {
+      "file": "gen4_30k_clean.f16",
+      "bytes": 1989456700,
+      "samples": 1808597,
+      "rec_len": 550,
+      "dtype": "float16",
+      "sha256": "3f772c7c22b95ea5451bd0adbf0a7da98ca1fe497a36fd28a6d0ee78ca67c2d9",
+      "reproduce_cmd": "novazero_sp --weights nz_g3_nb3_5b_weights.txt --out gen4_30k_clean.f16 --games 30000 --threads 10 --fast-vis 128 --deep-vis 640 --deep-prob 0.25 --cf-prob 0.06 (single-fork zero-poison CF)"
+    },
+    {
+      "file": "gen5_35k_clean.f16",
+      "bytes": 2342698600,
+      "samples": 2129726,
+      "rec_len": 550,
+      "dtype": "float16",
+      "sha256": "6d9adb9027454b0f6f37e2cbc2f455a319e2343e6f90b092749cbee631ea7f9c",
+      "reproduce_cmd": "novazero_sp --weights nz_g4_nb3_5b_weights.txt --out gen5_35k_clean.f16 --games 35000 --threads 10 --fast-vis 192 --deep-vis 1024 --deep-prob 0.25 --cf-prob 0.06 (single-fork zero-poison CF)"
+    },
+    {
+      "file": "gen6_35k_v113.f16",
+      "bytes": 2164089400,
+      "samples": 1967354,
+      "rec_len": 550,
+      "dtype": "float16",
+      "sha256": "2a8f89dc5cf7d75b90aed7ff5b239da6edb00ae1f96b893c2b98fd3847c15f21",
+      "reproduce_cmd": "novazero_sp_v113 --weights nz_g5_nb3_5b_weights.txt --out gen6_35k_v113.f16 --games 35000 --threads 10 --fast-vis 256 --deep-vis 1024 --deep-prob 0.25 --cf-prob 0.06 --seed 202612089"
+    }
+  ],
+  "weights_included_in_git": [
+    {
+      "name": "nz_g1_nb3_5b",
+      "file": "research/novazero_v114/weights/nz_g1_nb3_5b_weights.txt",
+      "utf16_code_units": 71179,
+      "sha256": "88b954cb6761635342facf69f7d8fa5d1e393fd914fcad8f372df7e7007c54fe"
+    },
+    {
+      "name": "nz_g2_nb3_5b",
+      "file": "research/novazero_v114/weights/nz_g2_nb3_5b_weights.txt",
+      "utf16_code_units": 71149,
+      "sha256": "e9d698f6359415160a8a56d991973db0e5b1d0bced2fe2c0b013b5e4b5b81ffd"
+    },
+    {
+      "name": "nz_g3_nb3_5b",
+      "file": "research/novazero_v114/weights/nz_g3_nb3_5b_weights.txt",
+      "utf16_code_units": 71114,
+      "sha256": "3720b7207e2627f311f8cc6c0ccfa1aa384e1cd7d58d4b9576749414121e672a"
+    },
+    {
+      "name": "nz_g4_nb3_5b",
+      "file": "research/novazero_v114/weights/nz_g4_nb3_5b_weights.txt",
+      "utf16_code_units": 71046,
+      "sha256": "6794c5f99a03340568ad5ac11931b7c3cf15d30168064cc54ffc8d497f96ab42"
+    },
+    {
+      "name": "nz_g5_nb3_5b",
+      "file": "research/novazero_v114/weights/nz_g5_nb3_5b_weights.txt",
+      "utf16_code_units": 71006,
+      "sha256": "210a4ec5379ce740e1506cba52871ab3a58c5f1d5ba340ee4bea6838a648722c"
+    },
+    {
+      "name": "nz_g6_nb3_5b",
+      "file": "research/novazero_v114/weights/nz_g6_nb3_5b_weights.txt",
+      "utf16_code_units": 71014,
+      "sha256": "24ae144408cae7dbf5be961cfb304ec1b6a3b533c402432ac771ef6cd093581b"
+    },
+    {
+      "name": "nz_g5_nb3_l103_i15_p15_b16",
+      "file": "research/novazero_v114/weights/nz_g5_nb3_l103_i15_p15_b16_weights.txt",
+      "utf16_code_units": 68668,
+      "sha256": "aa07aa49aa626a87b6f7a900cbb223276075635cb2b77796bca19a99e2633d95"
+    }
+  ]
+}
