@@ -38,10 +38,14 @@
   {
     "file": "versions/novapod_v114_submit.cpp",
     "utf16_code_units": 99631,
-    "bytes": 243209,
-    "sha256": "ef87f6d7252f5655bd95162593c249be7f07462d58b77e30a5f1f918f606cb0c",
-    "cg_submission_id": null,
+    "bytes": 242868,
+    "sha256": "f80816a373489360412ea493dd19445d3a8cab1318579cb3d16411abd7bcb5b4",
+    "cg_submission_id": 41935363,
     "cg_vm_verified": true,
-    "description": "Gen-6 nb=3 (l79_i15_p15_v95_b16) + V114 (all 12 code-review fixes), 85% V20.0 / 85% sb_v65 / 60% sb_v66, CG VM PASS"
+    "description": "Gen-6 nb=3 (l79_i15_p15_v95_b16) + V114 (all 12 code-review fixes), 85% V20.0 / 85% sb_v65 / 60% sb_v66, CG VM PASS",
+    "version": "V114.1",
+    "utf16_len": 99913,
+    "quantization": "l0=79_i15_p15_v47_b16 (top1=33.67%, mse_z=0.76287)",
+    "status": "SUBMITTED (#41935363, CG GCC 11.2.0 VM PASS, bad=[], 20-turn mean=58.17ms max=58.23ms, all 16 review fixes)"
   }
 ]
