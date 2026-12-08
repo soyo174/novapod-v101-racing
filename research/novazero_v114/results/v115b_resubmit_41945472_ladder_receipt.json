@@ -1,0 +1,22 @@
+{
+  "submission_id": 41945472,
+  "baseline_submission_id": 41945268,
+  "language": "C++",
+  "puzzle": "mad-pod-racing",
+  "source_sha256": "677f40b967ec7411b39bc212de8837878dd9fa39bcea4977c2324c8c4617ac92",
+  "server_source_sha256": "677f40b967ec7411b39bc212de8837878dd9fa39bcea4977c2324c8c4617ac92",
+  "source_utf16": 99801,
+  "source_bytes": 242301,
+  "requested_at": "2026-12-08T13:25:22.338570+00:00",
+  "verified_at": "2026-12-08T13:25:26.287367+00:00",
+  "vm_test": {
+    "status": "previous_arena_source_verified",
+    "submission_id": 41942642,
+    "source_sha256": "677f40b967ec7411b39bc212de8837878dd9fa39bcea4977c2324c8c4617ac92",
+    "historical_settled_score": 53.21
+  },
+  "file": "versions/novapod_v115b_resubmit_41945472.cpp",
+  "original_submission_id": 41942642,
+  "original_repository_source": "versions/novapod_v115b_g7b_submit.cpp",
+  "reproduction": "HANDOFF_V114.md"
+}

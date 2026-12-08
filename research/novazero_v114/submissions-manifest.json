@@ -106,5 +106,17 @@
     "status": "SUBMITTED, server source verified, 80 local validation games completed without program timeouts",
     "receipt": "research/novazero_v114/results/v116_g8_trial_ladder_receipt.json",
     "reproduction": "research/novazero_v114/results/v116_g8_trial_training.json"
+  },
+  {
+    "file": "versions/novapod_v115b_resubmit_41945472.cpp",
+    "utf16_code_units": 99801,
+    "bytes": 242301,
+    "sha256": "677f40b967ec7411b39bc212de8837878dd9fa39bcea4977c2324c8c4617ac92",
+    "cg_submission_id": 41945472,
+    "version": "V115b",
+    "original_submission_id": 41942642,
+    "description": "Resubmission of the exact CodinGame source of V115b",
+    "status": "RESUBMITTED, server source verified against submission 41942642",
+    "receipt": "research/novazero_v114/results/v115b_resubmit_41945472_ladder_receipt.json"
   }
 ]

@@ -268,3 +268,7 @@ CodinGame 41945268 使用 2,048 局自博弈续训得到的 Gen-8 权重。包�
 ~~~bash
 g++ -std=gnu++17 -O3 -mavx2 -mfma -mbmi2 -finput-charset=UTF-8 versions/novapod_v116_g8_trial.cpp -o novapod_gen8
 ~~~
+
+## 11. V115b 重新提交
+
+CodinGame 41945472 使用原提交 41942642 在服务器存档的 C++ 源码。归档保留服务器的 LF 换行，代码规模为 99,801 个 UTF-16 单元。 [提交源码](versions/novapod_v115b_resubmit_41945472.cpp) [提交回执](research/novazero_v114/results/v115b_resubmit_41945472_ladder_receipt.json)
