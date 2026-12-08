@@ -1,0 +1,2202 @@
+{
+  "source": "versions/novapod_v115b_simd_opening_submit.cpp",
+  "source_sha256": "cb6c1130bee730394bc685507dd85ad61215657eb8a1fcf22b3d3f798b5ce6c0",
+  "host": {
+    "cpu": "AMD Ryzen 9 5900HX",
+    "compiler": "GCC 15.2.0 MinGW-w64",
+    "os": "Windows 11"
+  },
+  "engine_budget_ms": [
+    800,
+    60
+  ],
+  "seeds": [
+    1985499056,
+    560920412,
+    26352647,
+    1784485302
+  ],
+  "v69_source_sha256": "2618e54be8af8e7415e7ec28176dbeafaa7bc8c0e49035a2db3c0780ea1d28e5",
+  "compile_candidate": "g++ -std=gnu++17 -O3 -finput-charset=UTF-8 versions/novapod_v115b_simd_opening_submit.cpp -o novapod_v115b_opening",
+  "compile_referee": "go build -o legend-referee local/referee/referee.go",
+  "replay_sample_matches": "python local/series.py opening-v69-retest.json ./novapod_v115b_opening ./v69 --maps 4 --same-maps-as research/novazero_v114/results/v115b_simd_opening_validation.json --jobs 4 --active-turns 4 --referee ./legend-referee",
+  "opening_capacity": {
+    "summary": {
+      "old": {
+        "turns": 40,
+        "min_p50_max_wall_ms": [
+          382.6286,
+          412.869,
+          516.966
+        ],
+        "min_p50_max_iterations": [
+          71027,
+          71761.0,
+          73185
+        ],
+        "capacity_stops": 40,
+        "max_peak_working_set_mib": 67.88671875,
+        "max_private_commit_mib": 205.53125,
+        "max_edges_used": 3145708,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712
+      },
+      "fixed": {
+        "turns": 40,
+        "min_p50_max_wall_ms": [
+          792.0566,
+          792.0717999999999,
+          792.1115
+        ],
+        "min_p50_max_iterations": [
+          128314,
+          139465.0,
+          150002
+        ],
+        "capacity_stops": 0,
+        "max_peak_working_set_mib": 123.98828125,
+        "max_private_commit_mib": 234.125,
+        "max_edges_used": 6577516,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648
+      },
+      "stress": {
+        "turns": 6,
+        "min_p50_max_wall_ms": [
+          1352.0517,
+          1352.0626,
+          1352.0718
+        ],
+        "min_p50_max_iterations": [
+          235108,
+          246050.0,
+          247600
+        ],
+        "capacity_stops": 0,
+        "max_peak_working_set_mib": 200.70703125,
+        "max_private_commit_mib": 234.12109375,
+        "max_edges_used": 10876512,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648
+      }
+    },
+    "baseline": [
+      {
+        "seed": 1985499056,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71888,
+        "nodes": 71889,
+        "action": 9,
+        "search_ms": 423.983,
+        "wall_ms": 426.466,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70250496,
+        "private_commit_bytes": 215490560,
+        "capacity_stop": 1,
+        "commands": [
+          "-28938 -85317 200",
+          "-45754 -75841 200"
+        ]
+      },
+      {
+        "seed": 1985499056,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71735,
+        "nodes": 71736,
+        "action": 17,
+        "search_ms": 411.5865,
+        "wall_ms": 414.1467,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70148096,
+        "private_commit_bytes": 215482368,
+        "capacity_stop": 1,
+        "commands": [
+          "-11261 -90845 200",
+          "-18794 -89522 200"
+        ]
+      },
+      {
+        "seed": 560920412,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 72573,
+        "nodes": 72574,
+        "action": 10,
+        "search_ms": 403.1946,
+        "wall_ms": 405.5246,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70729728,
+        "private_commit_bytes": 215502848,
+        "capacity_stop": 1,
+        "commands": [
+          "-71391 -50669 200",
+          "-86809 5981 200"
+        ]
+      },
+      {
+        "seed": 560920412,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 72663,
+        "nodes": 72664,
+        "action": 8,
+        "search_ms": 414.5981,
+        "wall_ms": 416.9025,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70778880,
+        "private_commit_bytes": 215502848,
+        "capacity_stop": 1,
+        "commands": [
+          "-82552 33106 200",
+          "-85646 16493 200"
+        ]
+      },
+      {
+        "seed": 26352647,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71123,
+        "nodes": 71124,
+        "action": 9,
+        "search_ms": 381.1197,
+        "wall_ms": 383.5588,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69681152,
+        "private_commit_bytes": 215486464,
+        "capacity_stop": 1,
+        "commands": [
+          "75907 73516 200",
+          "86533 60326 200"
+        ]
+      },
+      {
+        "seed": 26352647,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71438,
+        "nodes": 71439,
+        "action": 17,
+        "search_ms": 385.4293,
+        "wall_ms": 387.9215,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69902336,
+        "private_commit_bytes": 215502848,
+        "capacity_stop": 1,
+        "commands": [
+          "63416 84144 200",
+          "64648 84122 200"
+        ]
+      },
+      {
+        "seed": 1784485302,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71761,
+        "nodes": 71762,
+        "action": 9,
+        "search_ms": 403.9926,
+        "wall_ms": 406.3766,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70135808,
+        "private_commit_bytes": 215490560,
+        "capacity_stop": 1,
+        "commands": [
+          "-25662 -87701 200",
+          "-45738 -78075 200"
+        ]
+      },
+      {
+        "seed": 1784485302,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71574,
+        "nodes": 71575,
+        "action": 1,
+        "search_ms": 408.9674,
+        "wall_ms": 411.4677,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70021120,
+        "private_commit_bytes": 215482368,
+        "capacity_stop": 1,
+        "commands": [
+          "-50398 -75336 200",
+          "-62095 -64711 200"
+        ]
+      },
+      {
+        "seed": 1848898587,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71404,
+        "nodes": 71405,
+        "action": 18,
+        "search_ms": 458.3169,
+        "wall_ms": 460.9078,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69877760,
+        "private_commit_bytes": 215511040,
+        "capacity_stop": 1,
+        "commands": [
+          "87523 60831 200",
+          "95335 47127 200"
+        ]
+      },
+      {
+        "seed": 1848898587,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71527,
+        "nodes": 71528,
+        "action": 8,
+        "search_ms": 451.1734,
+        "wall_ms": 453.7574,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69955584,
+        "private_commit_bytes": 215482368,
+        "capacity_stop": 1,
+        "commands": [
+          "100475 -18384 200",
+          "100417 -15621 200"
+        ]
+      },
+      {
+        "seed": 1996287204,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 72265,
+        "nodes": 72266,
+        "action": 10,
+        "search_ms": 412.4555,
+        "wall_ms": 414.8417,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70508544,
+        "private_commit_bytes": 215502848,
+        "capacity_stop": 1,
+        "commands": [
+          "90399 54446 200",
+          "103399 -872 200"
+        ]
+      },
+      {
+        "seed": 1996287204,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 72538,
+        "nodes": 72539,
+        "action": 9,
+        "search_ms": 410.3524,
+        "wall_ms": 412.7309,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70696960,
+        "private_commit_bytes": 215502848,
+        "capacity_stop": 1,
+        "commands": [
+          "102770 16520 200",
+          "102309 -9474 200"
+        ]
+      },
+      {
+        "seed": 67928518,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 72278,
+        "nodes": 72279,
+        "action": 10,
+        "search_ms": 411.0679,
+        "wall_ms": 413.3384,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70553600,
+        "private_commit_bytes": 215511040,
+        "capacity_stop": 1,
+        "commands": [
+          "-67303 -56371 200",
+          "-89305 723 200"
+        ]
+      },
+      {
+        "seed": 67928518,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 72003,
+        "nodes": 72004,
+        "action": 9,
+        "search_ms": 401.7749,
+        "wall_ms": 404.2073,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70316032,
+        "private_commit_bytes": 215490560,
+        "capacity_stop": 1,
+        "commands": [
+          "-84205 -25080 200",
+          "-88872 13772 200"
+        ]
+      },
+      {
+        "seed": 1131740032,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 73185,
+        "nodes": 73186,
+        "action": 17,
+        "search_ms": 408.3058,
+        "wall_ms": 410.979,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 71184384,
+        "private_commit_bytes": 215486464,
+        "capacity_stop": 1,
+        "commands": [
+          "4584 -92665 200",
+          "-74113 -50618 200"
+        ]
+      },
+      {
+        "seed": 1131740032,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 72675,
+        "nodes": 72676,
+        "action": 41,
+        "search_ms": 420.2444,
+        "wall_ms": 422.9673,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70828032,
+        "private_commit_bytes": 215494656,
+        "capacity_stop": 1,
+        "commands": [
+          "85234 -53548 200",
+          "-88648 -17261 200"
+        ]
+      },
+      {
+        "seed": 1438059006,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71866,
+        "nodes": 71867,
+        "action": 9,
+        "search_ms": 408.2575,
+        "wall_ms": 410.5605,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70184960,
+        "private_commit_bytes": 215506944,
+        "capacity_stop": 1,
+        "commands": [
+          "102466 -21896 200",
+          "99405 -31317 200"
+        ]
+      },
+      {
+        "seed": 1438059006,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 72014,
+        "nodes": 72015,
+        "action": 1,
+        "search_ms": 410.7696,
+        "wall_ms": 413.0071,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70320128,
+        "private_commit_bytes": 215502848,
+        "capacity_stop": 1,
+        "commands": [
+          "85690 -56939 200",
+          "95296 -40191 200"
+        ]
+      },
+      {
+        "seed": 604432232,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71139,
+        "nodes": 71140,
+        "action": 9,
+        "search_ms": 409.6859,
+        "wall_ms": 411.9892,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69709824,
+        "private_commit_bytes": 215515136,
+        "capacity_stop": 1,
+        "commands": [
+          "-62930 69749 200",
+          "-50741 81189 200"
+        ]
+      },
+      {
+        "seed": 604432232,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71843,
+        "nodes": 71844,
+        "action": 1,
+        "search_ms": 386.9403,
+        "wall_ms": 389.2802,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70180864,
+        "private_commit_bytes": 215506944,
+        "capacity_stop": 1,
+        "commands": [
+          "-37762 90362 200",
+          "-37091 89905 200"
+        ]
+      },
+      {
+        "seed": 696854356,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71395,
+        "nodes": 71396,
+        "action": 9,
+        "search_ms": 395.8002,
+        "wall_ms": 398.1339,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69877760,
+        "private_commit_bytes": 215502848,
+        "capacity_stop": 1,
+        "commands": [
+          "102447 -22054 200",
+          "99366 -31488 200"
+        ]
+      },
+      {
+        "seed": 696854356,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71866,
+        "nodes": 71867,
+        "action": 1,
+        "search_ms": 394.3549,
+        "wall_ms": 396.7996,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70201344,
+        "private_commit_bytes": 215486464,
+        "capacity_stop": 1,
+        "commands": [
+          "85641 -57046 200",
+          "95227 -40389 200"
+        ]
+      },
+      {
+        "seed": 1212247273,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71761,
+        "nodes": 71762,
+        "action": 9,
+        "search_ms": 414.3781,
+        "wall_ms": 417.0991,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70115328,
+        "private_commit_bytes": 215506944,
+        "capacity_stop": 1,
+        "commands": [
+          "102400 -288 200",
+          "100711 -12682 200"
+        ]
+      },
+      {
+        "seed": 1212247273,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71201,
+        "nodes": 71202,
+        "action": 290,
+        "search_ms": 395.386,
+        "wall_ms": 397.7478,
+        "edge_slots": 3145708,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69758976,
+        "private_commit_bytes": 215482368,
+        "capacity_stop": 1,
+        "commands": [
+          "102284 11999 200",
+          "101305 -9316 200"
+        ]
+      },
+      {
+        "seed": 1053006291,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71772,
+        "nodes": 71773,
+        "action": 9,
+        "search_ms": 390.4369,
+        "wall_ms": 392.7988,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70184960,
+        "private_commit_bytes": 215502848,
+        "capacity_stop": 1,
+        "commands": [
+          "102341 -824 200",
+          "100589 -13162 200"
+        ]
+      },
+      {
+        "seed": 1053006291,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71375,
+        "nodes": 71376,
+        "action": 290,
+        "search_ms": 380.2917,
+        "wall_ms": 382.6286,
+        "edge_slots": 3145708,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69861376,
+        "private_commit_bytes": 215506944,
+        "capacity_stop": 1,
+        "commands": [
+          "102300 11410 200",
+          "101211 -9746 200"
+        ]
+      },
+      {
+        "seed": 515585028,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71986,
+        "nodes": 71987,
+        "action": 9,
+        "search_ms": 434.4539,
+        "wall_ms": 437.267,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70291456,
+        "private_commit_bytes": 215498752,
+        "capacity_stop": 1,
+        "commands": [
+          "-75720 44168 200",
+          "-72547 50317 200"
+        ]
+      },
+      {
+        "seed": 515585028,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71681,
+        "nodes": 71682,
+        "action": 9,
+        "search_ms": 434.9251,
+        "wall_ms": 437.7781,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70107136,
+        "private_commit_bytes": 215498752,
+        "capacity_stop": 1,
+        "commands": [
+          "-78310 37791 200",
+          "-68852 56124 200"
+        ]
+      },
+      {
+        "seed": 944131601,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71027,
+        "nodes": 71028,
+        "action": 18,
+        "search_ms": 440.0343,
+        "wall_ms": 442.3665,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69664768,
+        "private_commit_bytes": 215506944,
+        "capacity_stop": 1,
+        "commands": [
+          "82170 68457 200",
+          "90889 56902 200"
+        ]
+      },
+      {
+        "seed": 944131601,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71137,
+        "nodes": 71138,
+        "action": 8,
+        "search_ms": 403.4443,
+        "wall_ms": 405.7706,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69738496,
+        "private_commit_bytes": 215498752,
+        "capacity_stop": 1,
+        "commands": [
+          "104287 -9855 200",
+          "104326 -3427 200"
+        ]
+      },
+      {
+        "seed": 296328092,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71388,
+        "nodes": 71389,
+        "action": 9,
+        "search_ms": 408.6562,
+        "wall_ms": 411.499,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69873664,
+        "private_commit_bytes": 215482368,
+        "capacity_stop": 1,
+        "commands": [
+          "95431 -30824 200",
+          "89723 -42394 200"
+        ]
+      },
+      {
+        "seed": 296328092,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71806,
+        "nodes": 71807,
+        "action": 1,
+        "search_ms": 427.0629,
+        "wall_ms": 429.5893,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70221824,
+        "private_commit_bytes": 215506944,
+        "capacity_stop": 1,
+        "commands": [
+          "76245 -61305 200",
+          "82498 -52799 200"
+        ]
+      },
+      {
+        "seed": 1026145440,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71155,
+        "nodes": 71156,
+        "action": 9,
+        "search_ms": 513.8716,
+        "wall_ms": 516.966,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69713920,
+        "private_commit_bytes": 215478272,
+        "capacity_stop": 1,
+        "commands": [
+          "-62265 70511 200",
+          "-49913 81857 200"
+        ]
+      },
+      {
+        "seed": 1026145440,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 72257,
+        "nodes": 72258,
+        "action": 1,
+        "search_ms": 486.0162,
+        "wall_ms": 489.9037,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70524928,
+        "private_commit_bytes": 215506944,
+        "capacity_stop": 1,
+        "commands": [
+          "-36945 90823 200",
+          "-36101 90456 200"
+        ]
+      },
+      {
+        "seed": 771293245,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71918,
+        "nodes": 71919,
+        "action": 9,
+        "search_ms": 425.2567,
+        "wall_ms": 427.5724,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70270976,
+        "private_commit_bytes": 215486464,
+        "capacity_stop": 1,
+        "commands": [
+          "-28794 -85417 200",
+          "-45745 -75887 200"
+        ]
+      },
+      {
+        "seed": 771293245,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71541,
+        "nodes": 71542,
+        "action": 17,
+        "search_ms": 411.4609,
+        "wall_ms": 413.763,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70000640,
+        "private_commit_bytes": 215506944,
+        "capacity_stop": 1,
+        "commands": [
+          "-10976 -90944 200",
+          "-18907 -89520 200"
+        ]
+      },
+      {
+        "seed": 1544254880,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71836,
+        "nodes": 71837,
+        "action": 18,
+        "search_ms": 449.5486,
+        "wall_ms": 452.0401,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70246400,
+        "private_commit_bytes": 215506944,
+        "capacity_stop": 1,
+        "commands": [
+          "-89750 -7782 200",
+          "-90526 6280 200"
+        ]
+      },
+      {
+        "seed": 1544254880,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71267,
+        "nodes": 71268,
+        "action": 8,
+        "search_ms": 426.0078,
+        "wall_ms": 428.532,
+        "edge_slots": 3145670,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 69791744,
+        "private_commit_bytes": 215511040,
+        "capacity_stop": 1,
+        "commands": [
+          "-64008 69758 200",
+          "-68349 63609 200"
+        ]
+      },
+      {
+        "seed": 2079305070,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 71522,
+        "nodes": 71523,
+        "action": 9,
+        "search_ms": 393.2585,
+        "wall_ms": 395.5571,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70025216,
+        "private_commit_bytes": 215506944,
+        "capacity_stop": 1,
+        "commands": [
+          "-7706 100009 200",
+          "11435 102263 200"
+        ]
+      },
+      {
+        "seed": 2079305070,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 71690,
+        "nodes": 71691,
+        "action": 1,
+        "search_ms": 401.7778,
+        "wall_ms": 404.4087,
+        "edge_slots": 3145696,
+        "edge_capacity": 3145728,
+        "node_capacity": 131072,
+        "bytes_per_node": 712,
+        "peak_working_set_bytes": 70111232,
+        "private_commit_bytes": 215502848,
+        "capacity_stop": 1,
+        "commands": [
+          "22480 102226 200",
+          "29843 100554 200"
+        ]
+      }
+    ],
+    "fixed": [
+      {
+        "seed": 1985499056,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 137534,
+        "nodes": 137535,
+        "action": 9,
+        "search_ms": 789.6141,
+        "wall_ms": 792.0793,
+        "edge_slots": 6033030,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 119799808,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "-28938 -85317 200",
+          "-45754 -75841 200"
+        ]
+      },
+      {
+        "seed": 1985499056,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 143778,
+        "nodes": 143779,
+        "action": 17,
+        "search_ms": 789.554,
+        "wall_ms": 792.0782,
+        "edge_slots": 6310624,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 124940288,
+        "private_commit_bytes": 245493760,
+        "capacity_stop": 0,
+        "commands": [
+          "-11261 -90845 200",
+          "-18794 -89522 200"
+        ]
+      },
+      {
+        "seed": 560920412,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 141288,
+        "nodes": 141289,
+        "action": 10,
+        "search_ms": 789.7533,
+        "wall_ms": 792.0792,
+        "edge_slots": 6160416,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 122695680,
+        "private_commit_bytes": 245469184,
+        "capacity_stop": 0,
+        "commands": [
+          "-71391 -50669 200",
+          "-86809 5981 200"
+        ]
+      },
+      {
+        "seed": 560920412,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 142182,
+        "nodes": 142183,
+        "action": 8,
+        "search_ms": 789.7971,
+        "wall_ms": 792.0601,
+        "edge_slots": 6207712,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 123498496,
+        "private_commit_bytes": 245485568,
+        "capacity_stop": 0,
+        "commands": [
+          "-82552 33106 200",
+          "-85646 16493 200"
+        ]
+      },
+      {
+        "seed": 26352647,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 138968,
+        "nodes": 138969,
+        "action": 9,
+        "search_ms": 789.6407,
+        "wall_ms": 792.0604,
+        "edge_slots": 6144710,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 121139200,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "75907 73516 200",
+          "86533 60326 200"
+        ]
+      },
+      {
+        "seed": 26352647,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 145674,
+        "nodes": 145675,
+        "action": 17,
+        "search_ms": 789.7759,
+        "wall_ms": 792.0655,
+        "edge_slots": 6375750,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 126418944,
+        "private_commit_bytes": 245473280,
+        "capacity_stop": 0,
+        "commands": [
+          "63416 84144 200",
+          "64648 84122 200"
+        ]
+      },
+      {
+        "seed": 1784485302,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 128314,
+        "nodes": 128315,
+        "action": 9,
+        "search_ms": 789.6432,
+        "wall_ms": 792.0776,
+        "edge_slots": 5606560,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 112095232,
+        "private_commit_bytes": 245469184,
+        "capacity_stop": 0,
+        "commands": [
+          "-25662 -87701 200",
+          "-45738 -78075 200"
+        ]
+      },
+      {
+        "seed": 1784485302,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 128912,
+        "nodes": 128913,
+        "action": 1,
+        "search_ms": 789.7644,
+        "wall_ms": 792.0726,
+        "edge_slots": 5682464,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 112734208,
+        "private_commit_bytes": 245465088,
+        "capacity_stop": 0,
+        "commands": [
+          "-50398 -75336 200",
+          "-62095 -64711 200"
+        ]
+      },
+      {
+        "seed": 1848898587,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 142272,
+        "nodes": 142273,
+        "action": 18,
+        "search_ms": 789.6354,
+        "wall_ms": 792.0575,
+        "edge_slots": 6239008,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 123670528,
+        "private_commit_bytes": 245473280,
+        "capacity_stop": 0,
+        "commands": [
+          "87523 60831 200",
+          "95335 47127 200"
+        ]
+      },
+      {
+        "seed": 1848898587,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 140876,
+        "nodes": 140877,
+        "action": 8,
+        "search_ms": 789.8081,
+        "wall_ms": 792.1021,
+        "edge_slots": 6178528,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 122503168,
+        "private_commit_bytes": 245493760,
+        "capacity_stop": 0,
+        "commands": [
+          "100475 -18384 200",
+          "100417 -15621 200"
+        ]
+      },
+      {
+        "seed": 1996287204,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 140408,
+        "nodes": 140409,
+        "action": 10,
+        "search_ms": 789.6102,
+        "wall_ms": 792.0583,
+        "edge_slots": 6118534,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 121974784,
+        "private_commit_bytes": 245497856,
+        "capacity_stop": 0,
+        "commands": [
+          "90399 54446 200",
+          "103399 -872 200"
+        ]
+      },
+      {
+        "seed": 1996287204,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 140512,
+        "nodes": 140513,
+        "action": 8,
+        "search_ms": 789.6917,
+        "wall_ms": 792.0579,
+        "edge_slots": 6098758,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 121999360,
+        "private_commit_bytes": 245465088,
+        "capacity_stop": 0,
+        "commands": [
+          "97141 -31536 200",
+          "102309 -9474 200"
+        ]
+      },
+      {
+        "seed": 67928518,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 140292,
+        "nodes": 140293,
+        "action": 10,
+        "search_ms": 789.6147,
+        "wall_ms": 792.1115,
+        "edge_slots": 6127776,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 121921536,
+        "private_commit_bytes": 245485568,
+        "capacity_stop": 0,
+        "commands": [
+          "-67303 -56371 200",
+          "-89305 723 200"
+        ]
+      },
+      {
+        "seed": 67928518,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 141222,
+        "nodes": 141223,
+        "action": 9,
+        "search_ms": 789.6669,
+        "wall_ms": 792.0665,
+        "edge_slots": 6156512,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 122687488,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "-84205 -25080 200",
+          "-88872 13772 200"
+        ]
+      },
+      {
+        "seed": 1131740032,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 144168,
+        "nodes": 144169,
+        "action": 17,
+        "search_ms": 789.2827,
+        "wall_ms": 792.1005,
+        "edge_slots": 6200224,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 124715008,
+        "private_commit_bytes": 245485568,
+        "capacity_stop": 0,
+        "commands": [
+          "4584 -92665 200",
+          "-74113 -50618 200"
+        ]
+      },
+      {
+        "seed": 1131740032,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 140836,
+        "nodes": 140837,
+        "action": 41,
+        "search_ms": 789.75,
+        "wall_ms": 792.0738,
+        "edge_slots": 6060128,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 122023936,
+        "private_commit_bytes": 245497856,
+        "capacity_stop": 0,
+        "commands": [
+          "85234 -53548 200",
+          "-88648 -17261 200"
+        ]
+      },
+      {
+        "seed": 1438059006,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 133076,
+        "nodes": 133077,
+        "action": 9,
+        "search_ms": 789.1678,
+        "wall_ms": 792.071,
+        "edge_slots": 5787168,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 115863552,
+        "private_commit_bytes": 245481472,
+        "capacity_stop": 0,
+        "commands": [
+          "102466 -21896 200",
+          "99405 -31317 200"
+        ]
+      },
+      {
+        "seed": 1438059006,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 138222,
+        "nodes": 138223,
+        "action": 1,
+        "search_ms": 789.7906,
+        "wall_ms": 792.0656,
+        "edge_slots": 6061792,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 120340480,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "85690 -56939 200",
+          "95296 -40191 200"
+        ]
+      },
+      {
+        "seed": 604432232,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 138498,
+        "nodes": 138499,
+        "action": 9,
+        "search_ms": 789.7771,
+        "wall_ms": 792.0825,
+        "edge_slots": 6100678,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 120643584,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "-62930 69749 200",
+          "-50741 81189 200"
+        ]
+      },
+      {
+        "seed": 604432232,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 143724,
+        "nodes": 143725,
+        "action": 1,
+        "search_ms": 789.6774,
+        "wall_ms": 792.0566,
+        "edge_slots": 6319264,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 124948480,
+        "private_commit_bytes": 245473280,
+        "capacity_stop": 0,
+        "commands": [
+          "-37762 90362 200",
+          "-37091 89905 200"
+        ]
+      },
+      {
+        "seed": 696854356,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 135848,
+        "nodes": 135849,
+        "action": 9,
+        "search_ms": 789.766,
+        "wall_ms": 792.0784,
+        "edge_slots": 5911968,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 118190080,
+        "private_commit_bytes": 245497856,
+        "capacity_stop": 0,
+        "commands": [
+          "102447 -22054 200",
+          "99366 -31488 200"
+        ]
+      },
+      {
+        "seed": 696854356,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 139962,
+        "nodes": 139963,
+        "action": 1,
+        "search_ms": 789.8602,
+        "wall_ms": 792.0668,
+        "edge_slots": 6122528,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 121688064,
+        "private_commit_bytes": 245477376,
+        "capacity_stop": 0,
+        "commands": [
+          "85641 -57046 200",
+          "95227 -40389 200"
+        ]
+      },
+      {
+        "seed": 1212247273,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 141804,
+        "nodes": 141805,
+        "action": 9,
+        "search_ms": 789.6543,
+        "wall_ms": 792.1055,
+        "edge_slots": 6187014,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 123162624,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "102400 -288 200",
+          "100711 -12682 200"
+        ]
+      },
+      {
+        "seed": 1212247273,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 140252,
+        "nodes": 140253,
+        "action": 290,
+        "search_ms": 789.673,
+        "wall_ms": 792.0702,
+        "edge_slots": 6137260,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 121950208,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "102284 11999 200",
+          "101305 -9316 200"
+        ]
+      },
+      {
+        "seed": 1053006291,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 141708,
+        "nodes": 141709,
+        "action": 9,
+        "search_ms": 789.7128,
+        "wall_ms": 792.0652,
+        "edge_slots": 6196230,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 123052032,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "102341 -824 200",
+          "100589 -13162 200"
+        ]
+      },
+      {
+        "seed": 1053006291,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 150002,
+        "nodes": 150003,
+        "action": 290,
+        "search_ms": 789.7826,
+        "wall_ms": 792.0655,
+        "edge_slots": 6577516,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 130011136,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "102300 11410 200",
+          "101211 -9746 200"
+        ]
+      },
+      {
+        "seed": 515585028,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 131106,
+        "nodes": 131107,
+        "action": 10,
+        "search_ms": 789.6941,
+        "wall_ms": 792.0608,
+        "edge_slots": 5696390,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 114270208,
+        "private_commit_bytes": 245493760,
+        "capacity_stop": 0,
+        "commands": [
+          "-84970 -3324 200",
+          "-72547 50317 200"
+        ]
+      },
+      {
+        "seed": 515585028,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 134556,
+        "nodes": 134557,
+        "action": 9,
+        "search_ms": 789.7588,
+        "wall_ms": 792.0618,
+        "edge_slots": 5878598,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 117248000,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "-78310 37791 200",
+          "-68852 56124 200"
+        ]
+      },
+      {
+        "seed": 944131601,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 130866,
+        "nodes": 130867,
+        "action": 18,
+        "search_ms": 789.7333,
+        "wall_ms": 792.0911,
+        "edge_slots": 5791264,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 114462720,
+        "private_commit_bytes": 245477376,
+        "capacity_stop": 0,
+        "commands": [
+          "82170 68457 200",
+          "90889 56902 200"
+        ]
+      },
+      {
+        "seed": 944131601,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 138826,
+        "nodes": 138827,
+        "action": 8,
+        "search_ms": 789.766,
+        "wall_ms": 792.0667,
+        "edge_slots": 6104352,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 120819712,
+        "private_commit_bytes": 245481472,
+        "capacity_stop": 0,
+        "commands": [
+          "104287 -9855 200",
+          "104326 -3427 200"
+        ]
+      },
+      {
+        "seed": 296328092,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 137724,
+        "nodes": 137725,
+        "action": 9,
+        "search_ms": 789.6893,
+        "wall_ms": 792.0656,
+        "edge_slots": 6082374,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 120086528,
+        "private_commit_bytes": 245497856,
+        "capacity_stop": 0,
+        "commands": [
+          "95431 -30824 200",
+          "89723 -42394 200"
+        ]
+      },
+      {
+        "seed": 296328092,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 137426,
+        "nodes": 137427,
+        "action": 1,
+        "search_ms": 789.7019,
+        "wall_ms": 792.1088,
+        "edge_slots": 6031046,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 119652352,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "76245 -61305 200",
+          "82498 -52799 200"
+        ]
+      },
+      {
+        "seed": 1026145440,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 135970,
+        "nodes": 135971,
+        "action": 9,
+        "search_ms": 789.771,
+        "wall_ms": 792.0751,
+        "edge_slots": 6000006,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 118595584,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "-62265 70511 200",
+          "-49913 81857 200"
+        ]
+      },
+      {
+        "seed": 1026145440,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 138340,
+        "nodes": 138341,
+        "action": 1,
+        "search_ms": 789.7257,
+        "wall_ms": 792.0747,
+        "edge_slots": 6068960,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 120459264,
+        "private_commit_bytes": 245477376,
+        "capacity_stop": 0,
+        "commands": [
+          "-36945 90823 200",
+          "-36101 90456 200"
+        ]
+      },
+      {
+        "seed": 771293245,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 140364,
+        "nodes": 140365,
+        "action": 9,
+        "search_ms": 789.4622,
+        "wall_ms": 792.104,
+        "edge_slots": 6165830,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 122122240,
+        "private_commit_bytes": 245477376,
+        "capacity_stop": 0,
+        "commands": [
+          "-28794 -85417 200",
+          "-45745 -75887 200"
+        ]
+      },
+      {
+        "seed": 771293245,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 143412,
+        "nodes": 143413,
+        "action": 17,
+        "search_ms": 789.4443,
+        "wall_ms": 792.0895,
+        "edge_slots": 6276192,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 124514304,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "-10976 -90944 200",
+          "-18907 -89520 200"
+        ]
+      },
+      {
+        "seed": 1544254880,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 130498,
+        "nodes": 130499,
+        "action": 18,
+        "search_ms": 789.4795,
+        "wall_ms": 792.0698,
+        "edge_slots": 5743878,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 114040832,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "-89750 -7782 200",
+          "-90526 6280 200"
+        ]
+      },
+      {
+        "seed": 1544254880,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 132688,
+        "nodes": 132689,
+        "action": 9,
+        "search_ms": 789.4033,
+        "wall_ms": 792.0737,
+        "edge_slots": 5828934,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 115781632,
+        "private_commit_bytes": 245477376,
+        "capacity_stop": 0,
+        "commands": [
+          "-86770 27062 200",
+          "-68349 63609 200"
+        ]
+      },
+      {
+        "seed": 2079305070,
+        "seat": 0,
+        "budget_ms": 800,
+        "iterations": 134720,
+        "nodes": 134721,
+        "action": 105,
+        "search_ms": 789.7905,
+        "wall_ms": 792.0769,
+        "edge_slots": 5920096,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 117510144,
+        "private_commit_bytes": 245477376,
+        "capacity_stop": 0,
+        "commands": [
+          "-7706 100009 200",
+          "4075 101876 200"
+        ]
+      },
+      {
+        "seed": 2079305070,
+        "seat": 1,
+        "budget_ms": 800,
+        "iterations": 133574,
+        "nodes": 133575,
+        "action": 1,
+        "search_ms": 789.8087,
+        "wall_ms": 792.0589,
+        "edge_slots": 5890464,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 116625408,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "22480 102226 200",
+          "29843 100554 200"
+        ]
+      }
+    ],
+    "stress": [
+      {
+        "seed": 1053006291,
+        "seat": 1,
+        "budget_ms": 1360,
+        "iterations": 246014,
+        "nodes": 246015,
+        "action": 290,
+        "search_ms": 1349.7945,
+        "wall_ms": 1352.0718,
+        "edge_slots": 10788460,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 209096704,
+        "private_commit_bytes": 245477376,
+        "capacity_stop": 0,
+        "commands": [
+          "102300 11410 200",
+          "101211 -9746 200"
+        ]
+      },
+      {
+        "seed": 26352647,
+        "seat": 1,
+        "budget_ms": 1360,
+        "iterations": 246086,
+        "nodes": 246087,
+        "action": 17,
+        "search_ms": 1349.244,
+        "wall_ms": 1352.0657,
+        "edge_slots": 10796614,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 209195008,
+        "private_commit_bytes": 245485568,
+        "capacity_stop": 0,
+        "commands": [
+          "63416 84144 200",
+          "64648 84122 200"
+        ]
+      },
+      {
+        "seed": 604432232,
+        "seat": 1,
+        "budget_ms": 1360,
+        "iterations": 247600,
+        "nodes": 247601,
+        "action": 1,
+        "search_ms": 1349.7277,
+        "wall_ms": 1352.0544,
+        "edge_slots": 10876512,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 210456576,
+        "private_commit_bytes": 245493760,
+        "capacity_stop": 0,
+        "commands": [
+          "-37762 90362 200",
+          "-37091 89905 200"
+        ]
+      },
+      {
+        "seed": 1985499056,
+        "seat": 1,
+        "budget_ms": 1360,
+        "iterations": 246238,
+        "nodes": 246239,
+        "action": 17,
+        "search_ms": 1349.73,
+        "wall_ms": 1352.0611,
+        "edge_slots": 10772256,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 209178624,
+        "private_commit_bytes": 245485568,
+        "capacity_stop": 0,
+        "commands": [
+          "-11261 -90845 200",
+          "-18794 -89522 200"
+        ]
+      },
+      {
+        "seed": 771293245,
+        "seat": 1,
+        "budget_ms": 1360,
+        "iterations": 235108,
+        "nodes": 235109,
+        "action": 17,
+        "search_ms": 1349.602,
+        "wall_ms": 1352.0517,
+        "edge_slots": 10261152,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 199856128,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "-10976 -90944 200",
+          "-18907 -89520 200"
+        ]
+      },
+      {
+        "seed": 1848898587,
+        "seat": 0,
+        "budget_ms": 1360,
+        "iterations": 240488,
+        "nodes": 240489,
+        "action": 18,
+        "search_ms": 1349.7951,
+        "wall_ms": 1352.0641,
+        "edge_slots": 10545056,
+        "edge_capacity": 12582912,
+        "node_capacity": 262144,
+        "bytes_per_node": 648,
+        "peak_working_set_bytes": 204537856,
+        "private_commit_bytes": 245489664,
+        "capacity_stop": 0,
+        "commands": [
+          "87523 60831 200",
+          "95335 47127 200"
+        ]
+      }
+    ],
+    "candidate_source_sha256": "cb6c1130bee730394bc685507dd85ad61215657eb8a1fcf22b3d3f798b5ce6c0"
+  },
+  "reuse_at_fixed_iterations": {
+    "scenarios": 8,
+    "banked_turns": 2287,
+    "iterations_per_turn": 1536,
+    "exact_output_and_search_counts": true,
+    "search_p50_ms": [
+      7.5332,
+      7.6508
+    ],
+    "total_p50_ms": [
+      8.3737,
+      8.5404
+    ],
+    "paired_search_speedup_median": 0.9868823434733623
+  },
+  "simd_before_opening_fix": {
+    "baseline": {
+      "turns": 264,
+      "median_iterations": 9953.0,
+      "median_iter_per_ms": 181.25883424895116,
+      "median_total_ms": 56.09925,
+      "p95_total_ms": 56.199575,
+      "max_total_ms": 58.1583,
+      "max_first_ms": 449.8009
+    },
+    "simd": {
+      "turns": 264,
+      "median_iterations": 10735.0,
+      "median_iter_per_ms": 195.55785881396798,
+      "median_total_ms": 56.09295,
+      "p95_total_ms": 56.18164999999999,
+      "max_total_ms": 56.3302,
+      "max_first_ms": 435.1871
+    },
+    "production_candidate_sha256": "d3725b5a36f5aca9046088aaff2a0d5dc97ddbd222961ce7fd57d434a7e977c4",
+    "cpp_wall_clock_budget_ms": [
+      800,
+      60
+    ],
+    "partly_offline_observations": true
+  },
+  "sample_matches_vs_v69": {
+    "config": {
+      "candidate_sha256": "d0141952529cb46803ec61e0d8e07a7296baaf79d57758d8f6e4bbab2f2526d7",
+      "referee_sha256": "bf0e2c0a356bf6b141d946abdf25df3df17f513bccc57d598fac11efd8678982",
+      "opponent_sha256": {
+        "v69": "776db40a22034dab1afb51c7d72efbf29c19780d3bc303c18ab1b259cc7ce211"
+      },
+      "maps": 4,
+      "workers": 4,
+      "turn_ms": 75,
+      "first_turn_ms": 1000
+    },
+    "seeds": [
+      1985499056,
+      560920412,
+      26352647,
+      1784485302
+    ],
+    "matches": [
+      {
+        "seed": 1985499056,
+        "seat": 0,
+        "won": true,
+        "turns": 250,
+        "end": "referee",
+        "max_turn_ms": [
+          57.18,
+          62.15
+        ],
+        "reason": "finish",
+        "measured_turns": 100,
+        "passes_by_100": [
+          5,
+          1,
+          3,
+          0
+        ],
+        "longest_team_idle_by_100": [
+          33,
+          55
+        ],
+        "final_passes": [
+          9,
+          1,
+          6,
+          0
+        ],
+        "opponent": "v69"
+      },
+      {
+        "seed": 1985499056,
+        "seat": 1,
+        "won": false,
+        "turns": 273,
+        "end": "referee",
+        "max_turn_ms": [
+          61.88,
+          57.14
+        ],
+        "reason": "finish",
+        "measured_turns": 100,
+        "passes_by_100": [
+          2,
+          5,
+          0,
+          4
+        ],
+        "longest_team_idle_by_100": [
+          34,
+          64
+        ],
+        "final_passes": [
+          2,
+          9,
+          2,
+          7
+        ],
+        "opponent": "v69"
+      },
+      {
+        "seed": 560920412,
+        "seat": 1,
+        "won": false,
+        "turns": 327,
+        "end": "referee",
+        "max_turn_ms": [
+          62.05,
+          57.15
+        ],
+        "reason": "checkpoint_timeout",
+        "measured_turns": 100,
+        "passes_by_100": [
+          3,
+          4,
+          1,
+          5
+        ],
+        "longest_team_idle_by_100": [
+          35,
+          31
+        ],
+        "final_passes": [
+          3,
+          10,
+          2,
+          7
+        ],
+        "opponent": "v69"
+      },
+      {
+        "seed": 560920412,
+        "seat": 0,
+        "won": false,
+        "turns": 454,
+        "end": "referee",
+        "max_turn_ms": [
+          57.2,
+          62.06
+        ],
+        "reason": "finish",
+        "measured_turns": 100,
+        "passes_by_100": [
+          1,
+          3,
+          3,
+          0
+        ],
+        "longest_team_idle_by_100": [
+          50,
+          45
+        ],
+        "final_passes": [
+          2,
+          15,
+          18,
+          1
+        ],
+        "opponent": "v69"
+      },
+      {
+        "seed": 26352647,
+        "seat": 0,
+        "won": true,
+        "turns": 193,
+        "end": "referee",
+        "max_turn_ms": [
+          57.02,
+          62.12
+        ],
+        "reason": "finish",
+        "measured_turns": 100,
+        "passes_by_100": [
+          5,
+          1,
+          4,
+          2
+        ],
+        "longest_team_idle_by_100": [
+          54,
+          29
+        ],
+        "final_passes": [
+          12,
+          1,
+          10,
+          2
+        ],
+        "opponent": "v69"
+      },
+      {
+        "seed": 1784485302,
+        "seat": 0,
+        "won": true,
+        "turns": 161,
+        "end": "referee",
+        "max_turn_ms": [
+          57.08,
+          61.81
+        ],
+        "reason": "finish",
+        "measured_turns": 100,
+        "passes_by_100": [
+          8,
+          2,
+          0,
+          8
+        ],
+        "longest_team_idle_by_100": [
+          23,
+          28
+        ],
+        "final_passes": [
+          12,
+          2,
+          0,
+          10
+        ],
+        "opponent": "v69"
+      },
+      {
+        "seed": 26352647,
+        "seat": 1,
+        "won": false,
+        "turns": 260,
+        "end": "referee",
+        "max_turn_ms": [
+          61.95,
+          57.16
+        ],
+        "reason": "finish",
+        "measured_turns": 100,
+        "passes_by_100": [
+          7,
+          2,
+          0,
+          6
+        ],
+        "longest_team_idle_by_100": [
+          34,
+          30
+        ],
+        "final_passes": [
+          12,
+          2,
+          1,
+          7
+        ],
+        "opponent": "v69"
+      },
+      {
+        "seed": 1784485302,
+        "seat": 1,
+        "won": false,
+        "turns": 230,
+        "end": "referee",
+        "max_turn_ms": [
+          61.75,
+          56.71
+        ],
+        "reason": "checkpoint_timeout",
+        "measured_turns": 100,
+        "passes_by_100": [
+          2,
+          2,
+          0,
+          1
+        ],
+        "longest_team_idle_by_100": [
+          54,
+          69
+        ],
+        "final_passes": [
+          3,
+          4,
+          0,
+          2
+        ],
+        "opponent": "v69"
+      }
+    ]
+  }
+}

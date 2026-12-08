@@ -118,5 +118,21 @@
     "description": "Resubmission of the exact CodinGame source of V115b",
     "status": "RESUBMITTED, server source verified against submission 41942642",
     "receipt": "research/novazero_v114/results/v115b_resubmit_41945472_ladder_receipt.json"
+  },
+  {
+    "file": "versions/novapod_v115b_simd_opening_submit.cpp",
+    "utf16_code_units": 99972,
+    "bytes": 243140,
+    "sha256": "cb6c1130bee730394bc685507dd85ad61215657eb8a1fcf22b3d3f798b5ce6c0",
+    "cg_submission_id": 41945662,
+    "version": "V115b 首回合容量修复",
+    "source_baseline_submission_id": 41945472,
+    "budget_ms": [
+      800,
+      60
+    ],
+    "status": "SUBMITTED, server source verified",
+    "receipt": "research/novazero_v114/results/v115b_simd_opening_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/v115b_simd_opening_validation.json"
   }
 ]

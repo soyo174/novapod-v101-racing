@@ -272,3 +272,9 @@ g++ -std=gnu++17 -O3 -mavx2 -mfma -mbmi2 -finput-charset=UTF-8 versions/novapod_
 ## 11. V115b 重新提交
 
 CodinGame 41945472 使用原提交 41942642 在服务器存档的 C++ 源码。归档保留服务器的 LF 换行，代码规模为 99,801 个 UTF-16 单元。 [提交源码](versions/novapod_v115b_resubmit_41945472.cpp) [提交回执](research/novazero_v114/results/v115b_resubmit_41945472_ladder_receipt.json)
+
+## 12. V115b 首回合容量修复
+
+CodinGame 41945662 使用原版 Gen-7b 权重，首回合预算 800 ms，后续回合 60 ms。候选用 AVX2 筛选联合动作，扩大了节点池和联合动作索引表，并将赛道坐标设为共享数据。服务器存档与归档源码逐字节一致，共 99,972 个 UTF-16 代码单元。 [提交源码](versions/novapod_v115b_simd_opening_submit.cpp) [提交回执](research/novazero_v114/results/v115b_simd_opening_ladder_receipt.json)
+
+同一批 20 张地图换边共测试 40 个开局。首拍中位耗时由 412.9 ms 提升到 792.1 ms，搜索迭代中位数由 71,761 提升到 139,465。索引容量提前停搜从 40 次降到 0 次。固定 1,536 次迭代的子树复用回放覆盖 2,287 回合，出招一致。对 v69 的 8 局换边测试为 3 胜 5 负，程序发令零超时。 [本地验证与复现记录](research/novazero_v114/results/v115b_simd_opening_validation.json)

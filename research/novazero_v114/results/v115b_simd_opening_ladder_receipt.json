@@ -1,0 +1,21 @@
+{
+  "submission_id": 41945662,
+  "previous_submission_id": 41945472,
+  "source_baseline_submission_id": 41945472,
+  "language": "C++",
+  "puzzle": "mad-pod-racing",
+  "source_sha256": "cb6c1130bee730394bc685507dd85ad61215657eb8a1fcf22b3d3f798b5ce6c0",
+  "server_source_sha256": "cb6c1130bee730394bc685507dd85ad61215657eb8a1fcf22b3d3f798b5ce6c0",
+  "source_utf16": 99972,
+  "source_bytes": 243140,
+  "requested_at": "2026-12-08T13:54:16.427831+00:00",
+  "verified_at": "2026-12-08T13:54:31.459586+00:00",
+  "status_at_verification": {},
+  "file": "versions/novapod_v115b_simd_opening_submit.cpp",
+  "reproduction": "research/novazero_v114/results/v115b_simd_opening_validation.json",
+  "budget_ms": [
+    800,
+    60
+  ],
+  "submission_variant": "V115b SIMD opening capacity fix"
+}
