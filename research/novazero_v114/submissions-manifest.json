@@ -94,5 +94,17 @@
       60
     ],
     "status": "FINALIZED: Global #2 / 237,540 (Legend #2 / 2,459), score 53.21 (221W-65L = 76.7% over 288 battles, 0 timeouts; 1.25 pts behind #1 at 54.46); CG GCC 11.2.0 VM PASS, bad=[], 20-turn mean=56.22ms max=56.31ms"
+  },
+  {
+    "file": "versions/novapod_v116_g8_trial.cpp",
+    "utf16_code_units": 99978,
+    "bytes": 242900,
+    "sha256": "48347209c6c2699257a4bae7ca85679f2f691d44698f61b8ec6f8ef2c7555a12",
+    "cg_submission_id": 41945268,
+    "version": "Gen-8 trial",
+    "description": "Gen-8 weights from a 2,048-game self-play run in the V115b engine, with 800 ms and 60 ms turn budgets",
+    "status": "SUBMITTED, server source verified, 80 local validation games completed without program timeouts",
+    "receipt": "research/novazero_v114/results/v116_g8_trial_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/v116_g8_trial_training.json"
   }
 ]

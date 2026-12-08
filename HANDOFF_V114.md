@@ -256,3 +256,15 @@ python research/novazero_v114/scripts/run_gen8_pipeline.py \
    - **继续纯新引擎飞轮（`Gen-8 -> Gen-9`）**：使用 `#2 (53.21)` 的 18 位 `Gen-7b` + `deep_vis=1280` 跑 `45K~60K` 局，完全剔除旧引擎 `G4/G5` 数据（`55% G8 + 35% G7 + 10% G6`）。
    - **针对性复盘 `#1` 对局**：通过 CodinGame API 拉取 `#41942642` 对 `#1` 的真实败局回放，定位差距集中在开局首回合、挡人/切弯还是残局超时，再决定是补特征/改采样分布还是微调搜索。
    - **训练后直接由全精度 `.pt` 重导量化**：始终使用 `pack_v115b_quantize.py --pt ...` 避免从 18 位 `.txt` 二次量化带来的额外误差。
+
+## 10. Gen-8 试训提交
+
+CodinGame 41945268 使用 2,048 局自博弈续训得到的 Gen-8 权重。包体为 99,978 个 UTF-16 代码单元，首回合预算 800 ms，后续回合 60 ms。留出图换边对战中，对 V115b 为 22 胜 18 负，对 v69 为 18 胜 22 负。两轮均无程序发令超时。 [提交源码](versions/novapod_v116_g8_trial.cpp) [提交回执](research/novazero_v114/results/v116_g8_trial_ladder_receipt.json)
+
+复现记录保存了生成种子、样本统计、训练参数和权重摘要。自博弈用的网络和物理头文件来自 v105_sym98_v2.cpp 中权重声明前的实现，头文件末尾解除 inline 宏。FP16 转换用加法把尾数舍入的进位累加到指数。独立价值验证数据由 256 局自博弈生成。 [复现记录](research/novazero_v114/results/v116_g8_trial_training.json) [全精度检查点](research/novazero_v114/weights/nz_g8_trial.pt)
+
+在支持 AVX2、FMA 和 BMI2 的 x86-64 环境，从仓库根目录编译归档源码。
+
+~~~bash
+g++ -std=gnu++17 -O3 -mavx2 -mfma -mbmi2 -finput-charset=UTF-8 versions/novapod_v116_g8_trial.cpp -o novapod_gen8
+~~~

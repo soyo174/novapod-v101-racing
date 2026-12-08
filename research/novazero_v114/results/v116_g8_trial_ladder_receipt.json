@@ -1,0 +1,21 @@
+{
+  "submission_id": 41945268,
+  "baseline_submission_id": 41943531,
+  "language": "C++",
+  "puzzle": "mad-pod-racing",
+  "source_sha256": "48347209c6c2699257a4bae7ca85679f2f691d44698f61b8ec6f8ef2c7555a12",
+  "server_source_sha256": "48347209c6c2699257a4bae7ca85679f2f691d44698f61b8ec6f8ef2c7555a12",
+  "source_utf16": 99978,
+  "source_bytes": 242900,
+  "requested_at": "2026-12-08T12:48:57.750753+00:00",
+  "verified_at": "2026-12-08T12:49:12.035467+00:00",
+  "vm_test": {
+    "status": "local_verified",
+    "source_sha256": "48347209c6c2699257a4bae7ca85679f2f691d44698f61b8ec6f8ef2c7555a12",
+    "games": 80,
+    "program_timeouts": 0,
+    "candidate_executable_sha256": "d01aa4b1b145ec01771f50379512f2241e5ffc617f66b7bca52f61cd5b2b0ba4"
+  },
+  "file": "versions/novapod_v116_g8_trial.cpp",
+  "reproduction": "research/novazero_v114/results/v116_g8_trial_training.json"
+}

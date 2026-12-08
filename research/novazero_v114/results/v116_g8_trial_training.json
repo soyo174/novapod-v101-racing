@@ -1,0 +1,68 @@
+{
+  "run": {
+    "repo_commit": "48605659f529b611dadc7ef6dc840195e3fe5a95",
+    "selfplay_games": 2048,
+    "selfplay_seed": 2026121021,
+    "validation_games": 256,
+    "validation_seed": 2026120988,
+    "fast_vis": 256,
+    "deep_vis": 1280,
+    "cuda_device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "warm_start": "research/novazero_v114/weights/nz_g7b_clean_nb3_weights.txt",
+    "training_rows": 215442,
+    "shard_validation_rows": 15000,
+    "epochs": 15,
+    "qat_start": 10,
+    "steps_per_epoch": 53,
+    "batch_size": 1024,
+    "low_timer_weight": 1.0,
+    "local_fp16_carry_correction": true
+  },
+  "training_shard": {
+    "file": "gen8-2048-fp16.f16",
+    "records": 230442,
+    "bytes": 253486200,
+    "sha256": "72b9e4dcd8313cabbaed85f7ec5291aad03f27494434e4a8c34cd8c0962b9fb1",
+    "nonfinite": 0,
+    "z_mean": -0.0022131382300101545,
+    "vm_mean": -0.012996060870676868,
+    "z_vm_corr": 0.5865585130676861,
+    "deep_fraction": 0.68226278195815,
+    "low_timer_fraction": 0.19787191570980983,
+    "max_turn": 500,
+    "own_policy_max_sum_error": 0.00038909912109375,
+    "opponent_policy_max_sum_error": 0.00040531158447265625
+  },
+  "independent_validation_shard": {
+    "file": "gen8-validation-256-fp16.f16",
+    "records": 28343,
+    "bytes": 31177300,
+    "sha256": "5ec84bc6f482f9d646d0889ff6c4b46243deebd17280ed77927a87b0776a12b6",
+    "nonfinite": 0,
+    "z_mean": -0.0670006703595244,
+    "vm_mean": -0.058057888492180056,
+    "z_vm_corr": 0.6091133403896577,
+    "deep_fraction": 0.6811558409483823,
+    "low_timer_fraction": 0.19973185619024098,
+    "max_turn": 500,
+    "own_policy_max_sum_error": 0.0003662109375,
+    "opponent_policy_max_sum_error": 0.0003814697265625
+  },
+  "template": "versions/novapod_v115b_g7b_submit.cpp",
+  "quantization": "l0=75_i15_p15_v47_b16",
+  "model_checkpoint": "research/novazero_v114/weights/nz_g8_trial.pt",
+  "selfplay_weights": "research/novazero_v114/weights/nz_g8_trial_weights.txt",
+  "matches_vs_v115b": {
+    "wins": 22,
+    "losses": 18
+  },
+  "matches_vs_v69": {
+    "gen8_wins": 18,
+    "v69_wins": 22,
+    "opponent_source_sha256": "2618e54be8af8e7415e7ec28176dbeafaa7bc8c0e49035a2db3c0780ea1d28e5"
+  },
+  "paired_maps": "research/v105_pipeline/eval_seeds_holdout20.json",
+  "local_program_timeouts_in_both_panels": 0,
+  "model_sha256": "8e6b25e06b54836b9c554008e1f1e9ed915508f50c04bddb599e64b29493e50c",
+  "selfplay_weights_sha256": "5eeb6d152cd733ef682511d5801f615397264952e28bd592561c7e369bc7671c"
+}
