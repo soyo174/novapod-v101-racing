@@ -68,6 +68,24 @@
       "dtype": "float16",
       "sha256": "2a8f89dc5cf7d75b90aed7ff5b239da6edb00ae1f96b893c2b98fd3847c15f21",
       "reproduce_cmd": "novazero_sp_v113 --weights nz_g5_nb3_5b_weights.txt --out gen6_35k_v113.f16 --games 35000 --threads 10 --fast-vis 256 --deep-vis 1024 --deep-prob 0.25 --cf-prob 0.06 --seed 202612089"
+    },
+    {
+      "name": "gen7_40k_v114.f16",
+      "generation": 7,
+      "games": 40000,
+      "records": 4566551,
+      "bytes": 5023206100,
+      "generator": "novazero_sp_v114.exe (V114 500-turn official limit + min(t)<=55 deadlock 50% deep search & 45% sampling)",
+      "weights_used": "nz_g6_nb3_5b_weights.txt",
+      "audit": {
+        "nan_100k": 0,
+        "z_mean": -0.0042,
+        "vm_mean": -0.0012,
+        "corr": 0.5573,
+        "low_t_frac": 0.2042,
+        "max_turn": 500
+      },
+      "regen_cmd": "./novazero_sp_v114.exe --weights weights/nz_g6_nb3_5b_weights.txt --out gen7_40k_v114.f16 --games 40000 --threads 10 --fast-vis 256 --deep-vis 1024 --deep-prob 0.25 --cf-prob 0.06 --seed 202612099"
     }
   ],
   "weights_included_in_git": [

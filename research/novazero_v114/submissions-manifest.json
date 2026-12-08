@@ -80,5 +80,19 @@
     "version": "V114.1-MPC-full-context-stream",
     "description": "Four-step MPC root proposals with the full Gen-6 weights packed losslessly and unused macros removed",
     "status": "LOCAL EXPERIMENT, local C++17 compile and opening smoke passed, 2,733 UTF-16 code units above the CodinGame limit"
+  },
+  {
+    "version": "V115b",
+    "file": "versions/novapod_v115b_g7b_submit.cpp",
+    "utf16_len": 99801,
+    "bytes": 242530,
+    "sha256": "35583730faef5a6998d63607e33ab3ea055c41f8d5da8328c70b979d19031f5f",
+    "cg_submission_id": 41942642,
+    "quantization": "l0=71_i15_p15_v47_b16 from float32 nz_g7b_clean_nb3.pt (mse_z=0.72894)",
+    "budget_ms": [
+      800,
+      60
+    ],
+    "status": "SUBMITTED (#41942642, CG GCC 11.2.0 VM PASS, bad=[], 20-turn mean=56.22ms max=56.31ms; holdout20 fair-26ms: 62.5% vs #41941539, 65.0% vs #41941841, 64.4% 80g vs sb_v66)"
   }
 ]
