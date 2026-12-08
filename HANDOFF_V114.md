@@ -199,3 +199,60 @@ EOF
   - vs `sb_v66`（80 局累计）：**`51W - 1D - 28L (64.4%, +103 Elo)`**（单轮最高 `28W-1D-11L, 71.2%`）
   - vs `V114.1 (Gen-6)`（同引擎纯权重）：**`22W - 0D - 18L (55.0%, +35 Elo)`**，CPTO `2:3`
 - **真机与时限验证**：本地 GCC 20 回合均值 `56.22ms` / 峰值 `56.31ms`（`0/19` 超 58ms）；CodinGame GCC 11.2.0 VM `status=done | bad=[] | scores: 0=2 1=1`。
+- **线上天梯最终结算（100% 完成）**：**全球 `#2 / 237,540`（Legend `#2 / 2,459`），得分 `53.21`**，288 场对战 `221W - 65L (76.7%)`，零超时；距离全球 `#1`（`54.46`）仅差 **`1.25` 分**，领先 `#3`（`51.35`）`+1.86` 分。
+
+## 9. 训练程序清单与 `Gen-8` / 冲全球 `#1` 完整交接
+
+本仓库已包含从 Legend `#2 (53.21)` 继续迭代 **`Gen-8` 及更高代际** 所需的全部源码、权重与脚本（零硬编码本地路径，零凭证/敏感信息）。
+
+### 9.1 训练与自博弈程序清单
+
+| 路径 | 用途 |
+|---|---|
+| [research/novazero_v114/src/novazero_sp_v114.cpp](research/novazero_v114/src/novazero_sp_v114.cpp) | **核心自博弈引擎（独立 C++17）**：10 线程 L2 常驻 AVX2，完整 500 回合官方上限 + `min(t)<=55` 僵持局 50% 深度搜索/45% 采样增强，直接 `g++ -O3 -march=native -mavx2 -mfma -mbmi2 -pthread` 编译。 |
+| [research/novazero_v114/scripts/build_novazero_sp_v114.py](research/novazero_v114/scripts/build_novazero_sp_v114.py) | 从源模板自动生成并构建 `novazero_sp_v114` 的构建脚本。 |
+| [research/novazero_v114/scripts/train_novazero_g7.py](research/novazero_v114/scripts/train_novazero_g7.py) | **主训练程序（PyTorch GPU）**：支持多分片加权混合（`--shards` / `--shard-weights`）、4 向零和对称增强、`--low-timer-weight` 僵持局加权与 `lt_vz` 专项监控、QAT 量化感知训练，同时导出全精度 `.pt` + 18 位 `.txt` + `metrics.json`。 |
+| [research/novazero_v114/scripts/train_novazero.py](research/novazero_v114/scripts/train_novazero.py) | `NetV5` 网络定义、`encode_v5 / decode_v5` 编解码与量化工具库（被 `train_novazero_g7.py` 与 `pack_v115b_quantize.py` 复用）。 |
+| [research/novazero_v114/scripts/pack_v115b_quantize.py](research/novazero_v114/scripts/pack_v115b_quantize.py) | **全精度 `.pt` -> `<100K` UTF-16 网格量化打包器**：在验证分片尾部评测 `l0 / val1 / pol` 组合，自动挑选最低 `mse_z` 且 `<= 99,980` UTF-16 的权重注入 `V114.1-fix + 原版 rw()`（`800ms / 60ms`）。 |
+| [research/novazero_v114/scripts/run_gen8_pipeline.py](research/novazero_v114/scripts/run_gen8_pipeline.py) | **一键端到端飞轮脚本**：自动串联 `编译自博弈引擎 -> 生成 Gen-8 数据 -> 分片审计 -> GPU 训练 -> 网格量化打包 -> 本地 GCC 20 回合时限校验 -> 可选 CG VM 真机校验/提交`。 |
+| [research/novazero_v114/scripts/verify_cg_vm.py](research/novazero_v114/scripts/verify_cg_vm.py) | CodinGame 真机 GCC 11.2.0 VM 校验与可选 `--submit`（从 `~/.config/codingame/token` 读取凭据，不落盘、不打印凭据与昵称）。 |
+
+### 9.2 当前最强权重资产（`Gen-7b`，Legend `#2 / 53.21`）
+
+| 文件 | 大小 / 规格 | 使用场景 |
+|---|---|---|
+| [weights/nz_g7b_clean_nb3.pt](research/novazero_v114/weights/nz_g7b_clean_nb3.pt) | 全精度 `float32` PyTorch 权重（895 KB） | 重新微调、蒸馏或无损重导不同量化档位。 |
+| [weights/nz_g7b_clean_nb3_weights.txt](research/novazero_v114/weights/nz_g7b_clean_nb3_weights.txt) | 18 位浮点元参数 + `l0=127, inner=15, pol=31, val1=127`（`71,008` UTF-16） | **用于 `Gen-8` 自博弈生成与训练热启动**（不受 100K 源码长度限制，策略精度更高）。 |
+| [weights/nz_g7b_l0=71_i15_p15_v47_b16_weights.txt](research/novazero_v114/weights/nz_g7b_l0=71_i15_p15_v47_b16_weights.txt) | 16 位浮点元参数 + `l0=71, inner=15, pol=15, val1=47`（`66,747` UTF-16） | 已嵌入线上 `#41942642`（`99,801` UTF-16）；全部 6 层残差块与 18 位版一致保持 `qmax=15`，价值头 `mse_z=0.72894` 略优于 71K 基线 `0.72962`。 |
+
+### 9.3 一键续跑 `Gen-8` 命令
+
+若本地已有 `gen6_35k_v113.f16` 与 `gen7_40k_v114.f16`（或在单分片模式下仅用新生成的 `Gen-8` 分片），在仓库根目录直接运行：
+
+```bash
+# 方式 A：端到端一键完成 Gen-8（推荐配方：55% Gen-8 + 35% Gen-7 + 10% Gen-6，纯新引擎闭环）
+python research/novazero_v114/scripts/run_gen8_pipeline.py \
+  --work-dir ./novazero_work \
+  --prev-shards ./novazero_work/gen6_35k_v113.f16 ./novazero_work/gen7_40k_v114.f16 \
+  --prev-weights 0.10 0.35 --new-weight 0.55 \
+  --games 45000 --threads 10 --deep-vis 1280 \
+  --verify
+
+# 若本地没有旧分片，可先不传 --prev-shards，仅用 45K~60K 纯 Gen-8 数据训练：
+python research/novazero_v114/scripts/run_gen8_pipeline.py \
+  --work-dir ./novazero_work \
+  --games 45000 --threads 10 --deep-vis 1280 \
+  --verify
+```
+
+确认通过真机校验后，将 `--verify` 改为 `--submit` 或单独执行 `python research/novazero_v114/scripts/verify_cg_vm.py ./novazero_work/novapod_v116_g8_submit.cpp --submit` 即可提交天梯。
+
+### 9.4 关键工程经验与避坑记录（接手必读）
+
+1. **避免僵持局双重加权**：`novazero_sp_v114` 已经把 `min(t) <= 55` 的僵持局采样占比从 `8.42%` 拉升到 `20.42%`（约 `2.5x`）。训练时保持 **`--low-timer-weight 1.0`**（如 `Gen-7b`）；若再叠加 `low_timer_weight=1.65`（合计 `4.1x`），会让普通竞速局面退化（对 `sb_v66` 胜率从 `71.2%` 掉至 `52.5%`）。
+2. **本地盲测必须等墙钟时间**：线上 `V114.1/V115b` 内部对 `MPR_BUDGET` 预留了 `4.0ms` 安全余量；本地做 `26ms` 盲测若直接传 `MPR_BUDGET=26`，我方实际只跑 `22.15ms`（比对手少 ~27% 迭代数）。本地公平对比必须给双方对齐真实墙钟耗时（例如对方 `26.1ms` 时我方给 `MPR_BUDGET=30`）。
+3. **搜索骨架结论**：`V114.1-fix`（`#41936156` 根复用双盾重算 + 非破坏性 QRE 探针）+ **原版 `rw()`** + `800ms / 60ms` 明显强于 4 步贪心 rollout `wide6 / fair_widen`（盲测对 `#41941539 (51.71)` 胜率 `62.5%`，对 `#41941841 (51.27)` 胜率 `65.0%`，线上从 `#3 (51.71)` 跃升至 **`#2 (53.21)`**）。
+4. **冲刺全球 `#1`（缩小最后 `1.25` 分差距）的三条最高杠杆路线**：
+   - **继续纯新引擎飞轮（`Gen-8 -> Gen-9`）**：使用 `#2 (53.21)` 的 18 位 `Gen-7b` + `deep_vis=1280` 跑 `45K~60K` 局，完全剔除旧引擎 `G4/G5` 数据（`55% G8 + 35% G7 + 10% G6`）。
+   - **针对性复盘 `#1` 对局**：通过 CodinGame API 拉取 `#41942642` 对 `#1` 的真实败局回放，定位差距集中在开局首回合、挡人/切弯还是残局超时，再决定是补特征/改采样分布还是微调搜索。
+   - **训练后直接由全精度 `.pt` 重导量化**：始终使用 `pack_v115b_quantize.py --pt ...` 避免从 18 位 `.txt` 二次量化带来的额外误差。

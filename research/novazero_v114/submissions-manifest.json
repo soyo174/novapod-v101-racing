@@ -93,6 +93,6 @@
       800,
       60
     ],
-    "status": "SUBMITTED (#41942642, CG GCC 11.2.0 VM PASS, bad=[], 20-turn mean=56.22ms max=56.31ms; holdout20 fair-26ms: 62.5% vs #41941539, 65.0% vs #41941841, 64.4% 80g vs sb_v66)"
+    "status": "FINALIZED: Global #2 / 237,540 (Legend #2 / 2,459), score 53.21 (221W-65L = 76.7% over 288 battles, 0 timeouts; 1.25 pts behind #1 at 54.46); CG GCC 11.2.0 VM PASS, bad=[], 20-turn mean=56.22ms max=56.31ms"
   }
 ]
