@@ -24,3 +24,49 @@
 ## 原始记录
 
 [实验数据包](data/v69_evidence.zip) 包含两档各 40 场的逐局日志及完整四艇指令、逐拍计数原表，以及供复现实验的 14 场天梯录像输入。目录 `official/` 保留回放用到的地图、参赛方、裁判分数和逐拍输出。数据包共 1,234,355 字节，SHA-256 为 `70e9cd4227bba789a9f9233b3ca4f5c4a2b643ab4d6be2e2dae6dc57776a24b2`。V69 源码的 SHA-256 为 `2618e54be8af8e7415e7ec28176dbeafaa7bc8c0e49035a2db3c0780ea1d28e5`。
+
+## 在新克隆上复现
+
+以下命令从仓库根目录运行。原实验用了 Windows x64、Python 3.12.8、Go 1.27.4 和 MinGW-w64 GCC 15.2.0。Python 脚本只用标准库。让 `go` 和 `g++` 进入 PATH，也可以用环境变量 `MPR_GO` 和 `MPR_CXX` 指定可执行文件绝对路径。运行赛车需要支持 AVX2、FMA 和 BMI2 的 CPU。
+
+**复核已经打完的 80 局**只需要 Python 和 Go。下列命令从包内读取四艇指令，用仓库裁判重放，再逐场核对胜负、结束原因和记录。预期每档各通过 40 场。
+
+```powershell
+$lab = 'research/novazero_v114/scripts/continuous_gate_ab'
+python "$lab/v69_panel.py" verify-archive
+```
+
+**重新打同样的 80 局**用到四个并发的 Windows 内存裁判。以下标签依次对应原天梯版、修正版、动态 MPC 版、转角版。每一组会在五张图上交换座位。计时搜索受机器速度和系统调度影响，新对局的路线和胜率可能变化。
+
+```powershell
+foreach ($tier in 'slow_proxy','fast_proxy') {
+    python "$lab/v69_panel.py" build $tier ladder revised paced angle v69
+    python "$lab/v69_panel.py" play $tier ladder revised paced angle
+}
+python "$lab/v69_panel.py" report
+```
+
+工作文件默认放在仓库的 `bin/gen7b_mpc_packing/continuous_gate_ab`。同一目录下重复执行会续跑已有局；要重开一批，可将 `MPR_WORK` 设到一个新的空目录。仓库自带的 V69 为默认陪练；`MPR_V69` 可以指向同一哈希的另一份副本。
+
+**重新打包与测量**可以分别运行下面的命令。三条 `release` 从 `41943531` 源码重建三个候选；单独的计数脚本重建原策略诊断版并逐拍核对输出。
+
+```powershell
+python "$lab/physics_budget.py" release
+python "$lab/physics_budget.py" release --paced
+python "$lab/physics_budget.py" release --angle
+python "$lab/ladder_counters.py"
+```
+
+下列命令从包内的历史天梯指令重建观测，并生成各自的本机报告。普通拍量测使用 Yizhi1026 的两场换边录像，合计 451 个普通回合。物理回归另含 24 组同时碰撞的定向测试。
+
+```powershell
+python "$lab/clock_audit.py" --build
+python "$lab/clock_audit.py" --edges
+python "$lab/physics_budget.py" timed
+python "$lab/physics_budget.py" timed --paced
+python "$lab/budget_measure.py"
+python "$lab/physics_witness.py"
+python "$lab/physics_witness.py" --cache
+python "$lab/angle_work.py" --build
+python "$lab/angle_work.py"
+```

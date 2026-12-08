@@ -4,6 +4,8 @@ Complete self-contained code, weights, manifests, benchmark logs, and build/trai
 
 See [../../HANDOFF_V114.md](../../HANDOFF_V114.md) for the full technical report, results tables, and step-by-step commands.
 
+The [Gen7b / V69 handoff](V69_HANDOFF.md) includes the five-course, 80-game comparison, the 18-bit bot sources, replay telemetry, original action streams and offline reproduction commands.
+
 ## Directory Layout
 - `env-manifest.json` — Exact OS, Python, PyTorch, CUDA, GPU, CPU, Zig compiler, and CG VM compiler specs.
 - `data-manifest.json` — Complete SHA-256, sample count, byte size, fp16 record layout (`550 × fp16`), anti-overfitting guarantees, and exact regeneration commands for all 6 self-play shards (`175,000` games, `10,722,466` samples).
