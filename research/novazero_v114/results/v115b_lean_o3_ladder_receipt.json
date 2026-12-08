@@ -1,0 +1,60 @@
+{
+  "submission_id": 41945828,
+  "previous_submission_id": 41945757,
+  "source_baseline_submission_id": 41945757,
+  "language": "C++",
+  "puzzle": "mad-pod-racing",
+  "source_sha256": "d3a49c6508f07c148c5d78485a88af3a9fa024d7ada08393ea858cbd8e8f15ea",
+  "server_source_sha256": "d3a49c6508f07c148c5d78485a88af3a9fa024d7ada08393ea858cbd8e8f15ea",
+  "source_utf16": 99921,
+  "source_bytes": 243005,
+  "requested_at": "2026-12-08T14:18:02.380276+00:00",
+  "verified_at": "2026-12-08T14:18:06.564999+00:00",
+  "status_at_verification": {},
+  "compiler_verification": {
+    "source_sha256": "d3a49c6508f07c148c5d78485a88af3a9fa024d7ada08393ea858cbd8e8f15ea",
+    "source_utf16": 99921,
+    "compile_modes": [
+      {
+        "mode": "-O0",
+        "elapsed_seconds": 14.215483900043182
+      },
+      {
+        "mode": "-O3",
+        "elapsed_seconds": 1.2102673000190407
+      }
+    ],
+    "valid_turns": 72,
+    "max_first_ms": 823.8146000076085,
+    "max_later_ms": 56.559399992693216
+  },
+  "file": "versions/novapod_v115b_lean_o3_submit.cpp",
+  "reproduction": "research/novazero_v114/results/v115b_lean_o3_validation.json",
+  "budget_ms": [
+    800,
+    60
+  ],
+  "online_verification": {
+    "observed_at": "2026-12-08T14:18:28.125928+00:00",
+    "submission_id": 41945828,
+    "sampled": 6,
+    "normal": 6,
+    "compile_errors": 0,
+    "program_timeouts": 0,
+    "played_seats": [
+      0,
+      1
+    ],
+    "completed_battle_counts": {
+      "win": 6
+    },
+    "progress": {
+      "submission_id": 41945828,
+      "percentage": 2,
+      "in_progress": true,
+      "league": "Legend",
+      "score": 48.28,
+      "rank": 5
+    }
+  }
+}

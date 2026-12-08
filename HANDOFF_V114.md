@@ -284,3 +284,9 @@ CodinGame 41945662 使用原版 Gen-7b 权重，首回合预算 800 ms，后续�
 CodinGame 41945662 的 12 局抽查均在编译时遇到 AVX2 宏实参错误，天梯将结果显示为超时。修正版显式保留 intrinsic 调用的括号，并强制内联向量取最大值的辅助函数。Gen-7b 权重和 800/60 ms 搜索预算沿用首回合容量修复版。 [修复源码](versions/novapod_v115b_simd_opening_gcc_submit.cpp)
 
 CodinGame 41945757 的服务器源码与本地修正版逐字节一致，包体为 99,977 个 UTF-16 代码单元。本地使用实际 AVX2 头文件验证默认与优化编译路径，默认编译产物通过六个开局的 72 回合发令检查。线上抽查 9 局，其中 7 局正常发令，2 局报编译耗时中断。 [提交回执](research/novazero_v114/results/v115b_simd_opening_gcc_ladder_receipt.json) [验证记录与复现命令](research/novazero_v114/results/v115b_simd_opening_gcc_validation.json)
+
+## 14. V115b 精简头文件 O3
+
+CodinGame 41945828 使用 O3，改为按需包含标准头文件，并删除根部加宽中计算后无人读取的动作映射。归档源码为 99,921 个 UTF-16 代码单元。默认 GCC 编译产物通过六个开局共 72 回合的发令检查。线上首批抽查 6 局均正常发令，编译错误和程序超时各 0 局。 [提交源码](versions/novapod_v115b_lean_o3_submit.cpp) [提交回执](research/novazero_v114/results/v115b_lean_o3_ladder_receipt.json)
+
+同预算的本地回放对照中，原 O3、O2 和精简头文件 O3 的常规回合迭代中位数分别为 11,185、10,128 和 10,994。 [编译与回放记录](research/novazero_v114/results/v115b_lean_o3_validation.json)

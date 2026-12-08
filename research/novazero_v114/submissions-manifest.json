@@ -151,5 +151,21 @@
     "status": "SUBMITTED, server source and playable arena replays verified",
     "receipt": "research/novazero_v114/results/v115b_simd_opening_gcc_ladder_receipt.json",
     "reproduction": "research/novazero_v114/results/v115b_simd_opening_gcc_validation.json"
+  },
+  {
+    "file": "versions/novapod_v115b_lean_o3_submit.cpp",
+    "utf16_code_units": 99921,
+    "bytes": 243005,
+    "sha256": "d3a49c6508f07c148c5d78485a88af3a9fa024d7ada08393ea858cbd8e8f15ea",
+    "cg_submission_id": 41945828,
+    "source_baseline_submission_id": 41945757,
+    "version": "V115b 精简头文件 O3",
+    "budget_ms": [
+      800,
+      60
+    ],
+    "status": "SUBMITTED, server source verified and initial arena replays played",
+    "receipt": "research/novazero_v114/results/v115b_lean_o3_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/v115b_lean_o3_validation.json"
   }
 ]

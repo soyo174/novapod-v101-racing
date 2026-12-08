@@ -1,0 +1,269 @@
+{
+  "source": "versions/novapod_v115b_lean_o3_submit.cpp",
+  "source_sha256": "d3a49c6508f07c148c5d78485a88af3a9fa024d7ada08393ea858cbd8e8f15ea",
+  "source_variant": "O3 with standard headers limited to those used and dead widening map removed",
+  "compile_default_path": "g++ -std=gnu++17 -O0 -finput-charset=UTF-8 versions/novapod_v115b_lean_o3_submit.cpp -o novapod_v115b_lean_o3",
+  "check_optimized_path": "g++ -std=gnu++17 -O3 -fsyntax-only -finput-charset=UTF-8 versions/novapod_v115b_lean_o3_submit.cpp",
+  "local_verification": {
+    "source_sha256": "d3a49c6508f07c148c5d78485a88af3a9fa024d7ada08393ea858cbd8e8f15ea",
+    "source_utf16": 99921,
+    "compile_modes": [
+      {
+        "mode": "-O0",
+        "elapsed_seconds": 14.215483900043182
+      },
+      {
+        "mode": "-O3",
+        "elapsed_seconds": 1.2102673000190407
+      }
+    ],
+    "valid_turns": 72,
+    "max_first_ms": 823.8146000076085,
+    "max_later_ms": 56.559399992693216,
+    "fixtures": [
+      {
+        "fixture": "tape-1784485302-1.txt",
+        "turn_ms": [
+          821.1613000021316,
+          56.34590005502105,
+          56.29619996761903,
+          56.26869999105111,
+          56.34790001204237,
+          56.32269999478012,
+          56.25640001380816,
+          56.24179996084422,
+          56.559399992693216,
+          56.350500031840056,
+          56.249800021760166,
+          56.31229997379705
+        ]
+      },
+      {
+        "fixture": "tape-1985499056-0.txt",
+        "turn_ms": [
+          820.9518999792635,
+          56.26209999900311,
+          56.21839995728806,
+          56.423300004098564,
+          56.265999970491976,
+          56.200999999418855,
+          56.25329999020323,
+          56.26209999900311,
+          56.22239998774603,
+          56.2074999907054,
+          56.22389999916777,
+          56.25369999324903
+        ]
+      },
+      {
+        "fixture": "tape-1985499056-1.txt",
+        "turn_ms": [
+          818.4108000132255,
+          56.26059998758137,
+          56.26139999367297,
+          56.27550004282966,
+          56.26979999942705,
+          56.30509997718036,
+          56.25379999401048,
+          56.1961000203155,
+          56.301600008737296,
+          56.280999968294054,
+          56.21900002006441,
+          56.21539999265224
+        ]
+      },
+      {
+        "fixture": "tape-26352647-0.txt",
+        "turn_ms": [
+          813.6504999711178,
+          56.36930000036955,
+          56.30890000611544,
+          56.28670001169667,
+          56.29759997827932,
+          56.25899997539818,
+          56.294200010597706,
+          56.26959999790415,
+          56.25090003013611,
+          56.389400037005544,
+          56.395200022961944,
+          56.31590000120923
+        ]
+      },
+      {
+        "fixture": "tape-26352647-1.txt",
+        "turn_ms": [
+          823.8146000076085,
+          56.42539996188134,
+          56.322299991734326,
+          56.24200002057478,
+          56.314899993594736,
+          56.359499983955175,
+          56.39559996780008,
+          56.31740001263097,
+          56.32749997312203,
+          56.2523000407964,
+          56.2583000282757,
+          56.30429997108877
+        ]
+      },
+      {
+        "fixture": "tape-560920412-0.txt",
+        "turn_ms": [
+          814.0173000283539,
+          56.25229998258874,
+          56.26219999976456,
+          56.314999994356185,
+          56.30840000230819,
+          56.22580001363531,
+          56.27120001008734,
+          56.28060002345592,
+          56.28620000788942,
+          56.2324000056833,
+          56.345999997574836,
+          56.243800034280866
+        ]
+      }
+    ]
+  },
+  "optimization_comparison": {
+    "host": "AMD Ryzen 9 5900HX with MinGW-w64 GCC 15.2.0",
+    "compile_flags": [
+      "-std=gnu++17",
+      "-O0",
+      "-pipe"
+    ],
+    "engine_budgets_ms": [
+      800,
+      60
+    ],
+    "probe_build_seconds": {
+      "o3": 16.085251200012863,
+      "o2": 10.883348200004548,
+      "lean-o3": 11.272425999981351,
+      "lean-o2": 7.995641199988313
+    },
+    "results": {
+      "o3": {
+        "opening_count": 4,
+        "first_iterations_median": 144633.0,
+        "first_ms_median": 792.07595,
+        "regular_count": 100,
+        "regular_iterations_median": 11185.0,
+        "regular_ms_median": 56.091750000000005,
+        "max_regular_ms": 56.1952
+      },
+      "o2": {
+        "opening_count": 4,
+        "first_iterations_median": 134173.0,
+        "first_ms_median": 792.07665,
+        "regular_count": 100,
+        "regular_iterations_median": 10128.0,
+        "regular_ms_median": 56.0975,
+        "max_regular_ms": 56.2258
+      },
+      "lean-o3": {
+        "opening_count": 4,
+        "first_iterations_median": 143776.0,
+        "first_ms_median": 792.0725,
+        "regular_count": 100,
+        "regular_iterations_median": 10994.0,
+        "regular_ms_median": 56.09285,
+        "max_regular_ms": 56.2224
+      },
+      "lean-o2": {
+        "opening_count": 4,
+        "first_iterations_median": 127517.0,
+        "first_ms_median": 792.0807500000001,
+        "regular_count": 100,
+        "regular_iterations_median": 10210.0,
+        "regular_ms_median": 56.09915,
+        "max_regular_ms": 56.2789
+      }
+    },
+    "fixtures": [
+      "tape-1784485302-1.txt",
+      "tape-1985499056-0.txt",
+      "tape-1985499056-1.txt",
+      "tape-26352647-0.txt"
+    ]
+  },
+  "online_sample": {
+    "observed_at": "2026-12-08T14:18:28.125928+00:00",
+    "submission_id": 41945828,
+    "sampled": 6,
+    "normal": 6,
+    "compile_errors": 0,
+    "program_timeouts": 0,
+    "played_seats": [
+      0,
+      1
+    ],
+    "completed_battle_counts": {
+      "win": 6
+    },
+    "progress": {
+      "submission_id": 41945828,
+      "percentage": 2,
+      "in_progress": true,
+      "league": "Legend",
+      "score": 48.28,
+      "rank": 5
+    },
+    "replays": [
+      {
+        "game_id": 939423210,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 103,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939423178,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 78,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939423207,
+        "seat": 1,
+        "outcome": "win",
+        "complete_turns": 77,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939423214,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 2,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939423212,
+        "seat": 1,
+        "outcome": "win",
+        "complete_turns": 2,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939423176,
+        "seat": 1,
+        "outcome": "win",
+        "complete_turns": 75,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      }
+    ]
+  }
+}
