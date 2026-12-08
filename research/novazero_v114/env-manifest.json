@@ -1,0 +1,25 @@
+{
+  "os": "Windows-10-10.0.19044-SP0",
+  "python": "3.12.8",
+  "torch": "2.6.0+cu124",
+  "cuda_available": true,
+  "cuda_version": "12.4",
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "numpy": "2.5.4",
+  "cpu_count": 12,
+  "zig_version": "0.14.1",
+  "compile_flags": [
+    "-std=c++17",
+    "-O3",
+    "-march=native",
+    "-mavx2",
+    "-mfma",
+    "-mbmi2",
+    "-mpopcnt",
+    "-mlzcnt",
+    "-fno-math-errno",
+    "-fno-exceptions",
+    "-fno-rtti"
+  ],
+  "cg_vm_compiler": "CodinGame GCC 11.2.0 (-O3, target avx2,fma,bmi2)"
+}

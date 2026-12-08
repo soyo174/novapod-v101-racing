@@ -1,0 +1,69 @@
+{
+  "submission_id": 41936156,
+  "baseline_submission_id": 41935363,
+  "language": "C++",
+  "puzzle": "mad-pod-racing",
+  "source_sha256": "46257e7bdf69d695a374d90b7f17c65e154085ee4e2785dfeb11e00b5e2e78e1",
+  "server_source_sha256": "46257e7bdf69d695a374d90b7f17c65e154085ee4e2785dfeb11e00b5e2e78e1",
+  "source_utf16": 99968,
+  "source_bytes": 242902,
+  "requested_at": "2026-12-07T11:49:08.241308+00:00",
+  "verified_at": "2026-12-07T11:49:22.847616+00:00",
+  "vm_test": {
+    "source_sha256": "46257e7bdf69d695a374d90b7f17c65e154085ee4e2785dfeb11e00b5e2e78e1",
+    "status": "skipped_play_scope",
+    "local_smoke": "pass"
+  },
+  "file": "versions/novapod_v114_1_fix_submit.cpp",
+  "network_payload_sha256": "426c16b2f87736a5d2e53dadf8f363c7dca3a204fb6d2b09cb1474c6839e9c2c",
+  "local_referee_matches": 43,
+  "local_panel": {
+    "maps": 24,
+    "games": 48,
+    "counts": {
+      "original": {
+        "wins": 20,
+        "draws": 0,
+        "losses": 28,
+        "genuine_wins": 19,
+        "program_timeout": 4,
+        "program_error": 4,
+        "checkpoint_timeout": 4,
+        "finishes": 19
+      },
+      "fixed": {
+        "wins": 28,
+        "draws": 0,
+        "losses": 20,
+        "genuine_wins": 24,
+        "program_timeout": 1,
+        "program_error": 1,
+        "checkpoint_timeout": 0,
+        "finishes": 20
+      }
+    },
+    "complete_seats_after_retest": {
+      "games": 48,
+      "original": {
+        "loss": 22,
+        "win": 22,
+        "checkpoint_timeout": 4
+      },
+      "fixed": {
+        "win": 22,
+        "loss": 22,
+        "opponent_checkpoint_timeout": 4
+      }
+    }
+  },
+  "critical_replay_audit": {
+    "tracks": 42,
+    "states": 179,
+    "changed_commands": 18,
+    "checkpoint_timeout": {
+      "original": 16,
+      "fixed": 16
+    },
+    "final_cpto_positions": 16
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "source_sha256": "68956967af7105ced25ae3afc23329437b15c91249dc5b328ec73fe1b7fbbe0c",
+  "packed_sha256": "5d7c87a69888779c7a359b61a4d742ff3029aff326d3ea32b40ecb24f486e1f0",
+  "preprocessed_sha256": "92c8aa406ddbfb8e6922f75f66b90ad898593d115fdd9ee27c3ceb51a6fc4f94",
+  "tokens": 470021,
+  "raw_pack_units": 99972,
+  "final_pack_units": 99972,
+  "private_names": {},
+  "weights_sha256": "d9761ad8eb73d612dc63d2cf5b5d469b1fb64d51ee6c1f39346f1bb9f7cf466e"
+}

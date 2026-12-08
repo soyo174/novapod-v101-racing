@@ -1,6 +1,8 @@
-# NovaPod · Mad Pod Racing (V101 → V108)
+# NovaPod · Mad Pod Racing (V101 → V110)
 
-**V108 的天梯提交编号为 41908633。** 本地在 8 张新赛道换位，对原版 V20.0 赢 12/16，对原版 V6 赢 14/16。同图补跑的 V107 分别赢 10/16 和 12/16。[V108 源码](versions/novapod_v108_lattice.cpp) · [天梯回执](research/v51_spar/results/v108-ladder-receipt.json) · [V108 交接及离线复现](HANDOFF_V108.md)
+**V110 合并版已提交天梯，编号 41908921。** 在两组本地开发赛道换位，对原版 V20.0 赢 23/32，对原版 V65 赢 21/32。同图的 V109 底座分别赢 24/32 和 19/32。[V110 源码](versions/novapod_v110_lattice.cpp) · [天梯回执](research/v51_spar/results/v110-ladder-receipt.json) · [阶段交接与复现](HANDOFF_V110.md)
+
+**V108 的天梯提交 41908633 已结算，传奇榜第 6，50.10 分。** 官方对局记录共 238 局，177 胜、61 负。逐场复盘覆盖 11 位对手。[V108 源码](versions/novapod_v108_lattice.cpp) · [V108 交接与败局复盘](HANDOFF_V108.md#天梯结算与败局)
 
 **V107 的天梯提交编号为 41902515。** 它以 V105.1 的原网络和权重为基础，把双方搜索动作统一到每队 49 个双车组合。源码、冻图战报和录像可离线核验。[V107 交接及复现](HANDOFF_V107.md) · [V107 源码](versions/novapod_v107_lattice.cpp)
 

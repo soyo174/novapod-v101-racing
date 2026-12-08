@@ -1,0 +1,84 @@
+[
+  {
+    "file": "versions/novapod_v111_nz_g4.cpp",
+    "utf16_code_units": 99159,
+    "bytes": 239978,
+    "sha256": "0b0e70cd584f0cd74bb7d3337b4c4f6ad0c4990fc8254cfcb011ef4b5f89d621",
+    "cg_submission_id": "41933995",
+    "cg_vm_verified": true,
+    "description": "Gen-4 nb=3 (i11) + old V105 search, 950ms/58ms, Legend 46.16 (#8)"
+  },
+  {
+    "file": "versions/novapod_v112_cmcgs_g5.cpp",
+    "utf16_code_units": 99981,
+    "bytes": 238772,
+    "sha256": "f388dc24cdbff3aa7533be65f60fcfe6c12d376ea38da1044264c5ce416fbc62",
+    "cg_submission_id": null,
+    "cg_vm_verified": true,
+    "description": "Gen-5 nb=3 (i9p15) + Path B CMCGS v3 (P1/P2 fixed) + old search, 65.0% vs V20.0"
+  },
+  {
+    "file": "versions/novapod_v113_final_i15.cpp",
+    "utf16_code_units": 99964,
+    "bytes": 245368,
+    "sha256": "398187a5e8770fc3cfda1643d7e3ba8b191f492c64095f8ed0ffde8b9351c682",
+    "cg_submission_id": "41934603",
+    "cg_vm_verified": true,
+    "description": "Gen-5 nb=3 (l103_i15_p15_b16) + V113 search + norl, 950ms/62ms, Legend 51.44 (#3/237,517)"
+  },
+  {
+    "file": "versions/novapod_v113_1_submit.cpp",
+    "utf16_code_units": 99937,
+    "bytes": 244472,
+    "sha256": "72042a7edd1ec10e1549f71e67a831d7242f9f28d8dc75e893ebbe68b6bd1982",
+    "cg_submission_id": "41934982",
+    "cg_vm_verified": true,
+    "description": "Gen-5 nb=3 (l95_i15_p15_v95_b16) + V113.1 (1st-round 6 code-review fixes)"
+  },
+  {
+    "file": "versions/novapod_v114_submit.cpp",
+    "utf16_code_units": 99631,
+    "bytes": 242868,
+    "sha256": "f80816a373489360412ea493dd19445d3a8cab1318579cb3d16411abd7bcb5b4",
+    "cg_submission_id": 41935363,
+    "cg_vm_verified": true,
+    "description": "Gen-6 nb=3 (l79_i15_p15_v95_b16) + V114 (all 12 code-review fixes), 85% V20.0 / 85% sb_v65 / 60% sb_v66, CG VM PASS",
+    "version": "V114.1",
+    "utf16_len": 99913,
+    "quantization": "l0=79_i15_p15_v47_b16 (top1=33.67%, mse_z=0.76287)",
+    "status": "SUBMITTED (#41935363, CG GCC 11.2.0 VM PASS, bad=[], 20-turn mean=58.17ms max=58.23ms, all 16 review fixes)"
+  },
+  {
+    "file": "versions/novapod_v114_1_fix_submit.cpp",
+    "utf16_code_units": 99968,
+    "bytes": 242902,
+    "sha256": "46257e7bdf69d695a374d90b7f17c65e154085ee4e2785dfeb11e00b5e2e78e1",
+    "cg_submission_id": 41936156,
+    "version": "V114.1-fix",
+    "network_payload_sha256": "426c16b2f87736a5d2e53dadf8f363c7dca3a204fb6d2b09cb1474c6839e9c2c",
+    "description": "Recompute shield mixture on reused root edges and isolate QRE probes",
+    "status": "SUBMITTED, server source verified, local compile and smoke passed",
+    "receipt": "research/novazero_v114/results/v114_1_fix_ladder_receipt.json"
+  },
+  {
+    "file": "versions/novapod_v114_mpc_quantized_800_60.cpp",
+    "utf16_code_units": 99977,
+    "bytes": 241620,
+    "sha256": "bf55a6d29e1eaf681deb1d540e6268a80a3c8b9302559549de589d8c2d884658",
+    "cg_submission_id": 41937187,
+    "version": "V114.1-MPC-quantized",
+    "description": "V114.1 search with a four-step MPC root proposal and re-encoded quantized weights; 800ms/60ms",
+    "status": "SUBMITTED, server source verified, local compile and smoke passed, first-turn program timeouts observed on CodinGame",
+    "receipt": "research/novazero_v114/results/v114_mpc_quantized_800_60_ladder_receipt.json"
+  },
+  {
+    "file": "versions/novapod_v114_mpc_full_context_stream_pruned.cpp",
+    "utf16_code_units": 102733,
+    "bytes": 249172,
+    "sha256": "8da9d92a68a2e36cc6049c0489577c4c58aa27c522cb5e8949eab96e8a033a48",
+    "cg_submission_id": null,
+    "version": "V114.1-MPC-full-context-stream",
+    "description": "Four-step MPC root proposals with the full Gen-6 weights packed losslessly and unused macros removed",
+    "status": "LOCAL EXPERIMENT, local C++17 compile and opening smoke passed, 2,733 UTF-16 code units above the CodinGame limit"
+  }
+]

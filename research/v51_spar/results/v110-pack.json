@@ -1,0 +1,32 @@
+{
+  "source_sha256": "ba340fe64d945426ef874d4eca04eb75c38aa163fc5b9131d77405811b114d8b",
+  "packed_sha256": "14c46e29e58c5e44cdab42c00eb113a343ae231cedcf3d038e47d696cf746e04",
+  "preprocessed_sha256": "35e63e9a1390501005141fc90dba255b4698532398d6bfd9e88b3c765e1c9fa5",
+  "tokens": 471307,
+  "raw_pack_units": 100513,
+  "final_pack_units": 99988,
+  "private_names": {
+    "reviewRootAlternatives": "\u4e8d",
+    "firstFreshSearchNode": "\u4e55",
+    "primeOpeningMatrix": "\u4eb6",
+    "rootOpponentPolicy": "\u4e66",
+    "VisitSquareRoots": "\u4e70",
+    "sameLatticeChild": "\u4ec3",
+    "LatticeSteering": "\u4e7a",
+    "limitRevolution": "\u4e2b",
+    "rootReviewValue": "\u4ed4",
+    "stepLatticeMove": "\u4e38",
+    "latticeCommand": "\u4e7f",
+    "initialVisits": "\u4e8b",
+    "sameViewValue": "\u4e82",
+    "steeringEpoch": "\u4e5b",
+    "widenLattice": "\u4e67",
+    "shortlisted": "\u4e1b",
+    "contenders": "\u4e03",
+    "rivalOrder": "\u4e08",
+    "rootPolicy": "\u4e9d",
+    "incumbent": "\u4e37",
+    "magnitude": "\u4e88"
+  },
+  "weights_sha256": "d9761ad8eb73d612dc63d2cf5b5d469b1fb64d51ee6c1f39346f1bb9f7cf466e"
+}

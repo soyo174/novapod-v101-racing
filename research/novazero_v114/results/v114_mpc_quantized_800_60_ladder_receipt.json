@@ -1,0 +1,27 @@
+{
+  "submission_id": 41937187,
+  "also_submitted_as": 41937184,
+  "puzzle": "mad-pod-racing",
+  "language": "C++",
+  "file": "versions/novapod_v114_mpc_quantized_800_60.cpp",
+  "source_sha256": "bf55a6d29e1eaf681deb1d540e6268a80a3c8b9302559549de589d8c2d884658",
+  "server_source_sha256": "bf55a6d29e1eaf681deb1d540e6268a80a3c8b9302559549de589d8c2d884658",
+  "source_utf16": 99977,
+  "source_bytes": 241620,
+  "turn_budget_ms": {
+    "first": 800,
+    "later": 60
+  },
+  "local_cpp17_compile": "pass",
+  "local_opening_smoke": "pass",
+  "server_source_checks": {
+    "41937184": {
+      "server_source_sha256": "bf55a6d29e1eaf681deb1d540e6268a80a3c8b9302559549de589d8c2d884658",
+      "observed_first_turn_timeout_game_ids": []
+    },
+    "41937187": {
+      "server_source_sha256": "bf55a6d29e1eaf681deb1d540e6268a80a3c8b9302559549de589d8c2d884658",
+      "observed_first_turn_timeout_game_ids": []
+    }
+  }
+}
