@@ -1,0 +1,26 @@
+{
+  "submission_id": 41943531,
+  "verified_utc": "2026-12-08T08:58:03.316601+00:00",
+  "puzzle": "mad-pod-racing",
+  "file": "research/novazero_v114/src/novapod_gen7b_mpc8_aligned.cpp",
+  "source_sha256": "97cb836aba356a656acad7d588308f946bfaa24631f131a0c78c10e1b20839df",
+  "server_source_sha256": "97cb836aba356a656acad7d588308f946bfaa24631f131a0c78c10e1b20839df",
+  "utf16_units": 99746,
+  "weights": "lossless Gen7b 18-bit",
+  "identical_weight_payload_to": 41943339,
+  "opening_ms": 800,
+  "ordinary_ms": 60,
+  "mpc_budget_fraction": 0.08,
+  "change": "Warm-start MPC from a prior trajectory whose first joint action was emitted, checking the physical heading and thrust after output postprocessing.",
+  "previous_submission": 41943339,
+  "previous_rank": 4,
+  "progress": {
+    "submission_id": 41943531,
+    "language": "C++",
+    "in_progress": true,
+    "percentage": 0,
+    "score": 49.62,
+    "rank": 4,
+    "league": "Legend"
+  }
+}

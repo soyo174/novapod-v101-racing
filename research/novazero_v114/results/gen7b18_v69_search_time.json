@@ -1,0 +1,426 @@
+{
+  "source_submission": 41943531,
+  "shares": {
+    "desktop": 1.0,
+    "fast_proxy": 0.55,
+    "slow_proxy": 0.25
+  },
+  "method": "Single worker, interleaved runs. Exact recorded checkpoint layouts and recorded previous drive commands. Each replay carries the respective variant's own tree. The CPU tiers are local time scaling; wall-clock counts include normal scheduling noise.",
+  "opening_game_ids": [
+    938966408,
+    938966409,
+    938968004,
+    938968005,
+    938968765,
+    938968766
+  ],
+  "ordinary_game_ids": [
+    938968765,
+    938968766
+  ],
+  "openings": {
+    "desktop": {
+      "ladder": {
+        "n": 6,
+        "median": {
+          "iterations": 71591.5,
+          "first_iterations": 33870.0,
+          "mpc_plans": 1572.5,
+          "mpc_attempts": 457361.0,
+          "mpc_duplicates": 455301.5,
+          "mpc_rollouts": 3161.0,
+          "mpc_steps": 12644.0,
+          "qre_passes": 28.0,
+          "avg_depth": 5.088,
+          "emulated_output_ms": 565.457
+        },
+        "median_effective_mpc_ms": 62.371,
+        "iters_p10_p90": [
+          65430,
+          72244
+        ],
+        "output_ms_p95": 792.1,
+        "edge_pool_hits": 5,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      },
+      "pool_only": {
+        "n": 6,
+        "median": {
+          "iterations": 94442.0,
+          "first_iterations": 34702.0,
+          "mpc_plans": 1572.5,
+          "mpc_attempts": 475246.0,
+          "mpc_duplicates": 473269.0,
+          "mpc_rollouts": 3161.0,
+          "mpc_steps": 12644.0,
+          "qre_passes": 23.5,
+          "avg_depth": 5.193,
+          "emulated_output_ms": 792.081
+        },
+        "median_effective_mpc_ms": 62.361,
+        "iters_p10_p90": [
+          70216,
+          108524
+        ],
+        "output_ms_p95": 792.11,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      },
+      "revised": {
+        "n": 6,
+        "median": {
+          "iterations": 94236.0,
+          "first_iterations": 29202.0,
+          "mpc_plans": 1354.5,
+          "mpc_attempts": 26494.0,
+          "mpc_duplicates": 25139.5,
+          "mpc_rollouts": 2725.0,
+          "mpc_steps": 8281.0,
+          "qre_passes": 26.0,
+          "avg_depth": 5.273,
+          "emulated_output_ms": 792.074
+        },
+        "median_effective_mpc_ms": 20.474,
+        "iters_p10_p90": [
+          73074,
+          118330
+        ],
+        "output_ms_p95": 792.099,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      }
+    },
+    "fast_proxy": {
+      "ladder": {
+        "n": 6,
+        "median": {
+          "iterations": 49837.0,
+          "first_iterations": 16775.0,
+          "mpc_plans": 1536.5,
+          "mpc_attempts": 107531.0,
+          "mpc_duplicates": 105582.5,
+          "mpc_rollouts": 3089.0,
+          "mpc_steps": 12356.0,
+          "qre_passes": 29.5,
+          "avg_depth": 4.906,
+          "emulated_output_ms": 792.147
+        },
+        "median_effective_mpc_ms": 62.336,
+        "iters_p10_p90": [
+          39528,
+          57728
+        ],
+        "output_ms_p95": 792.215,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      },
+      "pool_only": {
+        "n": 6,
+        "median": {
+          "iterations": 43418.0,
+          "first_iterations": 15732.0,
+          "mpc_plans": 1553.0,
+          "mpc_attempts": 121170.5,
+          "mpc_duplicates": 119784.0,
+          "mpc_rollouts": 3122.0,
+          "mpc_steps": 12488.0,
+          "qre_passes": 29.5,
+          "avg_depth": 4.87,
+          "emulated_output_ms": 792.174
+        },
+        "median_effective_mpc_ms": 62.309,
+        "iters_p10_p90": [
+          42804,
+          56768
+        ],
+        "output_ms_p95": 792.184,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      },
+      "revised": {
+        "n": 6,
+        "median": {
+          "iterations": 51246.0,
+          "first_iterations": 17029.0,
+          "mpc_plans": 1347.0,
+          "mpc_attempts": 26494.0,
+          "mpc_duplicates": 25139.5,
+          "mpc_rollouts": 2710.0,
+          "mpc_steps": 8236.0,
+          "qre_passes": 28.0,
+          "avg_depth": 4.95,
+          "emulated_output_ms": 792.154
+        },
+        "median_effective_mpc_ms": 34.61,
+        "iters_p10_p90": [
+          36364,
+          62256
+        ],
+        "output_ms_p95": 792.209,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      }
+    },
+    "slow_proxy": {
+      "ladder": {
+        "n": 6,
+        "median": {
+          "iterations": 20154.0,
+          "first_iterations": 6995.0,
+          "mpc_plans": 1088.0,
+          "mpc_attempts": 7996.5,
+          "mpc_duplicates": 6980.0,
+          "mpc_rollouts": 2192.0,
+          "mpc_steps": 8768.0,
+          "qre_passes": 32.0,
+          "avg_depth": 4.509,
+          "emulated_output_ms": 792.408
+        },
+        "median_effective_mpc_ms": 62.28,
+        "iters_p10_p90": [
+          18252,
+          28022
+        ],
+        "output_ms_p95": 792.492,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      },
+      "pool_only": {
+        "n": 6,
+        "median": {
+          "iterations": 26201.0,
+          "first_iterations": 9150.0,
+          "mpc_plans": 1188.0,
+          "mpc_attempts": 17504.0,
+          "mpc_duplicates": 16006.5,
+          "mpc_rollouts": 2392.5,
+          "mpc_steps": 9570.0,
+          "qre_passes": 33.0,
+          "avg_depth": 4.574,
+          "emulated_output_ms": 792.41
+        },
+        "median_effective_mpc_ms": 62.206,
+        "iters_p10_p90": [
+          19736,
+          28188
+        ],
+        "output_ms_p95": 792.536,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      },
+      "revised": {
+        "n": 6,
+        "median": {
+          "iterations": 22883.0,
+          "first_iterations": 7472.0,
+          "mpc_plans": 1251.5,
+          "mpc_attempts": 8456.0,
+          "mpc_duplicates": 7096.5,
+          "mpc_rollouts": 2519.0,
+          "mpc_steps": 7663.0,
+          "qre_passes": 35.0,
+          "avg_depth": 4.506,
+          "emulated_output_ms": 792.426
+        },
+        "median_effective_mpc_ms": 62.396,
+        "iters_p10_p90": [
+          11212,
+          28802
+        ],
+        "output_ms_p95": 792.468,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      }
+    }
+  },
+  "ordinary": {
+    "fast_proxy": {
+      "ladder": {
+        "n": 451,
+        "median": {
+          "iterations": 4866,
+          "first_iterations": 1588,
+          "mpc_plans": 211,
+          "mpc_attempts": 276,
+          "mpc_duplicates": 60,
+          "mpc_rollouts": 449,
+          "mpc_steps": 1788,
+          "qre_passes": 98,
+          "avg_depth": 4.124,
+          "emulated_output_ms": 56.329
+        },
+        "median_effective_mpc_ms": 3.607,
+        "iters_p10_p90": [
+          3462,
+          5256
+        ],
+        "output_ms_p95": 56.662,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      },
+      "paced": {
+        "n": 451,
+        "median": {
+          "iterations": 5012,
+          "first_iterations": 1640,
+          "mpc_plans": 206,
+          "mpc_attempts": 270,
+          "mpc_duplicates": 62,
+          "mpc_rollouts": 432,
+          "mpc_steps": 1357,
+          "qre_passes": 96,
+          "avg_depth": 4.172,
+          "emulated_output_ms": 56.3
+        },
+        "median_effective_mpc_ms": 3.618,
+        "iters_p10_p90": [
+          4692,
+          5368
+        ],
+        "output_ms_p95": 56.587,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      },
+      "revised": {
+        "n": 451,
+        "median": {
+          "iterations": 4876,
+          "first_iterations": 1596,
+          "mpc_plans": 212,
+          "mpc_attempts": 272,
+          "mpc_duplicates": 62,
+          "mpc_rollouts": 444,
+          "mpc_steps": 1403,
+          "qre_passes": 98,
+          "avg_depth": 4.144,
+          "emulated_output_ms": 56.309
+        },
+        "median_effective_mpc_ms": 3.613,
+        "iters_p10_p90": [
+          4396,
+          5148
+        ],
+        "output_ms_p95": 56.645,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      }
+    },
+    "slow_proxy": {
+      "ladder": {
+        "n": 451,
+        "median": {
+          "iterations": 1938,
+          "first_iterations": 650,
+          "mpc_plans": 85,
+          "mpc_attempts": 103,
+          "mpc_duplicates": 18,
+          "mpc_rollouts": 199,
+          "mpc_steps": 792,
+          "qre_passes": 105,
+          "avg_depth": 3.696,
+          "emulated_output_ms": 56.912
+        },
+        "median_effective_mpc_ms": 3.764,
+        "iters_p10_p90": [
+          1314,
+          2410
+        ],
+        "output_ms_p95": 58.12,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 2,
+        "exceeded_proxy_deadline": 2
+      },
+      "paced": {
+        "n": 451,
+        "median": {
+          "iterations": 2334,
+          "first_iterations": 728,
+          "mpc_plans": 31,
+          "mpc_attempts": 37,
+          "mpc_duplicates": 5,
+          "mpc_rollouts": 82,
+          "mpc_steps": 291,
+          "qre_passes": 104,
+          "avg_depth": 3.803,
+          "emulated_output_ms": 56.772
+        },
+        "median_effective_mpc_ms": 1.608,
+        "iters_p10_p90": [
+          2000,
+          2484
+        ],
+        "output_ms_p95": 57.712,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 1,
+        "exceeded_proxy_deadline": 0
+      },
+      "revised": {
+        "n": 451,
+        "median": {
+          "iterations": 2258,
+          "first_iterations": 734,
+          "mpc_plans": 93,
+          "mpc_attempts": 114,
+          "mpc_duplicates": 21,
+          "mpc_rollouts": 206,
+          "mpc_steps": 680,
+          "qre_passes": 103,
+          "avg_depth": 3.789,
+          "emulated_output_ms": 56.776
+        },
+        "median_effective_mpc_ms": 3.764,
+        "iters_p10_p90": [
+          2048,
+          2388
+        ],
+        "output_ms_p95": 57.64,
+        "edge_pool_hits": 0,
+        "node_pool_hits": 0,
+        "late_qre": 0,
+        "exceeded_proxy_deadline": 0
+      }
+    }
+  },
+  "median_matched_paced_minus_revised": {
+    "fast_proxy": {
+      "iterations": 166,
+      "mpc_plans": -4,
+      "mpc_steps": -21,
+      "qre_passes": 0,
+      "emulated_output_ms": -0.009090909090907928
+    },
+    "slow_proxy": {
+      "iterations": 92,
+      "mpc_plans": -62,
+      "mpc_steps": -389,
+      "qre_passes": 0,
+      "emulated_output_ms": -0.003999999999997783
+    }
+  }
+}

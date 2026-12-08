@@ -1,0 +1,269 @@
+{
+  "compared_double_values": 2002617,
+  "mismatches": 0,
+  "fixed_decisions_compared": 216,
+  "packed_sha256": "019c9e823f13d68c8faf7968b9ff8716ceaa8ed9205662c92a7d3a9939a9d7ab",
+  "packed_utf16": 99970,
+  "total_fixed_iterations": 1812724,
+  "total_fixed_plans": 19000,
+  "ordinary_paired_elapsed_change_percent": 1.3072128051463516,
+  "faster_blocks": 5,
+  "blocks": 12,
+  "paired_work": [
+    {
+      "game": 938968765,
+      "repeat": 0,
+      "order": [
+        "revised",
+        "angle"
+      ],
+      "iterations": 150808,
+      "plans": 1653,
+      "ordinary_ms": {
+        "revised": 624.204,
+        "angle": 640.638
+      },
+      "opening_ms": {
+        "revised": 434.0,
+        "angle": 434.413
+      }
+    },
+    {
+      "game": 938968005,
+      "repeat": 1,
+      "order": [
+        "revised",
+        "angle"
+      ],
+      "iterations": 151080,
+      "plans": 1577,
+      "ordinary_ms": {
+        "revised": 682.85,
+        "angle": 621.255
+      },
+      "opening_ms": {
+        "revised": 473.87800000000004,
+        "angle": 422.866
+      }
+    },
+    {
+      "game": 938968766,
+      "repeat": 0,
+      "order": [
+        "angle",
+        "revised"
+      ],
+      "iterations": 151128,
+      "plans": 1552,
+      "ordinary_ms": {
+        "angle": 666.892,
+        "revised": 667.328
+      },
+      "opening_ms": {
+        "angle": 440.747,
+        "revised": 489.568
+      }
+    },
+    {
+      "game": 938968004,
+      "repeat": 0,
+      "order": [
+        "revised",
+        "angle"
+      ],
+      "iterations": 151042,
+      "plans": 1522,
+      "ordinary_ms": {
+        "revised": 595.149,
+        "angle": 621.5070000000001
+      },
+      "opening_ms": {
+        "revised": 424.22799999999995,
+        "angle": 448.673
+      }
+    },
+    {
+      "game": 938968004,
+      "repeat": 1,
+      "order": [
+        "angle",
+        "revised"
+      ],
+      "iterations": 151042,
+      "plans": 1522,
+      "ordinary_ms": {
+        "angle": 599.184,
+        "revised": 607.167
+      },
+      "opening_ms": {
+        "angle": 429.908,
+        "revised": 414.723
+      }
+    },
+    {
+      "game": 938968765,
+      "repeat": 1,
+      "order": [
+        "angle",
+        "revised"
+      ],
+      "iterations": 150808,
+      "plans": 1653,
+      "ordinary_ms": {
+        "angle": 607.882,
+        "revised": 624.065
+      },
+      "opening_ms": {
+        "angle": 441.70799999999997,
+        "revised": 447.06300000000005
+      }
+    },
+    {
+      "game": 938966408,
+      "repeat": 1,
+      "order": [
+        "angle",
+        "revised"
+      ],
+      "iterations": 151380,
+      "plans": 1601,
+      "ordinary_ms": {
+        "angle": 671.509,
+        "revised": 669.55
+      },
+      "opening_ms": {
+        "angle": 426.77500000000003,
+        "revised": 445.72900000000004
+      }
+    },
+    {
+      "game": 938968766,
+      "repeat": 1,
+      "order": [
+        "revised",
+        "angle"
+      ],
+      "iterations": 151128,
+      "plans": 1552,
+      "ordinary_ms": {
+        "revised": 611.554,
+        "angle": 629.481
+      },
+      "opening_ms": {
+        "revised": 423.076,
+        "angle": 440.775
+      }
+    },
+    {
+      "game": 938968005,
+      "repeat": 0,
+      "order": [
+        "angle",
+        "revised"
+      ],
+      "iterations": 151080,
+      "plans": 1577,
+      "ordinary_ms": {
+        "angle": 634.1179999999999,
+        "revised": 641.485
+      },
+      "opening_ms": {
+        "angle": 433.723,
+        "revised": 435.281
+      }
+    },
+    {
+      "game": 938966409,
+      "repeat": 1,
+      "order": [
+        "revised",
+        "angle"
+      ],
+      "iterations": 150924,
+      "plans": 1595,
+      "ordinary_ms": {
+        "revised": 633.703,
+        "angle": 657.054
+      },
+      "opening_ms": {
+        "revised": 432.174,
+        "angle": 418.166
+      }
+    },
+    {
+      "game": 938966408,
+      "repeat": 0,
+      "order": [
+        "revised",
+        "angle"
+      ],
+      "iterations": 151380,
+      "plans": 1601,
+      "ordinary_ms": {
+        "revised": 598.749,
+        "angle": 612.6510000000001
+      },
+      "opening_ms": {
+        "revised": 412.264,
+        "angle": 423.951
+      }
+    },
+    {
+      "game": 938966409,
+      "repeat": 0,
+      "order": [
+        "angle",
+        "revised"
+      ],
+      "iterations": 150924,
+      "plans": 1595,
+      "ordinary_ms": {
+        "angle": 668.129,
+        "revised": 605.688
+      },
+      "opening_ms": {
+        "angle": 437.83500000000004,
+        "revised": 435.622
+      }
+    }
+  ],
+  "wall_clock": {
+    "slow_proxy": {
+      "revised": {
+        "count": 451,
+        "iterations": 2182,
+        "mpc_plans": 88,
+        "qre": 104,
+        "latency_p95": 57.808,
+        "late": 0
+      },
+      "angle": {
+        "count": 451,
+        "iterations": 2190,
+        "mpc_plans": 89,
+        "qre": 108,
+        "latency_p95": 57.715999999999994,
+        "late": 0
+      }
+    },
+    "fast_proxy": {
+      "revised": {
+        "count": 451,
+        "iterations": 4764,
+        "mpc_plans": 204,
+        "qre": 98,
+        "latency_p95": 56.66363636363636,
+        "late": 0
+      },
+      "angle": {
+        "count": 451,
+        "iterations": 4424,
+        "mpc_plans": 207,
+        "qre": 98,
+        "latency_p95": 56.73090909090909,
+        "late": 0
+      }
+    }
+  },
+  "method": "Balanced AB/BA order, 18 consecutive observations on each of six official replay inputs, twice. A synthetic clock gives both bots exactly the same work. Wall time is then a separate measurement. Full real-time replay on the two Yizhi1026 seat orders uses the same native 8% MPC budget for both variants."
+}

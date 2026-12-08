@@ -1,0 +1,20 @@
+{
+  "replays": 6,
+  "turns_per_replay": 12,
+  "scores_compared_bitwise": 11621,
+  "cache_hits_compared": 7878,
+  "alternative_hypothesis_rollouts": 168,
+  "mismatches": 0,
+  "standalone_packed_builds": {
+    "revised": {
+      "sha256": "eb4c4ef89f93faf46a9c411c11f03c7478343abcbd3e1676b928b5577142a013",
+      "utf16": 99998,
+      "standalone_turns": 2
+    },
+    "paced": {
+      "sha256": "e009cc79e6468060185f7d406de8330435311addbcea899c369556751f0826cf",
+      "utf16": 99982,
+      "standalone_turns": 2
+    }
+  }
+}

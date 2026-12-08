@@ -1,0 +1,12 @@
+{
+  "base_submission": 41943531,
+  "source_sha256": "23adaaa566999f10dd686b21e9c689c3b20e45260a6536e9bfd363e7573df3e3",
+  "utf16_units": 99825,
+  "paired_decisions": 72,
+  "drive_command_mismatches": 0,
+  "counter_mismatches": 0,
+  "ordinary_local_example": "i8796f2910p387t560",
+  "standalone_turns": 3,
+  "online_message_example_game": 938965199,
+  "schema": "i total completed tree iterations, f first-phase iterations, p complete two-reply MPC plans, t elapsed 0.1 ms at the first output line. No measurement of text flushing or host CPU model."
+}

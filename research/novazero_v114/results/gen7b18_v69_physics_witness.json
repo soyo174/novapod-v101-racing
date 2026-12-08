@@ -1,0 +1,99 @@
+{
+  "recorded_game": {
+    "game": 938922672,
+    "pod_global_index": 1,
+    "one_based_turn": 235,
+    "seed": 404090067,
+    "turns": 500,
+    "before": [
+      14285,
+      4375,
+      20,
+      -152,
+      180,
+      3
+    ],
+    "recorded_command": [
+      4285,
+      4375,
+      200
+    ],
+    "next_observation_from_replay": [
+      14105,
+      4223,
+      -153,
+      -129,
+      180,
+      3
+    ]
+  },
+  "per_version": {
+    "old": {
+      "quoted_next_velocity": [
+        -152,
+        -129
+      ],
+      "compass_cases": 36,
+      "compass_mismatches": 30,
+      "collision_cases_per_seat": 24,
+      "collision_mismatches_seat0": 0,
+      "collision_mismatches_seat1": 16
+    },
+    "new": {
+      "quoted_next_velocity": [
+        -153,
+        -129
+      ],
+      "compass_cases": 36,
+      "compass_mismatches": 0,
+      "collision_cases_per_seat": 24,
+      "collision_mismatches_seat0": 0,
+      "collision_mismatches_seat1": 0
+    }
+  },
+  "initial_seats": {
+    "938972792": {
+      "seat": 0,
+      "squared_grid_gap": 1000324
+    },
+    "938972791": {
+      "seat": 1,
+      "squared_grid_gap": 9003136
+    },
+    "938971839": {
+      "seat": 1,
+      "squared_grid_gap": 9003240
+    },
+    "938971838": {
+      "seat": 0,
+      "squared_grid_gap": 1000360
+    },
+    "938970764": {
+      "seat": 0,
+      "squared_grid_gap": 1000400
+    },
+    "938970763": {
+      "seat": 1,
+      "squared_grid_gap": 8994148
+    },
+    "938968766": {
+      "seat": 0,
+      "squared_grid_gap": 1001104
+    },
+    "938968765": {
+      "seat": 1,
+      "squared_grid_gap": 9000916
+    },
+    "938968005": {
+      "seat": 1,
+      "squared_grid_gap": 9003584
+    },
+    "938968004": {
+      "seat": 0,
+      "squared_grid_gap": 1002280
+    }
+  },
+  "seed_generated_matches": 5,
+  "exact_archived_maps": 5,
+  "method": "Absolute Go referee as an independent collision oracle, release acceleration expressions, and reconstruction from the quoted game's two recorded command streams. Both research candidates share these physics changes."
+}

@@ -1,0 +1,376 @@
+{
+  "submission": 41943531,
+  "source_sha256": "97cb836aba356a656acad7d588308f946bfaa24631f131a0c78c10e1b20839df",
+  "calibration": "Historical V105.1 local-budget ratios, not measurements of current server hardware.",
+  "machine": "Intel i5-12400F, Windows x86-64, GCC",
+  "gcc": "15.2.0",
+  "tiers": {
+    "desktop": 1.0,
+    "fast_proxy": 0.55,
+    "slow_proxy": 0.25
+  },
+  "fixtures": {
+    "938966408": {
+      "seat": 0,
+      "opponent": "AllanB",
+      "agent": 6984389
+    },
+    "938966409": {
+      "seat": 1,
+      "opponent": "AllanB",
+      "agent": 6984389
+    },
+    "938968004": {
+      "seat": 0,
+      "opponent": "Yizhi1026",
+      "agent": 6984389
+    },
+    "938968005": {
+      "seat": 1,
+      "opponent": "Yizhi1026",
+      "agent": 6984389
+    },
+    "938968765": {
+      "seat": 1,
+      "opponent": "Yizhi1026",
+      "agent": 6984389
+    },
+    "938968766": {
+      "seat": 0,
+      "opponent": "Yizhi1026",
+      "agent": 6984389
+    }
+  },
+  "regular_positions": 36,
+  "total_measurements": 294,
+  "stats": {
+    "desktop_source_flags": {
+      "regular": {
+        "n": 72,
+        "median": {
+          "iterations": 8615.0,
+          "first_iterations": 2809.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 8557.0,
+          "avg_depth": 4.309457378286356,
+          "depth_max": 12.0,
+          "mpc_plans": 384.0,
+          "mpc_attempts": 586.0,
+          "mpc_duplicates": 170.0,
+          "mpc_rollouts": 794.0,
+          "mpc_steps": 3176.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 79.5,
+          "qre_rows": 9.0,
+          "qre_columns": 8.0,
+          "emulated_output_ms": 56.1365
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          7644,
+          9814
+        ],
+        "qre_entered": 70,
+        "qre_timed_out": 1,
+        "qre_entry_late": 0,
+        "mpc_proposed": 72,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 56.314
+      },
+      "opening": {
+        "n": 12,
+        "median": {
+          "iterations": 71709.0,
+          "first_iterations": 34214.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 71709.0,
+          "avg_depth": 5.10292036003629,
+          "depth_max": 14.0,
+          "mpc_plans": 1490.0,
+          "mpc_attempts": 462093.0,
+          "mpc_duplicates": 460540.5,
+          "mpc_rollouts": 2996.0,
+          "mpc_steps": 11984.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 25.0,
+          "qre_rows": 6.0,
+          "qre_columns": 6.0,
+          "emulated_output_ms": 577.745
+        },
+        "edge_pool_stops": 12,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          71288,
+          72340
+        ],
+        "qre_entered": 12,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 12,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 667.023
+      }
+    },
+    "fast_proxy_source_flags": {
+      "regular": {
+        "n": 72,
+        "median": {
+          "iterations": 4740.0,
+          "first_iterations": 1544.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 4725.5,
+          "avg_depth": 4.094875214909356,
+          "depth_max": 11.0,
+          "mpc_plans": 211.5,
+          "mpc_attempts": 286.0,
+          "mpc_duplicates": 67.5,
+          "mpc_rollouts": 443.5,
+          "mpc_steps": 1774.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 83.0,
+          "qre_rows": 9.5,
+          "qre_columns": 9.0,
+          "emulated_output_ms": 56.31545454545454
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          4034,
+          5570
+        ],
+        "qre_entered": 72,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 72,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 56.636363636363626
+      },
+      "opening": {
+        "n": 12,
+        "median": {
+          "iterations": 56871.0,
+          "first_iterations": 19390.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 56871.0,
+          "avg_depth": 4.981268442422591,
+          "depth_max": 14.0,
+          "mpc_plans": 1565.0,
+          "mpc_attempts": 190534.0,
+          "mpc_duplicates": 189145.5,
+          "mpc_rollouts": 3146.0,
+          "mpc_steps": 12584.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 28.5,
+          "qre_rows": 7.0,
+          "qre_columns": 6.0,
+          "emulated_output_ms": 792.130909090909
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          56004,
+          60224
+        ],
+        "qre_entered": 12,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 12,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 792.161818181818
+      }
+    },
+    "slow_proxy_source_flags": {
+      "regular": {
+        "n": 72,
+        "median": {
+          "iterations": 2170.0,
+          "first_iterations": 718.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 2158.0,
+          "avg_depth": 3.7962319532738897,
+          "depth_max": 10.0,
+          "mpc_plans": 92.0,
+          "mpc_attempts": 115.5,
+          "mpc_duplicates": 25.5,
+          "mpc_rollouts": 204.0,
+          "mpc_steps": 816.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 82.5,
+          "qre_rows": 10.0,
+          "qre_columns": 9.0,
+          "emulated_output_ms": 56.75
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          1854,
+          2548
+        ],
+        "qre_entered": 72,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 72,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 57.372
+      },
+      "opening": {
+        "n": 12,
+        "median": {
+          "iterations": 25325.0,
+          "first_iterations": 8497.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 25325.0,
+          "avg_depth": 4.5991291529902565,
+          "depth_max": 13.0,
+          "mpc_plans": 1296.0,
+          "mpc_attempts": 26294.5,
+          "mpc_duplicates": 24876.5,
+          "mpc_rollouts": 2608.0,
+          "mpc_steps": 10432.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 34.0,
+          "qre_rows": 7.0,
+          "qre_columns": 7.0,
+          "emulated_output_ms": 792.354
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          23202,
+          27418
+        ],
+        "qre_entered": 12,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 12,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 792.4399999999999
+      }
+    },
+    "desktop_compiler_o3": {
+      "regular": {
+        "n": 36,
+        "median": {
+          "iterations": 8860.0,
+          "first_iterations": 2905.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 8812.0,
+          "avg_depth": 4.332387744809921,
+          "depth_max": 12.0,
+          "mpc_plans": 395.5,
+          "mpc_attempts": 614.0,
+          "mpc_duplicates": 175.5,
+          "mpc_rollouts": 811.5,
+          "mpc_steps": 3246.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 80.0,
+          "qre_rows": 9.0,
+          "qre_columns": 8.0,
+          "emulated_output_ms": 56.1335
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          7342,
+          10210
+        ],
+        "qre_entered": 35,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 36,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 56.287
+      },
+      "opening": {
+        "n": 6,
+        "median": {
+          "iterations": 71698.5,
+          "first_iterations": 35172.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 71698.5,
+          "avg_depth": 5.10292036003629,
+          "depth_max": 14.0,
+          "mpc_plans": 1572.5,
+          "mpc_attempts": 699121.5,
+          "mpc_duplicates": 697453.0,
+          "mpc_rollouts": 3161.0,
+          "mpc_steps": 12644.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 24.0,
+          "qre_rows": 6.0,
+          "qre_columns": 6.0,
+          "emulated_output_ms": 553.308
+        },
+        "edge_pool_stops": 6,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          71294,
+          72340
+        ],
+        "qre_entered": 6,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 6,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 633.457
+      }
+    }
+  },
+  "both_pods_equivalent_threshold": "same drive mode/power and effective rotation within 0.5 degrees per pod using rounded observable orientation",
+  "comparisons": {
+    "slow_proxy_fast_proxy": {
+      "same": 54,
+      "total": 72,
+      "different": 18
+    },
+    "slow_proxy_desktop": {
+      "same": 49,
+      "total": 72,
+      "different": 23
+    },
+    "fast_proxy_desktop": {
+      "same": 61,
+      "total": 72,
+      "different": 11
+    },
+    "desktop_desktop": {
+      "same": 35,
+      "total": 36,
+      "different": 1
+    },
+    "fast_proxy_fast_proxy": {
+      "same": 33,
+      "total": 36,
+      "different": 3
+    },
+    "slow_proxy_slow_proxy": {
+      "same": 31,
+      "total": 36,
+      "different": 5
+    }
+  },
+  "same_submission_observed_actions": {
+    "desktop": {
+      "matches": 61,
+      "n": 72
+    },
+    "fast_proxy": {
+      "matches": 59,
+      "n": 72
+    },
+    "slow_proxy": {
+      "matches": 50,
+      "n": 72
+    }
+  },
+  "notes": "Deterministic, lower-work prefix, recorded previous commands fed to hidden-state tracker. Repeated local-speed comparisons are paired on identical prefix outputs, carried visits and timers. End-to-end output and stage latency use wall time. Ratios emulate search throughput, not process startup, network delays, cache behavior or host scheduler stalls."
+}

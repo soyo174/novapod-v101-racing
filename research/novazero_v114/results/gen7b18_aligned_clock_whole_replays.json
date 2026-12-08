@@ -1,0 +1,228 @@
+{
+  "games": [
+    938968765,
+    938968766
+  ],
+  "fixtures": [
+    938966408,
+    938966409,
+    938968004,
+    938968005,
+    938968765,
+    938968766
+  ],
+  "submission": 41943531,
+  "conditions": "All stages run with real clocks scaled at a constant per-game ratio. The same official observations and last emitted commands are restored on every turn. Each tier retains its own tree and warm history.",
+  "stats": {
+    "desktop": {
+      "regular": {
+        "n": 451,
+        "median": {
+          "iterations": 8686,
+          "first_iterations": 2876,
+          "nodes_carried": 115,
+          "start_visits": 129,
+          "nodes_new": 8684,
+          "avg_depth": 4.4140032948929155,
+          "depth_max": 12,
+          "mpc_plans": 393,
+          "mpc_attempts": 598,
+          "mpc_duplicates": 198,
+          "mpc_rollouts": 804,
+          "mpc_steps": 3216,
+          "mpc_reranked": 4,
+          "qre_passes": 89,
+          "qre_rows": 9,
+          "qre_columns": 8,
+          "emulated_output_ms": 56.154
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          7800,
+          9178
+        ],
+        "qre_entered": 451,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 451,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 56.319
+      },
+      "opening": {
+        "n": 2,
+        "median": {
+          "iterations": 71396.5,
+          "first_iterations": 29287.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 71396.5,
+          "avg_depth": 5.098713576358904,
+          "depth_max": 13.5,
+          "mpc_plans": 1794.0,
+          "mpc_attempts": 441261.0,
+          "mpc_duplicates": 439467.0,
+          "mpc_rollouts": 3604.0,
+          "mpc_steps": 14416.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 29.0,
+          "qre_rows": 6.5,
+          "qre_columns": 6.5,
+          "emulated_output_ms": 609.7955000000001
+        },
+        "edge_pool_stops": 2,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          71319,
+          71474
+        ],
+        "qre_entered": 2,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 2,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 623.075
+      }
+    },
+    "fast_proxy": {
+      "regular": {
+        "n": 451,
+        "median": {
+          "iterations": 4756,
+          "first_iterations": 1564,
+          "nodes_carried": 87,
+          "start_visits": 94,
+          "nodes_new": 4756,
+          "avg_depth": 4.145499108734403,
+          "depth_max": 11,
+          "mpc_plans": 210,
+          "mpc_attempts": 272,
+          "mpc_duplicates": 64,
+          "mpc_rollouts": 439,
+          "mpc_steps": 1752,
+          "mpc_reranked": 4,
+          "qre_passes": 97,
+          "qre_rows": 9,
+          "qre_columns": 9,
+          "emulated_output_ms": 56.310909090909085
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          4222,
+          5100
+        ],
+        "qre_entered": 451,
+        "qre_timed_out": 1,
+        "qre_entry_late": 0,
+        "mpc_proposed": 451,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 56.665454545454544
+      },
+      "opening": {
+        "n": 2,
+        "median": {
+          "iterations": 53408.0,
+          "first_iterations": 17312.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 53408.0,
+          "avg_depth": 4.979574632396332,
+          "depth_max": 13.5,
+          "mpc_plans": 1765.5,
+          "mpc_attempts": 167306.0,
+          "mpc_duplicates": 165540.5,
+          "mpc_rollouts": 3547.0,
+          "mpc_steps": 14188.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 32.0,
+          "qre_rows": 6.5,
+          "qre_columns": 6.5,
+          "emulated_output_ms": 792.14
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          51194,
+          55622
+        ],
+        "qre_entered": 2,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 2,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 792.1654545454545
+      }
+    },
+    "slow_proxy": {
+      "regular": {
+        "n": 451,
+        "median": {
+          "iterations": 2162,
+          "first_iterations": 700,
+          "nodes_carried": 35,
+          "start_visits": 36,
+          "nodes_new": 2152,
+          "avg_depth": 3.761386138613861,
+          "depth_max": 10,
+          "mpc_plans": 91,
+          "mpc_attempts": 112,
+          "mpc_duplicates": 20,
+          "mpc_rollouts": 204,
+          "mpc_steps": 816,
+          "mpc_reranked": 4,
+          "qre_passes": 106,
+          "qre_rows": 10,
+          "qre_columns": 9,
+          "emulated_output_ms": 56.831999999999994
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          1802,
+          2330
+        ],
+        "qre_entered": 451,
+        "qre_timed_out": 12,
+        "qre_entry_late": 0,
+        "mpc_proposed": 451,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 57.784
+      },
+      "opening": {
+        "n": 2,
+        "median": {
+          "iterations": 24914.0,
+          "first_iterations": 8209.0,
+          "nodes_carried": 1.0,
+          "start_visits": 1.0,
+          "nodes_new": 24914.0,
+          "avg_depth": 4.662888597630191,
+          "depth_max": 13.5,
+          "mpc_plans": 1225.5,
+          "mpc_attempts": 29018.5,
+          "mpc_duplicates": 27792.5,
+          "mpc_rollouts": 2467.5,
+          "mpc_steps": 9870.0,
+          "mpc_reranked": 4.0,
+          "qre_passes": 44.5,
+          "qre_rows": 7.0,
+          "qre_columns": 7.5,
+          "emulated_output_ms": 792.366
+        },
+        "edge_pool_stops": 0,
+        "node_pool_stops": 0,
+        "iteration_p10_p90": [
+          24254,
+          25574
+        ],
+        "qre_entered": 2,
+        "qre_timed_out": 0,
+        "qre_entry_late": 0,
+        "mpc_proposed": 2,
+        "beyond_official_deadline": 0,
+        "p95_emulated_output_ms": 792.392
+      }
+    }
+  }
+}

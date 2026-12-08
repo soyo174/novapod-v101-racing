@@ -1,0 +1,1201 @@
+{
+  "observed_utc": "2026-12-08T09:21:30.040785+00:00",
+  "focus_agent": 6984224,
+  "leaders_at_snapshot": [
+    {
+      "rank": 1,
+      "nickname": "FrancoisB",
+      "league": "Legend",
+      "score": 55.04,
+      "language": "Rust",
+      "country": "US",
+      "agent_id": 6976658,
+      "percentage": 100
+    },
+    {
+      "rank": 2,
+      "nickname": "Yizhi1026",
+      "league": "Legend",
+      "score": 53.62,
+      "language": "C++",
+      "country": "US",
+      "agent_id": 6984224,
+      "percentage": 100
+    },
+    {
+      "rank": 3,
+      "nickname": "AllanB",
+      "league": "Legend",
+      "score": 50.75,
+      "language": "C++",
+      "country": "EE",
+      "agent_id": 6836423,
+      "percentage": 100
+    },
+    {
+      "rank": 4,
+      "nickname": "satori_5",
+      "league": "Legend",
+      "score": 49.63,
+      "language": "C++",
+      "country": "CN",
+      "agent_id": 6984389,
+      "percentage": 98,
+      "me": true
+    },
+    {
+      "rank": 5,
+      "nickname": "PipeYume",
+      "league": "Legend",
+      "score": 48.6,
+      "language": "C++",
+      "country": "SG",
+      "agent_id": 6984219,
+      "percentage": 100
+    }
+  ],
+  "current_progress": {
+    "submission_id": 41943531,
+    "percentage": 100,
+    "rank": 4,
+    "score": 49.63,
+    "in_progress": false
+  },
+  "submissions": {
+    "41943339": {
+      "indexed": 222,
+      "completed": 222,
+      "direct": {
+        "n": 20,
+        "results": {
+          "loss": 15,
+          "win": 5
+        },
+        "by_seat": {
+          "0": {
+            "loss": 6,
+            "win": 4
+          },
+          "1": {
+            "loss": 9,
+            "win": 1
+          }
+        },
+        "checkpoint_losses": 2,
+        "output_losses": 0
+      },
+      "direct_games": [
+        {
+          "game": 938958883,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "135139608",
+          "map": "13522 2357 12925 7198 5627 2588 4087 7409",
+          "own_extra_stdout": 0,
+          "own_lines": 604,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938958882,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "135139608",
+          "map": "13522 2357 12925 7198 5627 2588 4087 7409",
+          "own_extra_stdout": 0,
+          "own_lines": 468,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938956969,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "678754861",
+          "map": "11219 5402 7247 6640 5453 2859 10318 3339",
+          "own_extra_stdout": 0,
+          "own_lines": 394,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938956968,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "678754861",
+          "map": "11219 5402 7247 6640 5453 2859 10318 3339",
+          "own_extra_stdout": 0,
+          "own_lines": 220,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938956940,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "176150446",
+          "map": "3666 4393 7979 7925 13296 5525 9588 1421",
+          "own_extra_stdout": 0,
+          "own_lines": 410,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938956939,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "176150446",
+          "map": "3666 4393 7979 7925 13296 5525 9588 1421",
+          "own_extra_stdout": 0,
+          "own_lines": 406,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938955536,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": true,
+          "own_clock": false,
+          "seed": "308392921",
+          "map": "3567 5206 13594 7577 12441 1335 10568 5973",
+          "own_extra_stdout": 0,
+          "own_lines": 528,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores",
+            "tooltips"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938955535,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "308392921",
+          "map": "3567 5206 13594 7577 12441 1335 10568 5973",
+          "own_extra_stdout": 0,
+          "own_lines": 662,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938954691,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "389597236",
+          "map": "3141 7525 9491 4387 14519 7768 6292 4302 7816 887 7656 5992",
+          "own_extra_stdout": 0,
+          "own_lines": 900,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938954689,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": true,
+          "own_clock": false,
+          "seed": "389597236",
+          "map": "3141 7525 9491 4387 14519 7768 6292 4302 7816 887 7656 5992",
+          "own_extra_stdout": 0,
+          "own_lines": 798,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores",
+            "tooltips"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938954575,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "834491930",
+          "map": "2667 7000 10022 5986 13897 1926 8025 3272",
+          "own_extra_stdout": 0,
+          "own_lines": 518,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938954574,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "834491930",
+          "map": "2667 7000 10022 5986 13897 1926 8025 3272",
+          "own_extra_stdout": 0,
+          "own_lines": 546,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938953626,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "win",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "357298788",
+          "map": "9114 1821 5032 5279 11490 6075",
+          "own_extra_stdout": 0,
+          "own_lines": 482,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938953625,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "win",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "357298788",
+          "map": "9114 1821 5032 5279 11490 6075",
+          "own_extra_stdout": 0,
+          "own_lines": 340,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores",
+            "tooltips"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938953219,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "win",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "535626515",
+          "map": "13273 5556 9536 1424 3613 4441 8009 7915",
+          "own_extra_stdout": 0,
+          "own_lines": 368,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938953218,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "535626515",
+          "map": "13273 5556 9536 1424 3613 4441 8009 7915",
+          "own_extra_stdout": 0,
+          "own_lines": 370,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938952995,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "202509701",
+          "map": "7252 6635 5406 2847 10298 3348 11199 5437",
+          "own_extra_stdout": 0,
+          "own_lines": 476,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938952994,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "win",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "202509701",
+          "map": "7252 6635 5406 2847 10298 3348 11199 5437",
+          "own_extra_stdout": 0,
+          "own_lines": 272,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938951660,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "win",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "808266285",
+          "map": "3128 7529 9502 4390 14495 7753 6334 4278 7820 854 7667 5953",
+          "own_extra_stdout": 0,
+          "own_lines": 640,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938951659,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "808266285",
+          "map": "3128 7529 9502 4390 14495 7753 6334 4278 7820 854 7667 5953",
+          "own_extra_stdout": 0,
+          "own_lines": 826,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        }
+      ],
+      "loss_reasons_checked": {
+        "n": 15,
+        "results": {
+          "loss": 15
+        },
+        "by_seat": {
+          "0": {
+            "loss": 6
+          },
+          "1": {
+            "loss": 9
+          }
+        },
+        "checkpoint_losses": 2,
+        "output_losses": 0
+      },
+      "focus_own_stdout_lines": 10228,
+      "focus_own_extra_stdout": 0,
+      "known_frame_fields": [
+        "agent",
+        "frame",
+        "referee",
+        "stdout",
+        "summary"
+      ],
+      "known_game_options": [
+        "map",
+        "pod_per_player",
+        "pod_timeout",
+        "seed"
+      ]
+    },
+    "41943531": {
+      "indexed": 220,
+      "completed": 220,
+      "direct": {
+        "n": 10,
+        "results": {
+          "loss": 8,
+          "win": 2
+        },
+        "by_seat": {
+          "0": {
+            "loss": 3,
+            "win": 2
+          },
+          "1": {
+            "loss": 5
+          }
+        },
+        "checkpoint_losses": 1,
+        "output_losses": 0
+      },
+      "direct_games": [
+        {
+          "game": 938972792,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "874837684",
+          "map": "3600 5262 13844 5068 10672 2293 8680 7472 7229 2171",
+          "own_extra_stdout": 0,
+          "own_lines": 586,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938972791,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "874837684",
+          "map": "3600 5262 13844 5068 10672 2293 8680 7472 7229 2171",
+          "own_extra_stdout": 0,
+          "own_lines": 660,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938971839,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "922573286",
+          "map": "10262 4927 6116 2225 3038 5171 6287 7734 14120 7747 13871 1207",
+          "own_extra_stdout": 0,
+          "own_lines": 758,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938971838,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "922573286",
+          "map": "10262 4927 6116 2225 3038 5171 6287 7734 14120 7747 13871 1207",
+          "own_extra_stdout": 0,
+          "own_lines": 702,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938970764,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "win",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "756558853",
+          "map": "3612 4445 8027 7899 13326 5530 9575 1401",
+          "own_extra_stdout": 0,
+          "own_lines": 582,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938970763,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "756558853",
+          "map": "3612 4445 8027 7899 13326 5530 9575 1401",
+          "own_extra_stdout": 0,
+          "own_lines": 426,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938968766,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "win",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "709152245",
+          "map": "9397 7244 5978 4241 14641 1395 3475 7222",
+          "own_extra_stdout": 0,
+          "own_lines": 444,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938968765,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "709152245",
+          "map": "9397 7244 5978 4241 14641 1395 3475 7222",
+          "own_extra_stdout": 0,
+          "own_lines": 462,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938968005,
+          "seat": 1,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": false,
+          "own_clock": false,
+          "seed": "667850761",
+          "map": "7175 2152 3573 5260 13860 5074 10702 2297 8695 7437",
+          "own_extra_stdout": 0,
+          "own_lines": 730,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        },
+        {
+          "game": 938968004,
+          "seat": 0,
+          "opponent": 6984224,
+          "outcome": "loss",
+          "own_gate": true,
+          "own_clock": false,
+          "seed": "667850761",
+          "map": "7175 2152 3573 5260 13860 5074 10702 2297 8695 7437",
+          "own_extra_stdout": 0,
+          "own_lines": 356,
+          "frame_keys": [
+            "agent",
+            "frame",
+            "referee",
+            "stdout",
+            "summary"
+          ],
+          "game_keys": [
+            "agents",
+            "frames",
+            "game_id",
+            "game_options",
+            "limits",
+            "ranking",
+            "scores",
+            "tooltips"
+          ],
+          "game_option_keys": [
+            "map",
+            "pod_per_player",
+            "pod_timeout",
+            "seed"
+          ]
+        }
+      ],
+      "loss_reasons_checked": {
+        "n": 45,
+        "results": {
+          "loss": 45
+        },
+        "by_seat": {
+          "0": {
+            "loss": 17
+          },
+          "1": {
+            "loss": 28
+          }
+        },
+        "checkpoint_losses": 12,
+        "output_losses": 0
+      },
+      "focus_own_stdout_lines": 5706,
+      "focus_own_extra_stdout": 0,
+      "known_frame_fields": [
+        "agent",
+        "frame",
+        "referee",
+        "stdout",
+        "summary"
+      ],
+      "known_game_options": [
+        "map",
+        "pod_per_player",
+        "pod_timeout",
+        "seed"
+      ]
+    }
+  }
+}

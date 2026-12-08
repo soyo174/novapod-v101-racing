@@ -1,0 +1,453 @@
+{
+  "submission": 41943531,
+  "pool_nodes": 131072,
+  "extra_bytes_for_both_edge_arrays": 16777216,
+  "stats": {
+    "desktop": {
+      "24": {
+        "n": 6,
+        "iterations": 71728.0,
+        "ms": 586.579,
+        "edge_stops": 6,
+        "node_stops": 0
+      },
+      "40": {
+        "n": 6,
+        "iterations": 103648.0,
+        "ms": 792.065,
+        "edge_stops": 0,
+        "node_stops": 0
+      }
+    },
+    "fast_proxy": {
+      "24": {
+        "n": 6,
+        "iterations": 56595.0,
+        "ms": 792.1281818181817,
+        "edge_stops": 0,
+        "node_stops": 0
+      },
+      "40": {
+        "n": 6,
+        "iterations": 57939.0,
+        "ms": 792.1381818181818,
+        "edge_stops": 0,
+        "node_stops": 0
+      }
+    },
+    "slow_proxy": {
+      "24": {
+        "n": 6,
+        "iterations": 26008.0,
+        "ms": 792.36,
+        "edge_stops": 0,
+        "node_stops": 0
+      },
+      "40": {
+        "n": 6,
+        "iterations": 25447.0,
+        "ms": 792.3679999999999,
+        "edge_stops": 0,
+        "node_stops": 0
+      }
+    }
+  },
+  "rows": [
+    {
+      "game": 938968765,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 57362,
+      "nodes": 57363,
+      "edges": 2534752,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1527272727272
+    },
+    {
+      "game": 938968004,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 58778,
+      "nodes": 58779,
+      "edges": 2560480,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1581818181818
+    },
+    {
+      "game": 938968766,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 62478,
+      "nodes": 62479,
+      "edges": 2756576,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1181818181818
+    },
+    {
+      "game": 938968005,
+      "tier": "desktop",
+      "capacity_per_pool_node": 24,
+      "iterations": 71747,
+      "nodes": 71748,
+      "edges": 3145696,
+      "edge_stops": 1,
+      "node_stops": 0,
+      "emulated_ms": 542.902
+    },
+    {
+      "game": 938966408,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 27178,
+      "nodes": 27179,
+      "edges": 1185504,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.308
+    },
+    {
+      "game": 938968765,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 24664,
+      "nodes": 24665,
+      "edges": 1085536,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.436
+    },
+    {
+      "game": 938966408,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 51886,
+      "nodes": 51887,
+      "edges": 2254368,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1309090909091
+    },
+    {
+      "game": 938968005,
+      "tier": "desktop",
+      "capacity_per_pool_node": 40,
+      "iterations": 105480,
+      "nodes": 105481,
+      "edges": 4624480,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.058
+    },
+    {
+      "game": 938966408,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 26030,
+      "nodes": 26031,
+      "edges": 1136096,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.408
+    },
+    {
+      "game": 938966409,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 24216,
+      "nodes": 24217,
+      "edges": 1040160,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.28
+    },
+    {
+      "game": 938966409,
+      "tier": "desktop",
+      "capacity_per_pool_node": 40,
+      "iterations": 103206,
+      "nodes": 103207,
+      "edges": 4516832,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.09
+    },
+    {
+      "game": 938968004,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 23610,
+      "nodes": 23611,
+      "edges": 1029728,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.368
+    },
+    {
+      "game": 938968005,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 25672,
+      "nodes": 25673,
+      "edges": 1124576,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.404
+    },
+    {
+      "game": 938966409,
+      "tier": "desktop",
+      "capacity_per_pool_node": 24,
+      "iterations": 71709,
+      "nodes": 71710,
+      "edges": 3145696,
+      "edge_stops": 1,
+      "node_stops": 0,
+      "emulated_ms": 575.438
+    },
+    {
+      "game": 938968005,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 25096,
+      "nodes": 25097,
+      "edges": 1099680,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.328
+    },
+    {
+      "game": 938966408,
+      "tier": "desktop",
+      "capacity_per_pool_node": 24,
+      "iterations": 72244,
+      "nodes": 72245,
+      "edges": 3145696,
+      "edge_stops": 1,
+      "node_stops": 0,
+      "emulated_ms": 561.235
+    },
+    {
+      "game": 938966409,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 27482,
+      "nodes": 27483,
+      "edges": 1185056,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.32
+    },
+    {
+      "game": 938968004,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 55472,
+      "nodes": 55473,
+      "edges": 2418208,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1290909090908
+    },
+    {
+      "game": 938968766,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 57450,
+      "nodes": 57451,
+      "edges": 2535712,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1254545454544
+    },
+    {
+      "game": 938966408,
+      "tier": "desktop",
+      "capacity_per_pool_node": 40,
+      "iterations": 100684,
+      "nodes": 100685,
+      "edges": 4399840,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.072
+    },
+    {
+      "game": 938968766,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 25798,
+      "nodes": 25799,
+      "edges": 1122656,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.412
+    },
+    {
+      "game": 938966409,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 58488,
+      "nodes": 58489,
+      "edges": 2573280,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1454545454545
+    },
+    {
+      "game": 938968765,
+      "tier": "desktop",
+      "capacity_per_pool_node": 40,
+      "iterations": 102274,
+      "nodes": 102275,
+      "edges": 4507616,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.073
+    },
+    {
+      "game": 938968765,
+      "tier": "desktop",
+      "capacity_per_pool_node": 24,
+      "iterations": 71314,
+      "nodes": 71315,
+      "edges": 3145696,
+      "edge_stops": 1,
+      "node_stops": 0,
+      "emulated_ms": 599.922
+    },
+    {
+      "game": 938966408,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 56542,
+      "nodes": 56543,
+      "edges": 2459104,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.18
+    },
+    {
+      "game": 938968766,
+      "tier": "desktop",
+      "capacity_per_pool_node": 24,
+      "iterations": 71474,
+      "nodes": 71475,
+      "edges": 3145696,
+      "edge_stops": 1,
+      "node_stops": 0,
+      "emulated_ms": 614.095
+    },
+    {
+      "game": 938968004,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 27192,
+      "nodes": 27193,
+      "edges": 1181408,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.292
+    },
+    {
+      "game": 938968005,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 55306,
+      "nodes": 55307,
+      "edges": 2424480,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1199999999999
+    },
+    {
+      "game": 938968765,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 25020,
+      "nodes": 25021,
+      "edges": 1100896,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.552
+    },
+    {
+      "game": 938968005,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 58428,
+      "nodes": 58429,
+      "edges": 2559840,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1218181818181
+    },
+    {
+      "game": 938968004,
+      "tier": "desktop",
+      "capacity_per_pool_node": 40,
+      "iterations": 104090,
+      "nodes": 104091,
+      "edges": 4533920,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.0550000000001
+    },
+    {
+      "game": 938968766,
+      "tier": "slow_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 26344,
+      "nodes": 26345,
+      "edges": 1146912,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.352
+    },
+    {
+      "game": 938968765,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 40,
+      "iterations": 56848,
+      "nodes": 56849,
+      "edges": 2511648,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1672727272727
+    },
+    {
+      "game": 938968766,
+      "tier": "desktop",
+      "capacity_per_pool_node": 40,
+      "iterations": 104796,
+      "nodes": 104797,
+      "edges": 4599008,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.053
+    },
+    {
+      "game": 938968004,
+      "tier": "desktop",
+      "capacity_per_pool_node": 24,
+      "iterations": 72340,
+      "nodes": 72341,
+      "edges": 3145696,
+      "edge_stops": 1,
+      "node_stops": 0,
+      "emulated_ms": 597.72
+    },
+    {
+      "game": 938966409,
+      "tier": "fast_proxy",
+      "capacity_per_pool_node": 24,
+      "iterations": 56648,
+      "nodes": 56649,
+      "edges": 2491296,
+      "edge_stops": 0,
+      "node_stops": 0,
+      "emulated_ms": 792.1272727272726
+    }
+  ]
+}
