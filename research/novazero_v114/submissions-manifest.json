@@ -131,8 +131,25 @@
       800,
       60
     ],
-    "status": "SUBMITTED, server source verified",
+    "status": "SUPERSEDED after GCC intrinsic macro compile failure",
     "receipt": "research/novazero_v114/results/v115b_simd_opening_ladder_receipt.json",
-    "reproduction": "research/novazero_v114/results/v115b_simd_opening_validation.json"
+    "reproduction": "research/novazero_v114/results/v115b_simd_opening_validation.json",
+    "superseded_by_submission_id": 41945757
+  },
+  {
+    "file": "versions/novapod_v115b_simd_opening_gcc_submit.cpp",
+    "utf16_code_units": 99977,
+    "bytes": 243140,
+    "sha256": "62bbda2e5cffdc673d0c5608912dcb3558c01a35a4bd26c11794b72d93440099",
+    "cg_submission_id": 41945757,
+    "version": "V115b 首回合容量与编译兼容修复",
+    "source_baseline_submission_id": 41945662,
+    "budget_ms": [
+      800,
+      60
+    ],
+    "status": "SUBMITTED, server source and playable arena replays verified",
+    "receipt": "research/novazero_v114/results/v115b_simd_opening_gcc_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/v115b_simd_opening_gcc_validation.json"
   }
 ]

@@ -278,3 +278,9 @@ CodinGame 41945472 使用原提交 41942642 在服务器存档的 C++ 源码。�
 CodinGame 41945662 使用原版 Gen-7b 权重，首回合预算 800 ms，后续回合 60 ms。候选用 AVX2 筛选联合动作，扩大了节点池和联合动作索引表，并将赛道坐标设为共享数据。服务器存档与归档源码逐字节一致，共 99,972 个 UTF-16 代码单元。 [提交源码](versions/novapod_v115b_simd_opening_submit.cpp) [提交回执](research/novazero_v114/results/v115b_simd_opening_ladder_receipt.json)
 
 同一批 20 张地图换边共测试 40 个开局。首拍中位耗时由 412.9 ms 提升到 792.1 ms，搜索迭代中位数由 71,761 提升到 139,465。索引容量提前停搜从 40 次降到 0 次。固定 1,536 次迭代的子树复用回放覆盖 2,287 回合，出招一致。对 v69 的 8 局换边测试为 3 胜 5 负，程序发令零超时。 [本地验证与复现记录](research/novazero_v114/results/v115b_simd_opening_validation.json)
+
+## 13. V115b 编译兼容修复
+
+CodinGame 41945662 的 12 局抽查均在编译时遇到 AVX2 宏实参错误，天梯将结果显示为超时。修正版显式保留 intrinsic 调用的括号，并强制内联向量取最大值的辅助函数。Gen-7b 权重和 800/60 ms 搜索预算沿用首回合容量修复版。 [修复源码](versions/novapod_v115b_simd_opening_gcc_submit.cpp)
+
+CodinGame 41945757 的服务器源码与本地修正版逐字节一致，包体为 99,977 个 UTF-16 代码单元。本地使用实际 AVX2 头文件验证默认与优化编译路径，默认编译产物通过六个开局的 72 回合发令检查。线上抽查 9 局，其中 7 局正常发令，2 局报编译耗时中断。 [提交回执](research/novazero_v114/results/v115b_simd_opening_gcc_ladder_receipt.json) [验证记录与复现命令](research/novazero_v114/results/v115b_simd_opening_gcc_validation.json)

@@ -1,0 +1,360 @@
+{
+  "source": "versions/novapod_v115b_simd_opening_gcc_submit.cpp",
+  "source_sha256": "62bbda2e5cffdc673d0c5608912dcb3558c01a35a4bd26c11794b72d93440099",
+  "compile_default_path": "g++ -std=gnu++17 -O0 -finput-charset=UTF-8 versions/novapod_v115b_simd_opening_gcc_submit.cpp -o novapod_v115b_opening_gcc",
+  "compile_optimized_path": "g++ -std=gnu++17 -O3 -finput-charset=UTF-8 versions/novapod_v115b_simd_opening_gcc_submit.cpp -o novapod_v115b_opening_gcc",
+  "previous_ladder_compile_failure": {
+    "submission_id": 41945662,
+    "sampled": 12,
+    "compile_macro_errors": 12,
+    "game_ids": [
+      939349452,
+      939349456,
+      939349462,
+      939349459,
+      939349450,
+      939349454,
+      939349447,
+      939349444,
+      939349443,
+      939349440,
+      939349435,
+      939349438
+    ]
+  },
+  "local_compiler_and_replay_validation": {
+    "source_sha256": "62bbda2e5cffdc673d0c5608912dcb3558c01a35a4bd26c11794b72d93440099",
+    "source_utf16": 99977,
+    "compiler": "g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r7) 15.2.0",
+    "compiler_args": [
+      "-std=gnu++17",
+      "-O0",
+      "-pipe"
+    ],
+    "old_submission_reproduced_error": "_mm256_permute4x64_epi64 macro arity at -O0",
+    "match_unpacked_reference_with_actual_headers_o0": true,
+    "match_previous_optimized_instructions_with_actual_headers_o3": true,
+    "forced_inline_for_win64_avx2_stack_alignment": true,
+    "valid_turns": 72,
+    "first_turn_max_ms": 819.7375000454485,
+    "regular_turn_max_ms": 56.37540004681796,
+    "fixtures": [
+      {
+        "fixture": "tape-1784485302-1.txt",
+        "turn_ms": [
+          815.8428000169806,
+          56.31420004647225,
+          56.276299990713596,
+          56.23330001253635,
+          56.23909999849275,
+          56.26810004469007,
+          56.24000000534579,
+          56.23679998097941,
+          56.36470002355054,
+          56.29660002887249,
+          56.29550002049655,
+          56.36579997371882
+        ]
+      },
+      {
+        "fixture": "tape-1985499056-0.txt",
+        "turn_ms": [
+          817.8428999963216,
+          56.25070002861321,
+          56.280699966009706,
+          56.24569999054074,
+          56.36609997600317,
+          56.25589995179325,
+          56.236399977933615,
+          56.25899997539818,
+          56.22839997522533,
+          56.23519996879622,
+          56.20619998080656,
+          56.24509998597205
+        ]
+      },
+      {
+        "fixture": "tape-1985499056-1.txt",
+        "turn_ms": [
+          815.2512999949977,
+          56.27130001084879,
+          56.21529999189079,
+          56.24769994756207,
+          56.28620000788942,
+          56.29159999080002,
+          56.28759996034205,
+          56.29019998013973,
+          56.30970001220703,
+          56.27269996330142,
+          56.20920000365004,
+          56.28770001931116
+        ]
+      },
+      {
+        "fixture": "tape-26352647-0.txt",
+        "turn_ms": [
+          818.9424999873154,
+          56.270400003995746,
+          56.22349999612197,
+          56.242300022859126,
+          56.27110000932589,
+          56.24409997835755,
+          56.294500012882054,
+          56.3685999950394,
+          56.26069998834282,
+          56.258799973875284,
+          56.271900015417486,
+          56.264900020323694
+        ]
+      },
+      {
+        "fixture": "tape-26352647-1.txt",
+        "turn_ms": [
+          819.7375000454485,
+          56.289799977093935,
+          56.233399955090135,
+          56.26639997353777,
+          56.36729998514056,
+          56.253000046126544,
+          56.37540004681796,
+          56.221800041384995,
+          56.257300020661205,
+          56.246699998155236,
+          56.26750004012138,
+          56.255599949508905
+        ]
+      },
+      {
+        "fixture": "tape-560920412-0.txt",
+        "turn_ms": [
+          817.8198999958113,
+          56.23740004375577,
+          56.205400032922626,
+          56.248500011861324,
+          56.21980002615601,
+          56.215799995698035,
+          56.25910003436729,
+          56.23710004147142,
+          56.23719998402521,
+          56.22970004333183,
+          56.23099999502301,
+          56.20960000669584
+        ]
+      }
+    ],
+    "platform_test_game_api": {
+      "status": "unavailable",
+      "reason": "CodinGame token lacks challenge:play"
+    }
+  },
+  "first_arena_replays": {
+    "observed_at": "2026-12-08T14:06:44.244197+00:00",
+    "submission_id": 41945757,
+    "sampled": 8,
+    "normal": 5,
+    "compile_errors": 1,
+    "program_timeouts": 1,
+    "played_seats": [
+      0,
+      1
+    ],
+    "completed_battle_counts": {
+      "win": 17,
+      "loss": 1
+    },
+    "progress": {
+      "submission_id": 41945757,
+      "percentage": 8,
+      "in_progress": true,
+      "league": "Legend",
+      "score": 0.0,
+      "rank": 2440
+    },
+    "replays": [
+      {
+        "game_id": 939386578,
+        "seat": 1,
+        "outcome": "win",
+        "complete_turns": 1,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386573,
+        "seat": 1,
+        "outcome": "win",
+        "complete_turns": 100,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386580,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 1,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386577,
+        "seat": 1,
+        "outcome": "loss",
+        "complete_turns": 0,
+        "compile_error": true,
+        "program_timeout": true,
+        "player_errors": [
+          "Compilation took too long and has been interrupted..."
+        ]
+      },
+      {
+        "game_id": 939386574,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 200,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386571,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 100,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386567,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 100,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386569,
+        "seat": 1,
+        "outcome": "win",
+        "complete_turns": 239,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      }
+    ]
+  },
+  "followup_arena_replays": {
+    "summary": {
+      "submission_id": 41945757,
+      "active_submission_id": 41945757,
+      "observed_at": "2026-12-08T14:07:25.708217+00:00",
+      "completed_battle_counts": {
+        "loss": 2,
+        "win": 20
+      },
+      "sampled": 9,
+      "with_actions": 7,
+      "with_over_one_turn": 5,
+      "compile_deadlines": 2,
+      "macro_errors": 0,
+      "other_compile_errors": 0,
+      "match_timeouts_excluding_compile": 0,
+      "percentage": 10,
+      "in_progress": true,
+      "score": 32.66,
+      "rank": 449,
+      "league": "Legend"
+    },
+    "replays": [
+      {
+        "game_id": 939386578,
+        "seat": 1,
+        "outcome": "win",
+        "complete_turns": 1,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386573,
+        "seat": 1,
+        "outcome": "win",
+        "complete_turns": 100,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386580,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 1,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386577,
+        "seat": 1,
+        "outcome": "loss",
+        "complete_turns": 0,
+        "compile_error": true,
+        "program_timeout": true,
+        "player_errors": [
+          "Compilation took too long and has been interrupted..."
+        ]
+      },
+      {
+        "game_id": 939386574,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 200,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386571,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 100,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386567,
+        "seat": 0,
+        "outcome": "win",
+        "complete_turns": 100,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939386569,
+        "seat": 1,
+        "outcome": "win",
+        "complete_turns": 239,
+        "compile_error": false,
+        "program_timeout": false,
+        "player_errors": []
+      },
+      {
+        "game_id": 939388719,
+        "seat": 1,
+        "outcome": "loss",
+        "complete_turns": 0,
+        "compile_error": true,
+        "program_timeout": true,
+        "player_errors": [
+          "Compilation took too long and has been interrupted..."
+        ]
+      }
+    ]
+  }
+}

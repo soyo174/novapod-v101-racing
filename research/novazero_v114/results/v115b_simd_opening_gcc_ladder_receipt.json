@@ -1,0 +1,62 @@
+{
+  "submission_id": 41945757,
+  "previous_submission_id": 41945662,
+  "source_baseline_submission_id": 41945662,
+  "language": "C++",
+  "puzzle": "mad-pod-racing",
+  "source_sha256": "62bbda2e5cffdc673d0c5608912dcb3558c01a35a4bd26c11794b72d93440099",
+  "server_source_sha256": "62bbda2e5cffdc673d0c5608912dcb3558c01a35a4bd26c11794b72d93440099",
+  "source_utf16": 99977,
+  "source_bytes": 243140,
+  "requested_at": "2026-12-08T14:05:53.587714+00:00",
+  "verified_at": "2026-12-08T14:06:07.581442+00:00",
+  "status_at_verification": {},
+  "default_compiler_verification": {
+    "source_sha256": "62bbda2e5cffdc673d0c5608912dcb3558c01a35a4bd26c11794b72d93440099",
+    "source_utf16": 99977,
+    "compiler": "g++.exe (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r7) 15.2.0",
+    "compiler_args": [
+      "-std=gnu++17",
+      "-O0",
+      "-pipe"
+    ],
+    "old_submission_reproduced_error": "_mm256_permute4x64_epi64 macro arity at -O0",
+    "match_unpacked_reference_with_actual_headers_o0": true,
+    "match_previous_optimized_instructions_with_actual_headers_o3": true,
+    "forced_inline_for_win64_avx2_stack_alignment": true,
+    "valid_turns": 72,
+    "first_turn_max_ms": 819.7375000454485,
+    "regular_turn_max_ms": 56.37540004681796,
+    "platform_test_game_api": {
+      "status": "unavailable",
+      "reason": "CodinGame token lacks challenge:play"
+    }
+  },
+  "file": "versions/novapod_v115b_simd_opening_gcc_submit.cpp",
+  "budget_ms": [
+    800,
+    60
+  ],
+  "reproduction": "research/novazero_v114/results/v115b_simd_opening_gcc_validation.json",
+  "online_validation": {
+    "submission_id": 41945757,
+    "active_submission_id": 41945757,
+    "observed_at": "2026-12-08T14:07:25.708217+00:00",
+    "completed_battle_counts": {
+      "loss": 2,
+      "win": 20
+    },
+    "sampled": 9,
+    "with_actions": 7,
+    "with_over_one_turn": 5,
+    "compile_deadlines": 2,
+    "macro_errors": 0,
+    "other_compile_errors": 0,
+    "match_timeouts_excluding_compile": 0,
+    "percentage": 10,
+    "in_progress": true,
+    "score": 32.66,
+    "rank": 449,
+    "league": "Legend"
+  }
+}
