@@ -1,0 +1,3282 @@
+{
+  "candidate": "slow_root_pair_coverage",
+  "codin_game_submission_id": 41951589,
+  "baseline_submission_id": 41950500,
+  "source_sha256": "87ebed57cc05002c31e5069f231d043d135eb880911244cad5b9a6ad9a4e9bb5",
+  "opponent": "V69",
+  "source_file": "versions/novapod_ranked_41951589.cpp",
+  "timing_note": "Fast and slow are local profiles. The fixed-work and wall-clock results are reported separately.",
+  "fixed_work": {
+    "configuration": {
+      "submission": 41950500,
+      "regular_ms": 60,
+      "opening_ms": 800,
+      "opening_deadline_ms": 2500,
+      "workers": 4,
+      "alternate_call_order": true,
+      "timing_mode": "fixed_work",
+      "regular_wall_limit_ms": 500,
+      "virtual_clocks": {
+        "slow_proxy": {
+          "gen7b_ms_per_clock_read": 0.043,
+          "v69_ns_per_clock_read": 180000,
+          "v69_input_gap_ns": 35000000
+        },
+        "fast_proxy": {
+          "gen7b_ms_per_clock_read": 0.019,
+          "v69_ns_per_clock_read": 80000,
+          "v69_input_gap_ns": 35000000
+        }
+      }
+    },
+    "profiles": {
+      "slow_proxy": {
+        "current": {
+          "all": {
+            "n": 10,
+            "wins": 6,
+            "losses": 4,
+            "draws": 0,
+            "points": 6,
+            "own_cp": 1,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "seat0": {
+            "n": 5,
+            "wins": 3,
+            "losses": 2,
+            "draws": 0,
+            "points": 3,
+            "own_cp": 0,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "seat1": {
+            "n": 5,
+            "wins": 3,
+            "losses": 2,
+            "draws": 0,
+            "points": 3,
+            "own_cp": 1,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "opponents": {
+            "v69": {
+              "all": {
+                "n": 10,
+                "wins": 6,
+                "losses": 4,
+                "draws": 0,
+                "points": 6,
+                "own_cp": 1,
+                "own_output": 0,
+                "other_output": 0
+              },
+              "seat1": {
+                "n": 5,
+                "wins": 3,
+                "losses": 2,
+                "draws": 0,
+                "points": 3,
+                "own_cp": 1,
+                "own_output": 0,
+                "other_output": 0
+              }
+            }
+          },
+          "regular_turns": 2719,
+          "median_first": 778,
+          "median_total": 2518,
+          "dll": "2d59b75dcf160eb36c66b052c7804583527665d723dff5d4a3aeb435d33e0453",
+          "reused_plan_turns": 0
+        },
+        "slow_root_pair_coverage": {
+          "all": {
+            "n": 10,
+            "wins": 8,
+            "losses": 2,
+            "draws": 0,
+            "points": 8,
+            "own_cp": 0,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "seat0": {
+            "n": 5,
+            "wins": 4,
+            "losses": 1,
+            "draws": 0,
+            "points": 4,
+            "own_cp": 0,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "seat1": {
+            "n": 5,
+            "wins": 4,
+            "losses": 1,
+            "draws": 0,
+            "points": 4,
+            "own_cp": 0,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "opponents": {
+            "v69": {
+              "all": {
+                "n": 10,
+                "wins": 8,
+                "losses": 2,
+                "draws": 0,
+                "points": 8,
+                "own_cp": 0,
+                "own_output": 0,
+                "other_output": 0
+              },
+              "seat1": {
+                "n": 5,
+                "wins": 4,
+                "losses": 1,
+                "draws": 0,
+                "points": 4,
+                "own_cp": 0,
+                "own_output": 0,
+                "other_output": 0
+              }
+            }
+          },
+          "regular_turns": 2668,
+          "median_first": 778.0,
+          "median_total": 2515.0,
+          "paired_root_turns": 1197,
+          "dll": "54bdec1c79b3aab396eeb83f139af6603f10c9953ff9183b4c9ac49effac5e10"
+        },
+        "current_matches": [
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 1,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 221,
+            "first_ms": [
+              185.0575,
+              238.5165
+            ],
+            "max_ms": [
+              12.9107,
+              23.4517
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "fe5311505201e6840052906e4b069938adbcef24ba2c1454a642dd2572eefe4d"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 1,
+            "points": 1,
+            "reason": "checkpoint_timeout",
+            "own_cp": false,
+            "other_cp": true,
+            "own_output": false,
+            "other_output": false,
+            "turns": 266,
+            "first_ms": [
+              205.4422,
+              240.7977
+            ],
+            "max_ms": [
+              13.7608,
+              24.1174
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "27026d361a309a1bc7d26ce917181707786d10cbb17cbb0ffabbd5e0229b36fd"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 1,
+            "points": 0,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 240,
+            "first_ms": [
+              163.4837,
+              237.8265
+            ],
+            "max_ms": [
+              14.7558,
+              23.7054
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "d9fe97d39418ecee887039b893f32a3c9aa2300fc669ce6d74cf11f0cce573f6"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 163,
+            "first_ms": [
+              235.6926,
+              183.1593
+            ],
+            "max_ms": [
+              23.4304,
+              13.7429
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "72467247471cc0481b83f755f49fdf233aaa5f6686432d0891e4e97063185905"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 340,
+            "first_ms": [
+              244.6015,
+              170.5239
+            ],
+            "max_ms": [
+              24.6032,
+              14.5902
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "3c41a23d8878ac815b2ce074b2266a3345894f15560f9b0f58082ce37d84d2a7"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 273,
+            "first_ms": [
+              187.4673,
+              233.0955
+            ],
+            "max_ms": [
+              16.3105,
+              24.2307
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "179dbdfb66724a0033025944013167d5ac59e7a35c219b5836b11f5f3cdacfa2"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 291,
+            "first_ms": [
+              286.0708,
+              226.8229
+            ],
+            "max_ms": [
+              24.9429,
+              15.6366
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "6721094b4a29c1da90cb5d8fa2b35ef6d0485632b5db829bd07797f87f1d04d2"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 0,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 321,
+            "first_ms": [
+              256.5322,
+              228.6426
+            ],
+            "max_ms": [
+              57.0903,
+              28.8683
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "c59e898d3b2b33fa9b33f3a525a07003b6d11a696e238c0e18cd11f8165e2aec"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 0,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 244,
+            "first_ms": [
+              265.2326,
+              180.8322
+            ],
+            "max_ms": [
+              25.2441,
+              14.7154
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "53e456b8eb31ec2e8255ebace7ca990d62e6020f9d86fa83df20cf43bc6d8789"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 370,
+            "first_ms": [
+              197.6475,
+              253.4586
+            ],
+            "max_ms": [
+              15.1059,
+              24.9788
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "5f8b4631d8c5295940ecbed6e789d68448281691077762a9d2b4fad8ee47ccd0"
+          }
+        ],
+        "candidate_matches": [
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 165,
+            "first_ms": [
+              230.6919,
+              169.5547
+            ],
+            "max_ms": [
+              21.1363,
+              13.1704
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "725c6e5b636d046f0e9260896b404b73dc612ef763d5bc7aaffa6daf1e83d542"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 224,
+            "first_ms": [
+              229.3216,
+              172.3289
+            ],
+            "max_ms": [
+              21.7047,
+              13.8594
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "612d62cbb8d4f6d136fd98e77dc5c9ba9ba25426cb8c84d79312dd2c24aacb4a"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 272,
+            "first_ms": [
+              201.741,
+              247.0847
+            ],
+            "max_ms": [
+              14.5986,
+              24.008
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "000a9f42e73f899d1789a06c633edf188fa3fef7e9e99a3dcb33d53c5ff28796"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 297,
+            "first_ms": [
+              203.9381,
+              247.4149
+            ],
+            "max_ms": [
+              14.6124,
+              22.9214
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "f0b9719923a6f89b7ac7626a095581332f931e9297c22598c6462a7f710ed135"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 1,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 269,
+            "first_ms": [
+              161.4262,
+              220.8102
+            ],
+            "max_ms": [
+              14.2278,
+              20.8897
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "b271b8f073def23ab9ca1d8c74fe84f566f12edaa629b9d69ff092777fc9c076"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 236,
+            "first_ms": [
+              236.204,
+              161.6076
+            ],
+            "max_ms": [
+              21.9543,
+              13.6421
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "ffa88c9cbfa7c9fa5e58a0d56fecbed23c14eb2ae8667b60748f5a96c73b8204"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 357,
+            "first_ms": [
+              162.6175,
+              227.3799
+            ],
+            "max_ms": [
+              15.4772,
+              22.9001
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "73139c29b3f35b7707109d0186cd1c296076617e0c866fab7a70bf00ef151eed"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 0,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 340,
+            "first_ms": [
+              204.1848,
+              168.7173
+            ],
+            "max_ms": [
+              23.3829,
+              13.6407
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "a6495473a5aee609feab7d26dddab179b45cafa1c9faea9aac99f92716a15706"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 0,
+            "points": 1,
+            "reason": "checkpoint_timeout",
+            "own_cp": false,
+            "other_cp": true,
+            "own_output": false,
+            "other_output": false,
+            "turns": 223,
+            "first_ms": [
+              219.5731,
+              163.8345
+            ],
+            "max_ms": [
+              22.3473,
+              12.6043
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "1c867e21e8a9a76215239fd5012be17af8cbdd0bea8aaa0379291aac444aebe3"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 295,
+            "first_ms": [
+              160.9253,
+              244.9747
+            ],
+            "max_ms": [
+              12.6987,
+              22.1617
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "e287c94ac312f6d2adfdb040632a15d81331a11fe2125f3f73860ff8867e004e"
+          }
+        ]
+      },
+      "fast_proxy": {
+        "current": {
+          "all": {
+            "n": 10,
+            "wins": 6,
+            "losses": 3,
+            "draws": 1,
+            "points": 6.5,
+            "own_cp": 3,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "seat0": {
+            "n": 5,
+            "wins": 3,
+            "losses": 2,
+            "draws": 0,
+            "points": 3,
+            "own_cp": 2,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "seat1": {
+            "n": 5,
+            "wins": 3,
+            "losses": 1,
+            "draws": 1,
+            "points": 3.5,
+            "own_cp": 1,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "opponents": {
+            "v69": {
+              "all": {
+                "n": 10,
+                "wins": 6,
+                "losses": 3,
+                "draws": 1,
+                "points": 6.5,
+                "own_cp": 3,
+                "own_output": 0,
+                "other_output": 0
+              },
+              "seat1": {
+                "n": 5,
+                "wins": 3,
+                "losses": 1,
+                "draws": 1,
+                "points": 3.5,
+                "own_cp": 1,
+                "own_output": 0,
+                "other_output": 0
+              }
+            }
+          },
+          "regular_turns": 3311,
+          "median_first": 1764,
+          "median_total": 5820,
+          "dll": "6852cae4ae12806108575b8a7337d7fe047e679d8d4e8d819841e487a9a86ba0",
+          "reused_plan_turns": 0
+        },
+        "slow_root_pair_coverage": {
+          "all": {
+            "n": 10,
+            "wins": 6,
+            "losses": 3,
+            "draws": 1,
+            "points": 6.5,
+            "own_cp": 3,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "seat0": {
+            "n": 5,
+            "wins": 3,
+            "losses": 2,
+            "draws": 0,
+            "points": 3,
+            "own_cp": 2,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "seat1": {
+            "n": 5,
+            "wins": 3,
+            "losses": 1,
+            "draws": 1,
+            "points": 3.5,
+            "own_cp": 1,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "opponents": {
+            "v69": {
+              "all": {
+                "n": 10,
+                "wins": 6,
+                "losses": 3,
+                "draws": 1,
+                "points": 6.5,
+                "own_cp": 3,
+                "own_output": 0,
+                "other_output": 0
+              },
+              "seat1": {
+                "n": 5,
+                "wins": 3,
+                "losses": 1,
+                "draws": 1,
+                "points": 3.5,
+                "own_cp": 1,
+                "own_output": 0,
+                "other_output": 0
+              }
+            }
+          },
+          "regular_turns": 3311,
+          "median_first": 1764,
+          "median_total": 5820,
+          "paired_root_turns": 0,
+          "dll": "27700cb5c2b8a73bdc824b8288b2d39b55c3735e8f655504bc086210c507c844"
+        },
+        "current_matches": [
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 1,
+            "points": 0.5,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": true,
+            "own_output": false,
+            "other_output": false,
+            "turns": 125,
+            "first_ms": [
+              421.5911,
+              475.687
+            ],
+            "max_ms": [
+              33.0751,
+              51.9738
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "7d88a0458a6fab4fb714f9e365730f28bcb21317c05070f4536afce7e5be2d42"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 373,
+            "first_ms": [
+              385.8348,
+              523.227
+            ],
+            "max_ms": [
+              40.6618,
+              46.2882
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "efd1d8af4e04fcbf4693ff1ea5511cde505b8c50614f7c7c7bcd0ba54d79befd"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 278,
+            "first_ms": [
+              380.2883,
+              506.3218
+            ],
+            "max_ms": [
+              30.3427,
+              44.0113
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "fbe5992480d6da2f3d781b8a3e10dc0dbf18abcd253296d4f95cc1edd901003b"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 0,
+            "points": 0,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 198,
+            "first_ms": [
+              540.7968,
+              408.46
+            ],
+            "max_ms": [
+              48.4723,
+              39.35
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "7f6f15c5fe9da8761aa5f24363007b24feff82853ba2de79aea50643355b36bf"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 457,
+            "first_ms": [
+              508.2782,
+              391.346
+            ],
+            "max_ms": [
+              49.2162,
+              35.9617
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "62c30923982549dbfe50db52dd25cda26d297bee3a7b4282603203dc76150bcf"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 255,
+            "first_ms": [
+              576.222,
+              409.9767
+            ],
+            "max_ms": [
+              50.1937,
+              50.5082
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "e63a32edb16a0610dc87ee7578501d493b25b7267bf22bbd3b87dbf36098347f"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 424,
+            "first_ms": [
+              453.9924,
+              538.5565
+            ],
+            "max_ms": [
+              42.5159,
+              48.7215
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "83408ffbcd476808daf9f2fbbe7173560fe652b8fce8f832c0f5b3b9914d0b27"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 376,
+            "first_ms": [
+              513.4798,
+              483.6851
+            ],
+            "max_ms": [
+              47.438,
+              33.1964
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "93e535a4614cfa5d7acc14235202232b992549432d04069cc58d532226abcf6c"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 0,
+            "points": 0,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 362,
+            "first_ms": [
+              556.3618,
+              394.3374
+            ],
+            "max_ms": [
+              50.4318,
+              36.2096
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "f83796d9c18730729a0cea2d0edd82c2d6f8955f3c2ca34b5df2fd835a923863"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 1,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 473,
+            "first_ms": [
+              389.0036,
+              509.9049
+            ],
+            "max_ms": [
+              34.3794,
+              50.7468
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "4c8e0523455deada418a0102501074203b620f3e4f6c0ee2e58547d39656a94b"
+          }
+        ],
+        "candidate_matches": [
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 1,
+            "points": 0.5,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": true,
+            "own_output": false,
+            "other_output": false,
+            "turns": 125,
+            "first_ms": [
+              381.169,
+              555.8071
+            ],
+            "max_ms": [
+              32.9614,
+              45.6745
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "7d88a0458a6fab4fb714f9e365730f28bcb21317c05070f4536afce7e5be2d42"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 0,
+            "points": 0,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 198,
+            "first_ms": [
+              503.9414,
+              391.871
+            ],
+            "max_ms": [
+              48.7785,
+              33.2434
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "7f6f15c5fe9da8761aa5f24363007b24feff82853ba2de79aea50643355b36bf"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 373,
+            "first_ms": [
+              438.7757,
+              537.1691
+            ],
+            "max_ms": [
+              34.1209,
+              47.6612
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "efd1d8af4e04fcbf4693ff1ea5511cde505b8c50614f7c7c7bcd0ba54d79befd"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 278,
+            "first_ms": [
+              377.2483,
+              530.2358
+            ],
+            "max_ms": [
+              32.9579,
+              45.777
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "fbe5992480d6da2f3d781b8a3e10dc0dbf18abcd253296d4f95cc1edd901003b"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 457,
+            "first_ms": [
+              525.8272,
+              394.1316
+            ],
+            "max_ms": [
+              48.173,
+              34.5451
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "62c30923982549dbfe50db52dd25cda26d297bee3a7b4282603203dc76150bcf"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 424,
+            "first_ms": [
+              397.3353,
+              559.4063
+            ],
+            "max_ms": [
+              34.786,
+              52.5666
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "83408ffbcd476808daf9f2fbbe7173560fe652b8fce8f832c0f5b3b9914d0b27"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 255,
+            "first_ms": [
+              529.2458,
+              406.7792
+            ],
+            "max_ms": [
+              57.8951,
+              38.0246
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "e63a32edb16a0610dc87ee7578501d493b25b7267bf22bbd3b87dbf36098347f"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 376,
+            "first_ms": [
+              517.5052,
+              457.6756
+            ],
+            "max_ms": [
+              56.9517,
+              37.3271
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "93e535a4614cfa5d7acc14235202232b992549432d04069cc58d532226abcf6c"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 1,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 473,
+            "first_ms": [
+              380.0003,
+              538.2607
+            ],
+            "max_ms": [
+              38.4178,
+              58.5461
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "4c8e0523455deada418a0102501074203b620f3e4f6c0ee2e58547d39656a94b"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 0,
+            "points": 0,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 362,
+            "first_ms": [
+              615.8648,
+              472.0854
+            ],
+            "max_ms": [
+              58.7494,
+              42.6969
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "f83796d9c18730729a0cea2d0edd82c2d6f8955f3c2ca34b5df2fd835a923863"
+          }
+        ]
+      }
+    }
+  },
+  "wall_clock": {
+    "configuration": {
+      "submission": 41950500,
+      "regular_ms": 60,
+      "opening_ms": 800,
+      "opening_deadline_ms": 1000,
+      "workers": 4,
+      "alternate_call_order": true,
+      "timing_mode": "wall"
+    },
+    "profiles": {
+      "slow_proxy": {
+        "current": {
+          "all": {
+            "n": 10,
+            "wins": 5,
+            "losses": 5,
+            "draws": 0,
+            "points": 5,
+            "own_cp": 0,
+            "own_output": 2,
+            "other_output": 1
+          },
+          "seat0": {
+            "n": 5,
+            "wins": 2,
+            "losses": 3,
+            "draws": 0,
+            "points": 2,
+            "own_cp": 0,
+            "own_output": 1,
+            "other_output": 0
+          },
+          "seat1": {
+            "n": 5,
+            "wins": 3,
+            "losses": 2,
+            "draws": 0,
+            "points": 3,
+            "own_cp": 0,
+            "own_output": 1,
+            "other_output": 1
+          },
+          "opponents": {
+            "v69": {
+              "all": {
+                "n": 10,
+                "wins": 5,
+                "losses": 5,
+                "draws": 0,
+                "points": 5,
+                "own_cp": 0,
+                "own_output": 2,
+                "other_output": 1
+              },
+              "seat1": {
+                "n": 5,
+                "wins": 3,
+                "losses": 2,
+                "draws": 0,
+                "points": 3,
+                "own_cp": 0,
+                "own_output": 1,
+                "other_output": 1
+              }
+            }
+          },
+          "regular_turns": 2390,
+          "median_first": 694.0,
+          "median_total": 2060.0,
+          "dll": "e90c27934e53a85c7a1022610ecbe73a41080cc6f403a58fc7b7848e10b5f8c0",
+          "paired_root_turns": 0
+        },
+        "slow_root_pair_coverage": {
+          "all": {
+            "n": 10,
+            "wins": 5,
+            "losses": 5,
+            "draws": 0,
+            "points": 5,
+            "own_cp": 1,
+            "own_output": 3,
+            "other_output": 2
+          },
+          "seat0": {
+            "n": 5,
+            "wins": 2,
+            "losses": 3,
+            "draws": 0,
+            "points": 2,
+            "own_cp": 1,
+            "own_output": 2,
+            "other_output": 0
+          },
+          "seat1": {
+            "n": 5,
+            "wins": 3,
+            "losses": 2,
+            "draws": 0,
+            "points": 3,
+            "own_cp": 0,
+            "own_output": 1,
+            "other_output": 2
+          },
+          "opponents": {
+            "v69": {
+              "all": {
+                "n": 10,
+                "wins": 5,
+                "losses": 5,
+                "draws": 0,
+                "points": 5,
+                "own_cp": 1,
+                "own_output": 3,
+                "other_output": 2
+              },
+              "seat1": {
+                "n": 5,
+                "wins": 3,
+                "losses": 2,
+                "draws": 0,
+                "points": 3,
+                "own_cp": 0,
+                "own_output": 1,
+                "other_output": 2
+              }
+            }
+          },
+          "regular_turns": 1819,
+          "median_first": 662,
+          "median_total": 1994,
+          "dll": "172678d90bca04bd362702fd4525bf2485a6464f11a8249e3e0a2cb19ea5771c",
+          "paired_root_turns": 790
+        },
+        "current_matches": [
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 198,
+            "first_ms": [
+              198.6258,
+              198.1156
+            ],
+            "max_ms": [
+              14.9219,
+              14.5742
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "df36cad10ab02adcf80293e3229f57165b9f79484b78d0ae250998e8ba5a9b4f"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 1,
+            "points": 1,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": true,
+            "turns": 70,
+            "first_ms": [
+              198.6307,
+              198.0903
+            ],
+            "max_ms": [
+              15.2111,
+              14.6038
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "1928bc8f1cb824d07ffdba4aae49e51e382adf6cc5246cee814e1007c4f495ff"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 1,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 414,
+            "first_ms": [
+              198.6287,
+              198.1274
+            ],
+            "max_ms": [
+              14.881,
+              14.9859
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "a4d1cc4111fbf13fc15f2f09b440e31f6276609b9a7729465c0672ec920d0b05"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 0,
+            "points": 1,
+            "reason": "checkpoint_timeout",
+            "own_cp": false,
+            "other_cp": true,
+            "own_output": false,
+            "other_output": false,
+            "turns": 364,
+            "first_ms": [
+              198.13,
+              198.6397
+            ],
+            "max_ms": [
+              14.5802,
+              14.8396
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "aae80bf797c9f0a0f1bb25747b7e6023d82c06fb4d2f755118b405b9244f5976"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 0,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 212,
+            "first_ms": [
+              198.1063,
+              198.5811
+            ],
+            "max_ms": [
+              14.5544,
+              14.8585
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "3f3d0e49c8dcbdd591406981fb367341f47405394d47e6c68ec174cba7736982"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 0,
+            "points": 0,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": true,
+            "other_output": false,
+            "turns": 74,
+            "first_ms": [
+              198.1042,
+              198.6066
+            ],
+            "max_ms": [
+              26.7865,
+              14.8442
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "8ad37bd75860dad41c893885f0f4c48016fa3e5ad9d38b3dbb5045295adda9b7"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 359,
+            "first_ms": [
+              198.5806,
+              198.1517
+            ],
+            "max_ms": [
+              14.9419,
+              14.5896
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "14f947a08e4523d34f3585f64881c8b05032fc3a01da6b9a03f910e7699e88da"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 1,
+            "points": 0,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": true,
+            "other_output": false,
+            "turns": 16,
+            "first_ms": [
+              198.5913,
+              198.1355
+            ],
+            "max_ms": [
+              14.8059,
+              15.2839
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "cea123f1cc0c816fad3230e0720b39caf0391a4f0b6643ab631ec7c63a076de5"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 360,
+            "first_ms": [
+              198.064,
+              198.5709
+            ],
+            "max_ms": [
+              14.5716,
+              14.8494
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "9ada4f8aea3fa876ea02e22e488ef7b359a1e4a5d83227c8a3d13bc18f7d7644"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 0,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 330,
+            "first_ms": [
+              198.1017,
+              198.591
+            ],
+            "max_ms": [
+              14.5582,
+              14.8456
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "08eb9a5439eed7b263493934ad7d56810dbaf594ec512831f352d127fc6a520c"
+          }
+        ],
+        "candidate_matches": [
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 1,
+            "points": 1,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": true,
+            "turns": 87,
+            "first_ms": [
+              198.6757,
+              198.1078
+            ],
+            "max_ms": [
+              17.8595,
+              14.6033
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "3fa02e8fd51df64ce0a5a578dfa5f8398a7982e5bd6f14215b8baaf4794e59da"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 1,
+            "points": 0,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": true,
+            "other_output": false,
+            "turns": 87,
+            "first_ms": [
+              198.7815,
+              198.1689
+            ],
+            "max_ms": [
+              14.8571,
+              17.7642
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "ae3ed3b2a228d4a0ff6d8cb85d6602e1c6171baebf3a881c34969ce0277ee6b2"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 1,
+            "points": 1,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": true,
+            "turns": 78,
+            "first_ms": [
+              198.5649,
+              198.1045
+            ],
+            "max_ms": [
+              18.4424,
+              14.5777
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "131d51beaf8351acd9abc0a3d4561451539a1994dfc8aa280a936b7641a039ac"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 344,
+            "first_ms": [
+              198.5835,
+              198.0993
+            ],
+            "max_ms": [
+              14.9119,
+              14.8628
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "1d35ec1422e9804110153737b00c76ef9b5d31d2da4e0d0d64c658a58a7f2dd7"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 302,
+            "first_ms": [
+              198.1298,
+              198.6489
+            ],
+            "max_ms": [
+              14.5791,
+              14.8284
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "094ee246aaefc65090c4722856218c9482928c5002f829f72472506cc32c691a"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 0,
+            "points": 0,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": true,
+            "other_output": false,
+            "turns": 67,
+            "first_ms": [
+              198.1114,
+              198.5962
+            ],
+            "max_ms": [
+              17.2322,
+              14.8284
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "21e417ab0ab2461edbf53520ea4cc8a21abc0a83998cd9052ef66f666aac91a2"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 0,
+            "points": 0,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": true,
+            "other_output": false,
+            "turns": 4,
+            "first_ms": [
+              198.1364,
+              198.5957
+            ],
+            "max_ms": [
+              16.9904,
+              14.7788
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "33282ecd7b2343bed14ed81ab63b72518aaa0e440fe1fc1aa25cc133b632f40b"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 1,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 212,
+            "first_ms": [
+              198.62,
+              198.1027
+            ],
+            "max_ms": [
+              14.8336,
+              14.6226
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "60966037323c803b974057c87ab6bc19905f3698888a57034c64ae12064ab0a0"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 310,
+            "first_ms": [
+              198.1066,
+              198.5956
+            ],
+            "max_ms": [
+              14.5885,
+              14.8432
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "ed852393f352e3593d37f4825c519d0e4e7c5bd1faab7c9ba66558f9e4786fa0"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 0,
+            "points": 0,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 333,
+            "first_ms": [
+              198.1112,
+              198.6128
+            ],
+            "max_ms": [
+              14.6511,
+              14.8352
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "81c2b3c5a5baa78e082e2e31cb55839e21769387ae37b56a72206d9c375db329"
+          }
+        ]
+      },
+      "fast_proxy": {
+        "current": {
+          "all": {
+            "n": 10,
+            "wins": 6,
+            "losses": 4,
+            "draws": 0,
+            "points": 6,
+            "own_cp": 1,
+            "own_output": 0,
+            "other_output": 1
+          },
+          "seat0": {
+            "n": 5,
+            "wins": 3,
+            "losses": 2,
+            "draws": 0,
+            "points": 3,
+            "own_cp": 0,
+            "own_output": 0,
+            "other_output": 0
+          },
+          "seat1": {
+            "n": 5,
+            "wins": 3,
+            "losses": 2,
+            "draws": 0,
+            "points": 3,
+            "own_cp": 1,
+            "own_output": 0,
+            "other_output": 1
+          },
+          "opponents": {
+            "v69": {
+              "all": {
+                "n": 10,
+                "wins": 6,
+                "losses": 4,
+                "draws": 0,
+                "points": 6,
+                "own_cp": 1,
+                "own_output": 0,
+                "other_output": 1
+              },
+              "seat1": {
+                "n": 5,
+                "wins": 3,
+                "losses": 2,
+                "draws": 0,
+                "points": 3,
+                "own_cp": 1,
+                "own_output": 0,
+                "other_output": 1
+              }
+            }
+          },
+          "regular_turns": 2964,
+          "median_first": 1836.0,
+          "median_total": 5718.0,
+          "dll": "d44242066b8d8bf3f3c16c78e3ba45805ec91f694fe603aac007bd047f65b418",
+          "paired_root_turns": 0
+        },
+        "slow_root_pair_coverage": {
+          "all": {
+            "n": 10,
+            "wins": 4,
+            "losses": 6,
+            "draws": 0,
+            "points": 4,
+            "own_cp": 2,
+            "own_output": 1,
+            "other_output": 1
+          },
+          "seat0": {
+            "n": 5,
+            "wins": 2,
+            "losses": 3,
+            "draws": 0,
+            "points": 2,
+            "own_cp": 0,
+            "own_output": 1,
+            "other_output": 0
+          },
+          "seat1": {
+            "n": 5,
+            "wins": 2,
+            "losses": 3,
+            "draws": 0,
+            "points": 2,
+            "own_cp": 2,
+            "own_output": 0,
+            "other_output": 1
+          },
+          "opponents": {
+            "v69": {
+              "all": {
+                "n": 10,
+                "wins": 4,
+                "losses": 6,
+                "draws": 0,
+                "points": 4,
+                "own_cp": 2,
+                "own_output": 1,
+                "other_output": 1
+              },
+              "seat1": {
+                "n": 5,
+                "wins": 2,
+                "losses": 3,
+                "draws": 0,
+                "points": 2,
+                "own_cp": 2,
+                "own_output": 0,
+                "other_output": 1
+              }
+            }
+          },
+          "regular_turns": 2788,
+          "median_first": 1809.0,
+          "median_total": 5568.0,
+          "dll": "b9cc56463af4ac649812022a6f57ffd39c34bd951f6eb3a2b8cb0d1e80288d36",
+          "paired_root_turns": 10
+        },
+        "current_matches": [
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 241,
+            "first_ms": [
+              436.8134,
+              435.7101
+            ],
+            "max_ms": [
+              32.4255,
+              31.6536
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "230ede109b8e08c68c456d46d86261c3c7fcd8db84b48285db4191e9413c8895"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 336,
+            "first_ms": [
+              436.8305,
+              435.7001
+            ],
+            "max_ms": [
+              32.456,
+              31.7687
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "0bdfddc20f7bc40102fe4a3281010794621030e7df8d8ffc148131b6cb141ae4"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 291,
+            "first_ms": [
+              435.7642,
+              436.7813
+            ],
+            "max_ms": [
+              31.7589,
+              32.7203
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "9159cfb491acb4b873ab14b0281778edf99250a0f6aca5af349d5aebd54ec455"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 1,
+            "points": 0,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 358,
+            "first_ms": [
+              436.7857,
+              435.6867
+            ],
+            "max_ms": [
+              32.2961,
+              31.9323
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "a923e455a70de4d012f1cdc8c352663782516d4fef74db22f336f150849c926e"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 1,
+            "points": 1,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": true,
+            "turns": 161,
+            "first_ms": [
+              436.8265,
+              435.6577
+            ],
+            "max_ms": [
+              35.3072,
+              31.5893
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "adcc6e63e82aed1da85580504068002edd3a6c5a0caa82bdcc105cd0d23651bb"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 269,
+            "first_ms": [
+              435.6928,
+              436.8068
+            ],
+            "max_ms": [
+              31.7931,
+              32.3402
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "f8fad448f4aad5f9afff7ae88fabaecd3bc1785e756dcd692aa1c83a7ede65b0"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 0,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 240,
+            "first_ms": [
+              435.7207,
+              436.7672
+            ],
+            "max_ms": [
+              31.6732,
+              32.3072
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "64baed9249943c9f8452a0911e78576194e06dfb16c01aa4bf2c24273ea109a0"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 316,
+            "first_ms": [
+              435.6997,
+              436.7624
+            ],
+            "max_ms": [
+              31.7949,
+              32.5095
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "779ae6e0546c047f8298968c647043e618cab5d7f37b8de263f488804a4e0691"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 1,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 385,
+            "first_ms": [
+              436.8227,
+              435.6913
+            ],
+            "max_ms": [
+              32.5689,
+              32.0116
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "b1b79ce7da3dbf85df39c1a73ec3b95348020c31972696c41d40a0afb93553b5"
+          },
+          {
+            "candidate": "current",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 0,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 376,
+            "first_ms": [
+              435.681,
+              436.7909
+            ],
+            "max_ms": [
+              31.904,
+              32.3612
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "2faf67416f6d61419fc8b5de833117d7c9364a37ea4f9d524a468b78c8061c39"
+          }
+        ],
+        "candidate_matches": [
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 1,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 276,
+            "first_ms": [
+              436.7746,
+              435.7007
+            ],
+            "max_ms": [
+              32.5232,
+              32.2985
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "561bdcac190915a9621a4e92b8b5c9f04fec2dec4a2e4e1f3b55ab1780158747"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 1,
+            "points": 0,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 339,
+            "first_ms": [
+              436.7902,
+              435.718
+            ],
+            "max_ms": [
+              32.5444,
+              31.6607
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "8ef490248f516a2e3135b71395b181af2428ef766d6e1b61a56ed08bf5f1f87a"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 1,
+            "points": 1,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": true,
+            "turns": 273,
+            "first_ms": [
+              436.7862,
+              435.691
+            ],
+            "max_ms": [
+              33.8449,
+              31.8618
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "c05e783ce213156946bcd2008d5712eb728470555bdb3f5ef9b74e12b7deec74"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 1,
+            "points": 0,
+            "reason": "checkpoint_timeout",
+            "own_cp": true,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 337,
+            "first_ms": [
+              436.7533,
+              435.6956
+            ],
+            "max_ms": [
+              32.3999,
+              32.5043
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "e537413460deb0e54e0d844456db060a1f6ca3799dd06c63797bd08ad20e2555"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 709152245,
+            "seat": 0,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 318,
+            "first_ms": [
+              435.7537,
+              436.7713
+            ],
+            "max_ms": [
+              31.5346,
+              32.3086
+            ],
+            "map": [
+              9397,
+              7244,
+              5978,
+              4241,
+              14641,
+              1395,
+              3475,
+              7222
+            ],
+            "state_sha256": "c1f1d736a501144e97a96c67f8ad02c331972aa9eee7b93d5b340918b6917e7a"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 0,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 196,
+            "first_ms": [
+              435.6981,
+              436.7827
+            ],
+            "max_ms": [
+              31.751,
+              32.5443
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "15bd2e4d0caa07439dfc5b2104815bb3dbf694ba34e7849194166328d87f531b"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 667850761,
+            "seat": 0,
+            "points": 0,
+            "reason": "timeout",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": true,
+            "other_output": false,
+            "turns": 152,
+            "first_ms": [
+              435.7232,
+              436.758
+            ],
+            "max_ms": [
+              33.4353,
+              32.2914
+            ],
+            "map": [
+              7175,
+              2152,
+              3573,
+              5260,
+              13860,
+              5074,
+              10702,
+              2297,
+              8695,
+              7437
+            ],
+            "state_sha256": "bcc37e3b10fd18be966d62ffd87f542a51842a3fa003fe5d45e591e8c4e83ee1"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 922573286,
+            "seat": 0,
+            "points": 1,
+            "reason": "checkpoint_timeout",
+            "own_cp": false,
+            "other_cp": true,
+            "own_output": false,
+            "other_output": false,
+            "turns": 262,
+            "first_ms": [
+              435.667,
+              436.8133
+            ],
+            "max_ms": [
+              31.903,
+              32.314
+            ],
+            "map": [
+              10262,
+              4927,
+              6116,
+              2225,
+              3038,
+              5171,
+              6287,
+              7734,
+              14120,
+              7747,
+              13871,
+              1207
+            ],
+            "state_sha256": "429d8d1b8655bfbe6782b5eeb5caccee5edaf54a6b7d7daacb947dd1d877a722"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 756558853,
+            "seat": 1,
+            "points": 1,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 282,
+            "first_ms": [
+              436.8352,
+              435.7655
+            ],
+            "max_ms": [
+              32.4723,
+              31.9269
+            ],
+            "map": [
+              3612,
+              4445,
+              8027,
+              7899,
+              13326,
+              5530,
+              9575,
+              1401
+            ],
+            "state_sha256": "c954fea59ec8c61b803d4966be0f7481fe2cb0f97843efdcb2e38717a92cf432"
+          },
+          {
+            "candidate": "slow_root_pair_coverage",
+            "opponent": "v69",
+            "seed": 874837684,
+            "seat": 0,
+            "points": 0,
+            "reason": "finish",
+            "own_cp": false,
+            "other_cp": false,
+            "own_output": false,
+            "other_output": false,
+            "turns": 361,
+            "first_ms": [
+              435.6819,
+              436.7526
+            ],
+            "max_ms": [
+              31.7728,
+              32.2419
+            ],
+            "map": [
+              3600,
+              5262,
+              13844,
+              5068,
+              10672,
+              2293,
+              8680,
+              7472,
+              7229,
+              2171
+            ],
+            "state_sha256": "161356ff0139126af0cbcfd2e1de07acc83c85efec692f76fd14056e99598e90"
+          }
+        ]
+      }
+    }
+  },
+  "package_verification": {
+    "expanded_tokens_matched": 32353,
+    "local_gcc_syntax_checked": true,
+    "fixed_work_replay_command_matches": [
+      {
+        "tier": "slow_proxy",
+        "seed": 709152245,
+        "seat": 0,
+        "turns": 236,
+        "commands": 472
+      },
+      {
+        "tier": "slow_proxy",
+        "seed": 709152245,
+        "seat": 1,
+        "turns": 357,
+        "commands": 714
+      },
+      {
+        "tier": "fast_proxy",
+        "seed": 756558853,
+        "seat": 1,
+        "turns": 125,
+        "commands": 250
+      },
+      {
+        "tier": "fast_proxy",
+        "seed": 756558853,
+        "seat": 0,
+        "turns": 198,
+        "commands": 396
+      }
+    ]
+  }
+}

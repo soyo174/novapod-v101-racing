@@ -80,5 +80,17 @@
     "version": "V114.1-MPC-full-context-stream",
     "description": "Four-step MPC root proposals with the full Gen-6 weights packed losslessly and unused macros removed",
     "status": "LOCAL EXPERIMENT, local C++17 compile and opening smoke passed, 2,733 UTF-16 code units above the CodinGame limit"
+  },
+  {
+    "file": "versions/novapod_ranked_41951589.cpp",
+    "utf16_code_units": 99998,
+    "bytes": 241891,
+    "sha256": "87ebed57cc05002c31e5069f231d043d135eb880911244cad5b9a6ad9a4e9bb5",
+    "cg_submission_id": 41951589,
+    "network_payload_sha256": "77a0c8f364b0c627d2106aba0f41d07ca895d9b36a08e6b8be4dea7fab552070",
+    "description": "Low-workload root-pair coverage with a rolling five-turn window and 800 ms / 60 ms budgets",
+    "status": "SUBMITTED, server source verified",
+    "receipt": "research/novazero_v114/results/ranked_41951589_ladder_receipt.json",
+    "local_v69_benchmark": "research/novazero_v114/results/ranked_41951589_v69_ab.json"
   }
 ]

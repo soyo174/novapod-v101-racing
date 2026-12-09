@@ -1,0 +1,17 @@
+{
+  "http_status": 201,
+  "candidate": "versions/novapod_ranked_41951589.cpp",
+  "sha256": "87ebed57cc05002c31e5069f231d043d135eb880911244cad5b9a6ad9a4e9bb5",
+  "utf16_units": 99998,
+  "previous_submission": 41950500,
+  "submission_id": 41951589,
+  "progress_url": "/api/v1/puzzles/mad-pod-racing/progress",
+  "remote_source_sha256_matches": true,
+  "progress": {
+    "submission_id": 41951589,
+    "in_progress": true,
+    "rank": 4,
+    "league": "Legend",
+    "score": 50.83
+  }
+}
