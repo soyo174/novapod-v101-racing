@@ -183,5 +183,21 @@
     "status": "SUBMITTED, server source verified",
     "receipt": "research/novazero_v114/results/novapod_v117b_41973764_ladder_receipt.json",
     "reproduction": "research/novazero_v114/results/novapod_v117b_41973764_validation.json"
+  },
+  {
+    "file": "versions/novapod_v117f_41974010.cpp",
+    "utf16_code_units": 99957,
+    "bytes": 248362,
+    "sha256": "a594d7f4c858b93bd34e2398c7b8f7eaa635daef0c5ca1b12201d41c748fe76d",
+    "cg_submission_id": 41974010,
+    "source_baseline_submission_id": 41967502,
+    "version": "V117f 按局面分配搜索时间",
+    "budget_ms": [
+      820,
+      56
+    ],
+    "status": "SUBMITTED, server source verified",
+    "receipt": "research/novazero_v114/results/novapod_v117f_41974010_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/novapod_v117f_41974010_validation.json"
   }
 ]
