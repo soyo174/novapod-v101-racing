@@ -89,26 +89,28 @@
   },
   "online": {
     "submission_id": 41974010,
-    "checked_at": "2026-12-12T01:54:53.743236+00:00",
-    "games": 22,
+    "checked_at": "2026-12-12T02:17:23.200635+00:00",
+    "games": 222,
     "results": {
-      "win": 22
+      "win": 161,
+      "loss": 61
     },
-    "sampled": 12,
+    "sampled": 73,
     "reasons": {
-      "race_or_limit": 4,
+      "race_or_limit": 42,
       "opponent_timeout": 4,
-      "checkpoint": 4
+      "checkpoint": 24,
+      "runtime_timeout": 3
     },
-    "losses_reviewed": 0,
+    "losses_reviewed": 61,
     "progress": {
       "submission_id": 41974010,
       "league": "Legend",
-      "percentage": 10,
-      "in_progress": true,
-      "rank": 808,
-      "league_rank": 808,
-      "score": 28.76
+      "percentage": 100,
+      "in_progress": false,
+      "rank": 4,
+      "league_rank": 4,
+      "score": 48.96
     }
   },
   "online_games": [
@@ -194,6 +196,433 @@
       "outcome": "win",
       "seat": 0,
       "turns": 108,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942279652,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 93,
+      "reason": "runtime_timeout"
+    },
+    {
+      "game_id": 942280907,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 4,
+      "reason": "runtime_timeout"
+    },
+    {
+      "game_id": 942282700,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 283,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942282699,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 136,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942283113,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 449,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942282982,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 383,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942282981,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 349,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942282911,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 324,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942282910,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 371,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942283405,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 45,
+      "reason": "runtime_timeout"
+    },
+    {
+      "game_id": 942284389,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 350,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942284376,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 167,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942284375,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 286,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942284117,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 221,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942284116,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 202,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942285117,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 280,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942284833,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 383,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942285730,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 154,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942285536,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 216,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942285518,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 264,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942285517,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 303,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942285309,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 200,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942285308,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 279,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942285833,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 500,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942286849,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 269,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942287428,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 136,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942287427,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 205,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942287266,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 187,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942287264,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 256,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942287618,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 472,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942287617,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 433,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942288711,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 134,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942288589,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 395,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942288588,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 487,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942288157,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 318,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942288156,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 338,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942288150,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 392,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942289092,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 103,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942288947,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 191,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942288946,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 227,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942288844,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 253,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942288843,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 259,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942289504,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 380,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942289457,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 418,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942289313,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 176,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942289251,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 230,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942290062,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 118,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942290061,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 175,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942290019,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 269,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942290018,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 320,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942289873,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 232,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942289862,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 358,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942289861,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 122,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942289806,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 279,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942289805,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 230,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942290701,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 162,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942290471,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 224,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942290288,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 341,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942290250,
+      "outcome": "loss",
+      "seat": 0,
+      "turns": 152,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942290249,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 169,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942290095,
+      "outcome": "loss",
+      "seat": 1,
+      "turns": 319,
       "reason": "checkpoint"
     }
   ],
