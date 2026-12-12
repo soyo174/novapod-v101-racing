@@ -247,5 +247,21 @@
     "status": "SUBMITTED, server source verified",
     "receipt": "research/novazero_v114/results/novapod_v119r_41975226_ladder_receipt.json",
     "reproduction": "research/novazero_v114/results/novapod_v119r_41975226_validation.json"
+  },
+  {
+    "file": "versions/novapod_v120f_41975457.cpp",
+    "utf16_code_units": 99873,
+    "bytes": 248311,
+    "sha256": "04310571d1be1013b2a4204f5110ea232814313dfd901707776d6b17996f3f1c",
+    "cg_submission_id": 41975457,
+    "source_baseline_submission_id": 41967502,
+    "version": "V120F 外侧开局、护盾优先级与延迟保护",
+    "budget_ms": [
+      770,
+      38
+    ],
+    "status": "SUBMITTED, server source verified",
+    "receipt": "research/novazero_v114/results/novapod_v120f_41975457_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/novapod_v120f_41975457_validation.json"
   }
 ]

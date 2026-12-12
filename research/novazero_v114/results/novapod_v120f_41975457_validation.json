@@ -1,0 +1,4896 @@
+{
+  "source": "versions/novapod_v120f_41975457.cpp",
+  "source_sha256": "04310571d1be1013b2a4204f5110ea232814313dfd901707776d6b17996f3f1c",
+  "baseline_submission_id": 41967502,
+  "baseline_source_sha256": "ab566b0f6ab3ac04edc6446dcdd5476a9e33d5f23558dc74a1313fae8b47eeef",
+  "build": "g++ -std=gnu++17 -O0 -pipe -w -finput-charset=UTF-8 versions/novapod_v120f_41975457.cpp -o v120f",
+  "optimized_syntax": "g++ -std=gnu++17 -O3 -fsyntax-only -finput-charset=UTF-8 versions/novapod_v120f_41975457.cpp",
+  "host": "AMD Ryzen 9 5900HX / Windows x64 / AVX2 FMA BMI2",
+  "validation": {
+    "sha256": "04310571d1be1013b2a4204f5110ea232814313dfd901707776d6b17996f3f1c",
+    "utf16": 99873,
+    "bytes": 248311,
+    "passed": true,
+    "compiler": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r7) 15.2.0",
+    "flags": "-std=gnu++17 -O0 -pipe -w -finput-charset=UTF-8",
+    "default_build_seconds": 5.629,
+    "optimized_syntax_passed": true,
+    "turns": 104,
+    "tapes": [
+      "tape-1784485302-1.txt",
+      "tape-1985499056-0.txt",
+      "tape-1985499056-1.txt",
+      "tape-26352647-0.txt",
+      "tape-26352647-1.txt",
+      "tape-560920412-0.txt",
+      "tape-560920412-1.txt",
+      "tape-67928518-0.txt"
+    ],
+    "first_ms": [
+      788.334,
+      789.988,
+      784.565,
+      789.148,
+      789.357,
+      787.009,
+      783.476,
+      783.503
+    ],
+    "max_first_ms": 789.988,
+    "median_regular_ms": 34.232,
+    "max_regular_ms": 34.388
+  },
+  "details": {
+    "title": "V120F 外侧开局、护盾优先级与延迟保护",
+    "model": "ridge28",
+    "budget_ms": [
+      770,
+      38
+    ],
+    "previous_version": 41975226,
+    "changes": [
+      "首拍 770 毫秒。常规预算上限 38 毫秒，主搜索结束后预留 4 毫秒。过点倒计时大于 54 且局面估值大于 0.53 时收至 29 毫秒，超过 0.84 时收至 23 毫秒。检测到前处理超过 2 毫秒、加宽结束超过阶段截止时间 1.8 毫秒、后段每四次迭代超过 1.3 毫秒或回合收尾余量不足时触发 21 毫秒保护，延续至后 25 拍。",
+      "沿用 V119r 的副车过点救援、护盾和队友过点保护。",
+      "保留 V119r 己方内外车位首拍角度。自己在外侧时，首拍对手转向候选幅度收缩为原来的 72%，主动推力角度为 0° 和 ±12.96°，后续转速限制不变。",
+      "两种起跑位置都只在深度 1 使用先评估对手视角、重访时补充己方评估的展开方式。根节点的双视角与镜像计算保留，其他深度直接展开。",
+      "计算双方策略先验时，只在已有碰撞风险且允许开盾的情况下，为主车和副车的开盾动作分数分别增加 0.21 和 0.38，由搜索决定是否采用。"
+    ],
+    "scope": "使用本地完整裁判、墙钟限时和随机地图种子，每图交换车位。胜负包括所有终局。各版测试兼顾研究和筛选，样本有限，重复使用同一批图和主机负载均可能影响结果。延迟注入只检验给定环境下的余量。",
+    "delay_test": {
+      "description": "每份输入带连续测试 11 回合。首拍正常输入，第 2 至 5 拍和第 10、11 拍计时开始后暂停 35 ms 再投递输入。第 6 拍先提供第一个整数，暂停 35 ms，再提供其余输入。第 7 至 9 拍正常输入。父进程计算从回合开始到接收两行完整指令的总耗时。普通回合按 75 ms 统计，首回合按 1000 ms 统计。只检验模拟延迟的余量，不推断线上的超时原因。",
+      "reports": {
+        "v118s": {
+          "sha256": "3f80b16f93cf68b6c49530601f6903588920b412dd036f96bbd8d69088d03db8",
+          "timing": {
+            "start": {
+              "count": 8,
+              "median_ms": 836.665,
+              "max_ms": 840.98,
+              "over": 0
+            },
+            "late_input": {
+              "count": 48,
+              "median_ms": 86.46,
+              "max_ms": 87.12,
+              "over": 32
+            },
+            "gap": {
+              "count": 8,
+              "median_ms": 35.705,
+              "max_ms": 35.95,
+              "over": 0
+            },
+            "after": {
+              "count": 24,
+              "median_ms": 35.28,
+              "max_ms": 35.47,
+              "over": 0
+            }
+          },
+          "rows": [
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 838.99
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.22,
+              "elapsed_ms": 86.46
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.34,
+              "elapsed_ms": 86.73
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.15,
+              "elapsed_ms": 86.45
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.1,
+              "elapsed_ms": 86.4
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.42,
+              "elapsed_ms": 35.71
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.26
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.47
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.42
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.32,
+              "elapsed_ms": 70.63
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.32,
+              "elapsed_ms": 70.67
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 840.98
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.48,
+              "elapsed_ms": 86.74
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.49,
+              "elapsed_ms": 86.95
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.19,
+              "elapsed_ms": 86.46
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.41,
+              "elapsed_ms": 86.78
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.49,
+              "elapsed_ms": 35.95
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.28
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.31
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.21
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.42,
+              "elapsed_ms": 70.67
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.5,
+              "elapsed_ms": 70.85
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 834.9
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.47,
+              "elapsed_ms": 86.69
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.11,
+              "elapsed_ms": 86.49
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.12,
+              "elapsed_ms": 86.43
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.53,
+              "elapsed_ms": 86.86
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.21,
+              "elapsed_ms": 35.52
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.35
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.23
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.33
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.14,
+              "elapsed_ms": 70.39
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.52,
+              "elapsed_ms": 70.78
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 833.71
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.22,
+              "elapsed_ms": 86.55
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.28,
+              "elapsed_ms": 86.62
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.32,
+              "elapsed_ms": 86.66
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.23,
+              "elapsed_ms": 86.5
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.38,
+              "elapsed_ms": 35.75
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.32
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.29
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.34
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.21,
+              "elapsed_ms": 70.66
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.21,
+              "elapsed_ms": 70.49
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 840.6
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.53,
+              "elapsed_ms": 86.9
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.44,
+              "elapsed_ms": 86.87
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.55,
+              "elapsed_ms": 86.9
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.04,
+              "elapsed_ms": 87.12
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.39,
+              "elapsed_ms": 35.7
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.25
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.24
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.27
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 36.21,
+              "elapsed_ms": 71.49
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.06,
+              "elapsed_ms": 70.33
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 834.93
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.46,
+              "elapsed_ms": 86.75
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.53,
+              "elapsed_ms": 86.8
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.55,
+              "elapsed_ms": 86.82
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.12,
+              "elapsed_ms": 86.38
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.23,
+              "elapsed_ms": 35.61
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.27
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.3
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.26
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.53,
+              "elapsed_ms": 70.75
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.39,
+              "elapsed_ms": 70.61
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 835.99
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.59,
+              "elapsed_ms": 86.82
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.42,
+              "elapsed_ms": 86.69
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.15,
+              "elapsed_ms": 86.35
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.04,
+              "elapsed_ms": 86.26
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.27,
+              "elapsed_ms": 35.71
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.31
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.24
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.24
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.35,
+              "elapsed_ms": 70.62
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.52,
+              "elapsed_ms": 70.8
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 837.34
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.06,
+              "elapsed_ms": 86.31
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.37,
+              "elapsed_ms": 86.63
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.48,
+              "elapsed_ms": 86.74
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.36,
+              "elapsed_ms": 86.7
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.25,
+              "elapsed_ms": 35.49
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.27
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.35
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 35.28
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.15,
+              "elapsed_ms": 70.47
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.21,
+              "elapsed_ms": 70.55
+            }
+          ]
+        },
+        "v120f": {
+          "sha256": "04310571d1be1013b2a4204f5110ea232814313dfd901707776d6b17996f3f1c",
+          "timing": {
+            "start": {
+              "count": 8,
+              "median_ms": 785.09,
+              "max_ms": 788.27,
+              "over": 0
+            },
+            "late_input": {
+              "count": 48,
+              "median_ms": 69.36,
+              "max_ms": 69.8,
+              "over": 0
+            },
+            "gap": {
+              "count": 8,
+              "median_ms": 35.69,
+              "max_ms": 35.77,
+              "over": 0
+            },
+            "after": {
+              "count": 24,
+              "median_ms": 17.295,
+              "max_ms": 17.49,
+              "over": 0
+            }
+          },
+          "rows": [
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 786.37
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.19,
+              "elapsed_ms": 69.43
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.17,
+              "elapsed_ms": 69.45
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.37,
+              "elapsed_ms": 69.58
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.18,
+              "elapsed_ms": 69.44
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.5,
+              "elapsed_ms": 35.71
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.3
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.34
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.37
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.07,
+              "elapsed_ms": 52.51
+            },
+            {
+              "file": "tape-1784485302-1.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.54,
+              "elapsed_ms": 52.9
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 785.5
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.09,
+              "elapsed_ms": 69.33
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.12,
+              "elapsed_ms": 69.39
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.06,
+              "elapsed_ms": 69.31
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.4,
+              "elapsed_ms": 69.71
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.05,
+              "elapsed_ms": 35.28
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.3
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.26
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.24
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.32,
+              "elapsed_ms": 52.58
+            },
+            {
+              "file": "tape-1985499056-0.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.11,
+              "elapsed_ms": 52.4
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 782.73
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.25,
+              "elapsed_ms": 69.49
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.52,
+              "elapsed_ms": 69.74
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.36,
+              "elapsed_ms": 69.63
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.4,
+              "elapsed_ms": 69.65
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.49,
+              "elapsed_ms": 35.77
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.27
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.24
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.34
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.39,
+              "elapsed_ms": 52.75
+            },
+            {
+              "file": "tape-1985499056-1.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.14,
+              "elapsed_ms": 52.37
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 782.48
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.29,
+              "elapsed_ms": 69.52
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.3,
+              "elapsed_ms": 69.53
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.38,
+              "elapsed_ms": 69.8
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.25,
+              "elapsed_ms": 69.47
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.39,
+              "elapsed_ms": 35.62
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.2
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.32
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.23
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.11,
+              "elapsed_ms": 52.4
+            },
+            {
+              "file": "tape-26352647-0.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.19,
+              "elapsed_ms": 52.46
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 781.89
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.51,
+              "elapsed_ms": 69.73
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.03,
+              "elapsed_ms": 69.26
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.31,
+              "elapsed_ms": 69.53
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.4,
+              "elapsed_ms": 69.65
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.36,
+              "elapsed_ms": 35.67
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.3
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.3
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.25
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.32,
+              "elapsed_ms": 52.54
+            },
+            {
+              "file": "tape-26352647-1.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.15,
+              "elapsed_ms": 52.4
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 785.42
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.51,
+              "elapsed_ms": 69.74
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.06,
+              "elapsed_ms": 69.3
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.21,
+              "elapsed_ms": 69.41
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.28,
+              "elapsed_ms": 69.5
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.51,
+              "elapsed_ms": 35.74
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.29
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.22
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.22
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.15,
+              "elapsed_ms": 52.37
+            },
+            {
+              "file": "tape-560920412-0.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.19,
+              "elapsed_ms": 52.4
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 784.76
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.21,
+              "elapsed_ms": 52.72
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.5,
+              "elapsed_ms": 52.78
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.32,
+              "elapsed_ms": 52.61
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.15,
+              "elapsed_ms": 52.48
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.32,
+              "elapsed_ms": 35.73
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.49
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.39
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.38
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.44,
+              "elapsed_ms": 52.81
+            },
+            {
+              "file": "tape-560920412-1.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.11,
+              "elapsed_ms": 52.42
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 1,
+              "phase": "start",
+              "delay_ms": 0.0,
+              "elapsed_ms": 788.27
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 2,
+              "phase": "late_input",
+              "delay_ms": 35.43,
+              "elapsed_ms": 69.71
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 3,
+              "phase": "late_input",
+              "delay_ms": 35.19,
+              "elapsed_ms": 69.51
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 4,
+              "phase": "late_input",
+              "delay_ms": 35.52,
+              "elapsed_ms": 69.76
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 5,
+              "phase": "late_input",
+              "delay_ms": 35.2,
+              "elapsed_ms": 69.43
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 6,
+              "phase": "gap",
+              "delay_ms": 35.12,
+              "elapsed_ms": 35.34
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 7,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.25
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 8,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.33
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 9,
+              "phase": "after",
+              "delay_ms": 0.0,
+              "elapsed_ms": 17.27
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 10,
+              "phase": "late_input",
+              "delay_ms": 35.44,
+              "elapsed_ms": 52.71
+            },
+            {
+              "file": "tape-67928518-0.txt",
+              "turn": 11,
+              "phase": "late_input",
+              "delay_ms": 35.19,
+              "elapsed_ms": 52.5
+            }
+          ]
+        }
+      }
+    },
+    "direct": {
+      "opponent": "v119r",
+      "archive_id": 41975226,
+      "opponent_file": "versions/novapod_v119r_41975226.cpp",
+      "opponent_sha256": "4598c3d682fced00e8e52ac37f5b0a73de256a53a46b4a817aaf18d2462e1bb5",
+      "outcome": {
+        "wdl": [
+          24,
+          0,
+          24
+        ],
+        "endings": {
+          "finish+": 19,
+          "finish-": 21,
+          "checkpoint_timeout+": 5,
+          "checkpoint_timeout-": 3
+        },
+        "seat0": [
+          16,
+          0,
+          8
+        ],
+        "seat1": [
+          8,
+          0,
+          16
+        ],
+        "regular_wdl": [
+          24,
+          0,
+          24
+        ],
+        "games": 48
+      },
+      "games": {
+        "config": {
+          "seeds": [
+            362638233,
+            261877853,
+            906909222,
+            171862456,
+            858767132,
+            718152465,
+            1657195930,
+            169389474,
+            1182902039,
+            157479566,
+            1516369507,
+            710946791,
+            30650435,
+            281725678,
+            1594203667,
+            776494056,
+            1583454084,
+            1310673785,
+            759793126,
+            893387712,
+            738364174,
+            351246990,
+            725458779,
+            921801986
+          ],
+          "executables": {
+            "v120f": "10f17818a966ec38ea6b2f7085268a2aa19d4d21ccf8707680eefd4444cf67c3",
+            "v119r": "86aa411d6e8bc24c015e0bcaded0d2aee318a6533fa8208740bb8faa1fcf4705"
+          },
+          "opponent": "v119r",
+          "limit_ms": 75,
+          "jobs": 3
+        },
+        "rows": [
+          {
+            "bot": "v120f",
+            "seed": 362638233,
+            "seat": 0,
+            "won": true,
+            "turns": 261,
+            "end": "referee",
+            "max_turn_ms": [
+              34.44,
+              36.67
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              7,
+              1,
+              0,
+              6
+            ],
+            "longest_team_idle_by_100": [
+              30,
+              21
+            ],
+            "final_passes": [
+              18,
+              3,
+              1,
+              14
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 261877853,
+            "seat": 0,
+            "won": false,
+            "turns": 398,
+            "end": "referee",
+            "max_turn_ms": [
+              34.83,
+              36.92
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              5,
+              4,
+              1
+            ],
+            "longest_team_idle_by_100": [
+              30,
+              24
+            ],
+            "final_passes": [
+              4,
+              13,
+              18,
+              3
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 362638233,
+            "seat": 1,
+            "won": false,
+            "turns": 404,
+            "end": "referee",
+            "max_turn_ms": [
+              36.82,
+              34.62
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              6,
+              2,
+              0,
+              5
+            ],
+            "longest_team_idle_by_100": [
+              26,
+              39
+            ],
+            "final_passes": [
+              18,
+              3,
+              0,
+              16
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 261877853,
+            "seat": 1,
+            "won": false,
+            "turns": 402,
+            "end": "referee",
+            "max_turn_ms": [
+              36.81,
+              34.65
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              2,
+              4,
+              0,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              23,
+              42
+            ],
+            "final_passes": [
+              3,
+              18,
+              4,
+              16
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 906909222,
+            "seat": 0,
+            "won": true,
+            "turns": 269,
+            "end": "referee",
+            "max_turn_ms": [
+              34.67,
+              36.61
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              6,
+              2,
+              5
+            ],
+            "longest_team_idle_by_100": [
+              22,
+              21
+            ],
+            "final_passes": [
+              1,
+              12,
+              2,
+              10
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 906909222,
+            "seat": 1,
+            "won": true,
+            "turns": 274,
+            "end": "referee",
+            "max_turn_ms": [
+              36.65,
+              34.73
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              4,
+              3,
+              5,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              31,
+              28
+            ],
+            "final_passes": [
+              11,
+              3,
+              12,
+              0
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 171862456,
+            "seat": 1,
+            "won": false,
+            "turns": 180,
+            "end": "referee",
+            "max_turn_ms": [
+              36.52,
+              35.07
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              4,
+              0,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              29,
+              28
+            ],
+            "final_passes": [
+              1,
+              9,
+              0,
+              7
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 171862456,
+            "seat": 0,
+            "won": false,
+            "turns": 218,
+            "end": "referee",
+            "max_turn_ms": [
+              34.9,
+              36.62
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              3,
+              0,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              54,
+              53
+            ],
+            "final_passes": [
+              2,
+              7,
+              0,
+              9
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 858767132,
+            "seat": 0,
+            "won": true,
+            "turns": 389,
+            "end": "referee",
+            "max_turn_ms": [
+              34.67,
+              36.81
+            ],
+            "reason": "checkpoint_timeout",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              4,
+              0,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              34,
+              48
+            ],
+            "final_passes": [
+              1,
+              14,
+              2,
+              12
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 718152465,
+            "seat": 0,
+            "won": true,
+            "turns": 227,
+            "end": "referee",
+            "max_turn_ms": [
+              34.71,
+              36.77
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              0,
+              5,
+              4,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              36,
+              31
+            ],
+            "final_passes": [
+              2,
+              12,
+              10,
+              2
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 858767132,
+            "seat": 1,
+            "won": false,
+            "turns": 440,
+            "end": "referee",
+            "max_turn_ms": [
+              37.04,
+              34.83
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              5,
+              5,
+              1
+            ],
+            "longest_team_idle_by_100": [
+              23,
+              41
+            ],
+            "final_passes": [
+              2,
+              15,
+              13,
+              3
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 718152465,
+            "seat": 1,
+            "won": false,
+            "turns": 302,
+            "end": "referee",
+            "max_turn_ms": [
+              49.82,
+              48.07
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              3,
+              1,
+              0,
+              3
+            ],
+            "longest_team_idle_by_100": [
+              50,
+              40
+            ],
+            "final_passes": [
+              12,
+              4,
+              1,
+              7
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1657195930,
+            "seat": 0,
+            "won": true,
+            "turns": 377,
+            "end": "referee",
+            "max_turn_ms": [
+              43.62,
+              37.02
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              4,
+              0,
+              5
+            ],
+            "longest_team_idle_by_100": [
+              30,
+              29
+            ],
+            "final_passes": [
+              2,
+              15,
+              2,
+              9
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 169389474,
+            "seat": 0,
+            "won": true,
+            "turns": 190,
+            "end": "referee",
+            "max_turn_ms": [
+              34.59,
+              36.82
+            ],
+            "reason": "checkpoint_timeout",
+            "measured_turns": 100,
+            "passes_by_100": [
+              3,
+              0,
+              3,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              35,
+              41
+            ],
+            "final_passes": [
+              6,
+              0,
+              3,
+              0
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1657195930,
+            "seat": 1,
+            "won": true,
+            "turns": 332,
+            "end": "referee",
+            "max_turn_ms": [
+              38.83,
+              34.97
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              5,
+              1,
+              0,
+              3
+            ],
+            "longest_team_idle_by_100": [
+              28,
+              51
+            ],
+            "final_passes": [
+              14,
+              2,
+              1,
+              15
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 169389474,
+            "seat": 1,
+            "won": false,
+            "turns": 361,
+            "end": "referee",
+            "max_turn_ms": [
+              36.85,
+              34.79
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              6,
+              4,
+              2
+            ],
+            "longest_team_idle_by_100": [
+              23,
+              23
+            ],
+            "final_passes": [
+              1,
+              12,
+              10,
+              5
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1182902039,
+            "seat": 0,
+            "won": false,
+            "turns": 253,
+            "end": "referee",
+            "max_turn_ms": [
+              35.01,
+              36.98
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              4,
+              1,
+              0,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              42,
+              32
+            ],
+            "final_passes": [
+              11,
+              1,
+              2,
+              12
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1182902039,
+            "seat": 1,
+            "won": false,
+            "turns": 232,
+            "end": "referee",
+            "max_turn_ms": [
+              36.74,
+              35.09
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              5,
+              1,
+              6
+            ],
+            "longest_team_idle_by_100": [
+              33,
+              29
+            ],
+            "final_passes": [
+              1,
+              12,
+              1,
+              11
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1516369507,
+            "seat": 0,
+            "won": true,
+            "turns": 194,
+            "end": "referee",
+            "max_turn_ms": [
+              34.76,
+              37.06
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              3,
+              2,
+              1,
+              3
+            ],
+            "longest_team_idle_by_100": [
+              42,
+              36
+            ],
+            "final_passes": [
+              9,
+              2,
+              1,
+              8
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 157479566,
+            "seat": 1,
+            "won": false,
+            "turns": 314,
+            "end": "referee",
+            "max_turn_ms": [
+              37.01,
+              34.85
+            ],
+            "reason": "checkpoint_timeout",
+            "measured_turns": 100,
+            "passes_by_100": [
+              5,
+              1,
+              1,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              29,
+              39
+            ],
+            "final_passes": [
+              15,
+              2,
+              3,
+              9
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 157479566,
+            "seat": 0,
+            "won": false,
+            "turns": 448,
+            "end": "referee",
+            "max_turn_ms": [
+              35.3,
+              37.36
+            ],
+            "reason": "checkpoint_timeout",
+            "measured_turns": 100,
+            "passes_by_100": [
+              2,
+              7,
+              6,
+              1
+            ],
+            "longest_team_idle_by_100": [
+              16,
+              32
+            ],
+            "final_passes": [
+              4,
+              14,
+              15,
+              3
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1516369507,
+            "seat": 1,
+            "won": true,
+            "turns": 221,
+            "end": "referee",
+            "max_turn_ms": [
+              36.95,
+              34.74
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              4,
+              0,
+              3,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              62,
+              33
+            ],
+            "final_passes": [
+              8,
+              1,
+              9,
+              1
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 710946791,
+            "seat": 0,
+            "won": true,
+            "turns": 195,
+            "end": "referee",
+            "max_turn_ms": [
+              34.96,
+              36.87
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              5,
+              5,
+              1
+            ],
+            "longest_team_idle_by_100": [
+              43,
+              41
+            ],
+            "final_passes": [
+              1,
+              9,
+              8,
+              3
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 710946791,
+            "seat": 1,
+            "won": false,
+            "turns": 192,
+            "end": "referee",
+            "max_turn_ms": [
+              36.74,
+              34.99
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              3,
+              0,
+              3,
+              1
+            ],
+            "longest_team_idle_by_100": [
+              61,
+              33
+            ],
+            "final_passes": [
+              9,
+              1,
+              8,
+              1
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 30650435,
+            "seat": 0,
+            "won": true,
+            "turns": 175,
+            "end": "referee",
+            "max_turn_ms": [
+              34.84,
+              37.16
+            ],
+            "reason": "checkpoint_timeout",
+            "measured_turns": 100,
+            "passes_by_100": [
+              4,
+              0,
+              1,
+              3
+            ],
+            "longest_team_idle_by_100": [
+              22,
+              37
+            ],
+            "final_passes": [
+              5,
+              0,
+              1,
+              3
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 30650435,
+            "seat": 1,
+            "won": true,
+            "turns": 306,
+            "end": "referee",
+            "max_turn_ms": [
+              37.59,
+              34.81
+            ],
+            "reason": "checkpoint_timeout",
+            "measured_turns": 100,
+            "passes_by_100": [
+              5,
+              1,
+              4,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              33,
+              43
+            ],
+            "final_passes": [
+              7,
+              2,
+              11,
+              0
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 281725678,
+            "seat": 0,
+            "won": false,
+            "turns": 376,
+            "end": "referee",
+            "max_turn_ms": [
+              34.56,
+              36.91
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              5,
+              2,
+              3,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              33,
+              44
+            ],
+            "final_passes": [
+              13,
+              4,
+              18,
+              0
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 281725678,
+            "seat": 1,
+            "won": false,
+            "turns": 480,
+            "end": "referee",
+            "max_turn_ms": [
+              36.68,
+              34.89
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              5,
+              1,
+              4,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              43,
+              24
+            ],
+            "final_passes": [
+              18,
+              3,
+              8,
+              4
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1594203667,
+            "seat": 0,
+            "won": false,
+            "turns": 279,
+            "end": "referee",
+            "max_turn_ms": [
+              34.56,
+              37.02
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              0,
+              5,
+              0,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              35,
+              40
+            ],
+            "final_passes": [
+              2,
+              11,
+              0,
+              12
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1594203667,
+            "seat": 1,
+            "won": false,
+            "turns": 267,
+            "end": "referee",
+            "max_turn_ms": [
+              37.66,
+              34.94
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              6,
+              2,
+              0,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              32,
+              64
+            ],
+            "final_passes": [
+              12,
+              2,
+              2,
+              8
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1583454084,
+            "seat": 0,
+            "won": true,
+            "turns": 150,
+            "end": "referee",
+            "max_turn_ms": [
+              34.64,
+              36.8
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              6,
+              2,
+              6,
+              2
+            ],
+            "longest_team_idle_by_100": [
+              26,
+              25
+            ],
+            "final_passes": [
+              12,
+              3,
+              11,
+              3
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 776494056,
+            "seat": 1,
+            "won": false,
+            "turns": 265,
+            "end": "referee",
+            "max_turn_ms": [
+              39.11,
+              34.72
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              3,
+              5,
+              0,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              21,
+              35
+            ],
+            "final_passes": [
+              3,
+              12,
+              0,
+              10
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 776494056,
+            "seat": 0,
+            "won": false,
+            "turns": 300,
+            "end": "referee",
+            "max_turn_ms": [
+              34.72,
+              40.49
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              4,
+              1,
+              0,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              24,
+              25
+            ],
+            "final_passes": [
+              7,
+              2,
+              2,
+              12
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1583454084,
+            "seat": 1,
+            "won": true,
+            "turns": 276,
+            "end": "referee",
+            "max_turn_ms": [
+              36.68,
+              34.65
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              4,
+              1,
+              4,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              66,
+              38
+            ],
+            "final_passes": [
+              9,
+              2,
+              12,
+              1
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1310673785,
+            "seat": 0,
+            "won": true,
+            "turns": 309,
+            "end": "referee",
+            "max_turn_ms": [
+              34.54,
+              37.03
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              10,
+              0,
+              5,
+              1
+            ],
+            "longest_team_idle_by_100": [
+              18,
+              34
+            ],
+            "final_passes": [
+              18,
+              1,
+              12,
+              1
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 1310673785,
+            "seat": 1,
+            "won": true,
+            "turns": 469,
+            "end": "referee",
+            "max_turn_ms": [
+              36.89,
+              35.81
+            ],
+            "reason": "checkpoint_timeout",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              5,
+              6,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              30,
+              36
+            ],
+            "final_passes": [
+              5,
+              11,
+              16,
+              1
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 759793126,
+            "seat": 0,
+            "won": true,
+            "turns": 282,
+            "end": "referee",
+            "max_turn_ms": [
+              35.1,
+              36.58
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              3,
+              0,
+              3
+            ],
+            "longest_team_idle_by_100": [
+              52,
+              49
+            ],
+            "final_passes": [
+              2,
+              12,
+              2,
+              11
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 759793126,
+            "seat": 1,
+            "won": false,
+            "turns": 326,
+            "end": "referee",
+            "max_turn_ms": [
+              36.72,
+              34.71
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              0,
+              3,
+              0,
+              3
+            ],
+            "longest_team_idle_by_100": [
+              68,
+              56
+            ],
+            "final_passes": [
+              1,
+              12,
+              2,
+              11
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 893387712,
+            "seat": 0,
+            "won": false,
+            "turns": 378,
+            "end": "referee",
+            "max_turn_ms": [
+              34.63,
+              36.67
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              5,
+              1,
+              3,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              30,
+              54
+            ],
+            "final_passes": [
+              15,
+              2,
+              18,
+              4
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 738364174,
+            "seat": 0,
+            "won": true,
+            "turns": 229,
+            "end": "referee",
+            "max_turn_ms": [
+              34.6,
+              36.66
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              6,
+              1,
+              1,
+              5
+            ],
+            "longest_team_idle_by_100": [
+              21,
+              21
+            ],
+            "final_passes": [
+              12,
+              1,
+              2,
+              10
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 893387712,
+            "seat": 1,
+            "won": false,
+            "turns": 472,
+            "end": "referee",
+            "max_turn_ms": [
+              36.77,
+              36.05
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              3,
+              1,
+              4,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              41,
+              53
+            ],
+            "final_passes": [
+              18,
+              1,
+              13,
+              1
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 351246990,
+            "seat": 0,
+            "won": true,
+            "turns": 232,
+            "end": "referee",
+            "max_turn_ms": [
+              34.51,
+              36.63
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              0,
+              4,
+              0,
+              3
+            ],
+            "longest_team_idle_by_100": [
+              27,
+              47
+            ],
+            "final_passes": [
+              1,
+              9,
+              0,
+              5
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 738364174,
+            "seat": 1,
+            "won": true,
+            "turns": 307,
+            "end": "referee",
+            "max_turn_ms": [
+              36.57,
+              34.68
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              3,
+              1,
+              5,
+              0
+            ],
+            "longest_team_idle_by_100": [
+              45,
+              34
+            ],
+            "final_passes": [
+              10,
+              2,
+              12,
+              0
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 351246990,
+            "seat": 1,
+            "won": false,
+            "turns": 173,
+            "end": "referee",
+            "max_turn_ms": [
+              36.48,
+              34.59
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              6,
+              1,
+              0,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              24,
+              41
+            ],
+            "final_passes": [
+              9,
+              2,
+              0,
+              5
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 921801986,
+            "seat": 0,
+            "won": true,
+            "turns": 220,
+            "end": "referee",
+            "max_turn_ms": [
+              34.92,
+              37.16
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              5,
+              1,
+              1,
+              4
+            ],
+            "longest_team_idle_by_100": [
+              27,
+              27
+            ],
+            "final_passes": [
+              12,
+              2,
+              1,
+              11
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 725458779,
+            "seat": 0,
+            "won": true,
+            "turns": 356,
+            "end": "referee",
+            "max_turn_ms": [
+              34.93,
+              37.03
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              5,
+              1,
+              4,
+              3
+            ],
+            "longest_team_idle_by_100": [
+              34,
+              30
+            ],
+            "final_passes": [
+              18,
+              3,
+              16,
+              3
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 725458779,
+            "seat": 1,
+            "won": true,
+            "turns": 339,
+            "end": "referee",
+            "max_turn_ms": [
+              41.18,
+              34.85
+            ],
+            "reason": "finish",
+            "measured_turns": 100,
+            "passes_by_100": [
+              1,
+              6,
+              1,
+              5
+            ],
+            "longest_team_idle_by_100": [
+              26,
+              29
+            ],
+            "final_passes": [
+              3,
+              17,
+              2,
+              18
+            ]
+          },
+          {
+            "bot": "v120f",
+            "seed": 921801986,
+            "seat": 1,
+            "won": false,
+            "turns": 261,
+            "end": "referee",
+            "max_turn_ms": [
+              36.63,
+              42.88
+            ],
+            "reason": "checkpoint_timeout",
+            "measured_turns": 100,
+            "passes_by_100": [
+              5,
+              1,
+              1,
+              5
+            ],
+            "longest_team_idle_by_100": [
+              37,
+              46
+            ],
+            "final_passes": [
+              10,
+              2,
+              1,
+              9
+            ]
+          }
+        ]
+      }
+    },
+    "replay_instructions": "使用仓库中的 local/referee/referee.go 编译裁判。用同一编译参数分别构建两份源码，依次对 direct.games.config.seeds 中的种子用 local/match.py 的 play 函数在 75 毫秒下各运行车位 0 和 1。",
+    "comparisons": "延迟对照 V120D 和本版的起步、展开与护盾先验也有差别。V120D 与 V120E 仅卡顿保护阈值不同。",
+    "reference_v120e_burst": {
+      "count": 48,
+      "missed": 0,
+      "max_ms": 72.246,
+      "median_ms": 71.658,
+      "max_decision": 17.624
+    },
+    "burst": {
+      "description": "另一次测试在每份输入带第 2 拍第一个整数后暂停 30 毫秒，以触发保护。第 3 至 8 拍每拍开头暂停 54 毫秒再送入完整输入，计入父进程总耗时。只覆盖已检测到卡顿后的情形。V120D 是 25 毫秒保护上限的本地对照，V120E 只更改了保护上限，常规预算仍为 38 毫秒。",
+      "control_35ms": {
+        "sha256": "5e8fecbcaf7fa95d90dd734bb12eabf1806957e978781b8a72b6b217e27617e4",
+        "timing": {
+          "start": {
+            "count": 8,
+            "median_ms": 801.23,
+            "max_ms": 816.91,
+            "over": 0
+          },
+          "late_input": {
+            "count": 48,
+            "median_ms": 57.035,
+            "max_ms": 75.04,
+            "over": 1
+          },
+          "gap": {
+            "count": 8,
+            "median_ms": 35.585,
+            "max_ms": 63.68,
+            "over": 0
+          },
+          "after": {
+            "count": 24,
+            "median_ms": 21.39,
+            "max_ms": 24.17,
+            "over": 0
+          }
+        },
+        "rows": [
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 1,
+            "phase": "start",
+            "delay_ms": 0.0,
+            "elapsed_ms": 803.47
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 2,
+            "phase": "late_input",
+            "delay_ms": 35.4,
+            "elapsed_ms": 69.7
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 3,
+            "phase": "late_input",
+            "delay_ms": 35.48,
+            "elapsed_ms": 69.9
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 4,
+            "phase": "late_input",
+            "delay_ms": 35.21,
+            "elapsed_ms": 69.61
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 5,
+            "phase": "late_input",
+            "delay_ms": 36.04,
+            "elapsed_ms": 70.5
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 6,
+            "phase": "gap",
+            "delay_ms": 63.05,
+            "elapsed_ms": 63.68
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 7,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.61
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 8,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.79
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 9,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.73
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 10,
+            "phase": "late_input",
+            "delay_ms": 35.27,
+            "elapsed_ms": 57.01
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 11,
+            "phase": "late_input",
+            "delay_ms": 35.39,
+            "elapsed_ms": 57.41
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 1,
+            "phase": "start",
+            "delay_ms": 0.0,
+            "elapsed_ms": 802.8
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 2,
+            "phase": "late_input",
+            "delay_ms": 35.33,
+            "elapsed_ms": 56.7
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 3,
+            "phase": "late_input",
+            "delay_ms": 35.07,
+            "elapsed_ms": 56.5
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 4,
+            "phase": "late_input",
+            "delay_ms": 35.49,
+            "elapsed_ms": 56.89
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 5,
+            "phase": "late_input",
+            "delay_ms": 35.13,
+            "elapsed_ms": 56.51
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 6,
+            "phase": "gap",
+            "delay_ms": 35.34,
+            "elapsed_ms": 35.6
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 7,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.36
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 8,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.3
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 9,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.22
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 10,
+            "phase": "late_input",
+            "delay_ms": 35.11,
+            "elapsed_ms": 56.43
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 11,
+            "phase": "late_input",
+            "delay_ms": 35.45,
+            "elapsed_ms": 57.15
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 1,
+            "phase": "start",
+            "delay_ms": 0.0,
+            "elapsed_ms": 795.79
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 2,
+            "phase": "late_input",
+            "delay_ms": 35.48,
+            "elapsed_ms": 56.9
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 3,
+            "phase": "late_input",
+            "delay_ms": 35.22,
+            "elapsed_ms": 56.77
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 4,
+            "phase": "late_input",
+            "delay_ms": 35.35,
+            "elapsed_ms": 57.21
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 5,
+            "phase": "late_input",
+            "delay_ms": 35.68,
+            "elapsed_ms": 57.2
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 6,
+            "phase": "gap",
+            "delay_ms": 35.17,
+            "elapsed_ms": 35.45
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 7,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.44
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 8,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.38
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 9,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.51
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 10,
+            "phase": "late_input",
+            "delay_ms": 35.26,
+            "elapsed_ms": 56.88
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 11,
+            "phase": "late_input",
+            "delay_ms": 35.19,
+            "elapsed_ms": 56.52
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 1,
+            "phase": "start",
+            "delay_ms": 0.0,
+            "elapsed_ms": 799.41
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 2,
+            "phase": "late_input",
+            "delay_ms": 35.35,
+            "elapsed_ms": 56.69
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 3,
+            "phase": "late_input",
+            "delay_ms": 35.2,
+            "elapsed_ms": 56.47
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 4,
+            "phase": "late_input",
+            "delay_ms": 35.24,
+            "elapsed_ms": 56.68
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 5,
+            "phase": "late_input",
+            "delay_ms": 35.13,
+            "elapsed_ms": 56.55
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 6,
+            "phase": "gap",
+            "delay_ms": 35.34,
+            "elapsed_ms": 35.62
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 7,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.5
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 8,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.42
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 9,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.46
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 10,
+            "phase": "late_input",
+            "delay_ms": 35.47,
+            "elapsed_ms": 57.06
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 11,
+            "phase": "late_input",
+            "delay_ms": 35.31,
+            "elapsed_ms": 56.75
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 1,
+            "phase": "start",
+            "delay_ms": 0.0,
+            "elapsed_ms": 816.91
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 2,
+            "phase": "late_input",
+            "delay_ms": 35.21,
+            "elapsed_ms": 56.53
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 3,
+            "phase": "late_input",
+            "delay_ms": 53.61,
+            "elapsed_ms": 75.04
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 4,
+            "phase": "late_input",
+            "delay_ms": 41.67,
+            "elapsed_ms": 63.16
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 5,
+            "phase": "late_input",
+            "delay_ms": 35.27,
+            "elapsed_ms": 57.01
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 6,
+            "phase": "gap",
+            "delay_ms": 35.24,
+            "elapsed_ms": 35.57
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 7,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.53
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 8,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 24.17
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 9,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.4
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 10,
+            "phase": "late_input",
+            "delay_ms": 35.48,
+            "elapsed_ms": 56.98
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 11,
+            "phase": "late_input",
+            "delay_ms": 39.36,
+            "elapsed_ms": 60.79
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 1,
+            "phase": "start",
+            "delay_ms": 0.0,
+            "elapsed_ms": 802.86
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 2,
+            "phase": "late_input",
+            "delay_ms": 35.25,
+            "elapsed_ms": 69.57
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 3,
+            "phase": "late_input",
+            "delay_ms": 35.61,
+            "elapsed_ms": 70.06
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 4,
+            "phase": "late_input",
+            "delay_ms": 35.19,
+            "elapsed_ms": 69.64
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 5,
+            "phase": "late_input",
+            "delay_ms": 35.34,
+            "elapsed_ms": 69.63
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 6,
+            "phase": "gap",
+            "delay_ms": 35.15,
+            "elapsed_ms": 35.52
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 7,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.36
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 8,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.27
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 9,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.32
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 10,
+            "phase": "late_input",
+            "delay_ms": 35.07,
+            "elapsed_ms": 56.49
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 11,
+            "phase": "late_input",
+            "delay_ms": 35.28,
+            "elapsed_ms": 56.6
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 1,
+            "phase": "start",
+            "delay_ms": 0.0,
+            "elapsed_ms": 799.66
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 2,
+            "phase": "late_input",
+            "delay_ms": 35.53,
+            "elapsed_ms": 69.89
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 3,
+            "phase": "late_input",
+            "delay_ms": 35.51,
+            "elapsed_ms": 69.85
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 4,
+            "phase": "late_input",
+            "delay_ms": 35.29,
+            "elapsed_ms": 69.68
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 5,
+            "phase": "late_input",
+            "delay_ms": 35.44,
+            "elapsed_ms": 69.75
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 6,
+            "phase": "gap",
+            "delay_ms": 35.41,
+            "elapsed_ms": 35.8
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 7,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.53
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 8,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.34
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 9,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.37
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 10,
+            "phase": "late_input",
+            "delay_ms": 35.22,
+            "elapsed_ms": 56.66
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 11,
+            "phase": "late_input",
+            "delay_ms": 35.26,
+            "elapsed_ms": 56.61
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 1,
+            "phase": "start",
+            "delay_ms": 0.0,
+            "elapsed_ms": 795.73
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 2,
+            "phase": "late_input",
+            "delay_ms": 35.39,
+            "elapsed_ms": 69.7
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 3,
+            "phase": "late_input",
+            "delay_ms": 35.5,
+            "elapsed_ms": 69.87
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 4,
+            "phase": "late_input",
+            "delay_ms": 35.39,
+            "elapsed_ms": 69.79
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 5,
+            "phase": "late_input",
+            "delay_ms": 35.33,
+            "elapsed_ms": 69.75
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 6,
+            "phase": "gap",
+            "delay_ms": 35.12,
+            "elapsed_ms": 35.46
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 7,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.36
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 8,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.32
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 9,
+            "phase": "after",
+            "delay_ms": 0.0,
+            "elapsed_ms": 21.35
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 10,
+            "phase": "late_input",
+            "delay_ms": 35.47,
+            "elapsed_ms": 56.78
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 11,
+            "phase": "late_input",
+            "delay_ms": 35.51,
+            "elapsed_ms": 56.88
+          }
+        ]
+      },
+      "control_54ms": {
+        "sha256": "5e8fecbcaf7fa95d90dd734bb12eabf1806957e978781b8a72b6b217e27617e4",
+        "stats": {
+          "count": 48,
+          "missed": 48,
+          "max_ms": 76.055,
+          "median_ms": 75.61500000000001,
+          "max_decision": 21.519
+        },
+        "rows": [
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 790.339,
+            "decision": 790.338,
+            "over": false
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 2,
+            "delay": 30.114,
+            "total": 30.884,
+            "decision": 0.77,
+            "over": false
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 3,
+            "delay": 54.152,
+            "total": 75.561,
+            "decision": 21.409,
+            "over": true
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 4,
+            "delay": 54.385,
+            "total": 75.738,
+            "decision": 21.353,
+            "over": true
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 5,
+            "delay": 54.535,
+            "total": 76.055,
+            "decision": 21.519,
+            "over": true
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 6,
+            "delay": 54.17,
+            "total": 75.58,
+            "decision": 21.409,
+            "over": true
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 7,
+            "delay": 54.125,
+            "total": 75.488,
+            "decision": 21.363,
+            "over": true
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 8,
+            "delay": 54.134,
+            "total": 75.448,
+            "decision": 21.314,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 1,
+            "delay": 0.0,
+            "total": 785.693,
+            "decision": 785.692,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 2,
+            "delay": 30.547,
+            "total": 31.106,
+            "decision": 0.559,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 3,
+            "delay": 54.185,
+            "total": 75.469,
+            "decision": 21.284,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 4,
+            "delay": 54.096,
+            "total": 75.373,
+            "decision": 21.277,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 5,
+            "delay": 54.148,
+            "total": 75.549,
+            "decision": 21.401,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 6,
+            "delay": 54.479,
+            "total": 75.856,
+            "decision": 21.377,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 7,
+            "delay": 54.147,
+            "total": 75.446,
+            "decision": 21.299,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 8,
+            "delay": 54.105,
+            "total": 75.446,
+            "decision": 21.34,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 791.958,
+            "decision": 791.958,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 2,
+            "delay": 30.304,
+            "total": 31.052,
+            "decision": 0.748,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 3,
+            "delay": 54.33,
+            "total": 75.691,
+            "decision": 21.361,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 4,
+            "delay": 54.495,
+            "total": 75.865,
+            "decision": 21.37,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 5,
+            "delay": 54.494,
+            "total": 75.868,
+            "decision": 21.374,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 6,
+            "delay": 54.331,
+            "total": 75.676,
+            "decision": 21.345,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 7,
+            "delay": 54.195,
+            "total": 75.55,
+            "decision": 21.356,
+            "over": true
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 8,
+            "delay": 54.27,
+            "total": 75.608,
+            "decision": 21.338,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 785.516,
+            "decision": 785.515,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 2,
+            "delay": 30.349,
+            "total": 30.862,
+            "decision": 0.513,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 3,
+            "delay": 54.155,
+            "total": 75.411,
+            "decision": 21.256,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 4,
+            "delay": 54.245,
+            "total": 75.494,
+            "decision": 21.25,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 5,
+            "delay": 54.508,
+            "total": 75.81,
+            "decision": 21.302,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 6,
+            "delay": 54.266,
+            "total": 75.644,
+            "decision": 21.378,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 7,
+            "delay": 54.286,
+            "total": 75.622,
+            "decision": 21.336,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 8,
+            "delay": 54.165,
+            "total": 75.53,
+            "decision": 21.365,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 785.493,
+            "decision": 785.492,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 2,
+            "delay": 30.527,
+            "total": 31.069,
+            "decision": 0.542,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 3,
+            "delay": 54.262,
+            "total": 75.555,
+            "decision": 21.293,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 4,
+            "delay": 54.619,
+            "total": 75.983,
+            "decision": 21.364,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 5,
+            "delay": 54.513,
+            "total": 75.895,
+            "decision": 21.382,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 6,
+            "delay": 54.445,
+            "total": 75.811,
+            "decision": 21.366,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 7,
+            "delay": 54.086,
+            "total": 75.494,
+            "decision": 21.408,
+            "over": true
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 8,
+            "delay": 54.49,
+            "total": 75.954,
+            "decision": 21.464,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 790.691,
+            "decision": 790.69,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 2,
+            "delay": 30.061,
+            "total": 30.647,
+            "decision": 0.586,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 3,
+            "delay": 54.345,
+            "total": 75.594,
+            "decision": 21.249,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 4,
+            "delay": 54.252,
+            "total": 75.53,
+            "decision": 21.278,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 5,
+            "delay": 54.224,
+            "total": 75.486,
+            "decision": 21.262,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 6,
+            "delay": 54.166,
+            "total": 75.423,
+            "decision": 21.257,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 7,
+            "delay": 54.349,
+            "total": 75.682,
+            "decision": 21.333,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 8,
+            "delay": 54.542,
+            "total": 75.804,
+            "decision": 21.262,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 786.989,
+            "decision": 786.988,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 2,
+            "delay": 30.179,
+            "total": 30.725,
+            "decision": 0.547,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 3,
+            "delay": 54.477,
+            "total": 75.744,
+            "decision": 21.267,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 4,
+            "delay": 54.463,
+            "total": 75.717,
+            "decision": 21.253,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 5,
+            "delay": 54.275,
+            "total": 75.54,
+            "decision": 21.265,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 6,
+            "delay": 54.223,
+            "total": 75.441,
+            "decision": 21.218,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 7,
+            "delay": 54.32,
+            "total": 75.693,
+            "decision": 21.373,
+            "over": true
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 8,
+            "delay": 54.419,
+            "total": 75.729,
+            "decision": 21.31,
+            "over": true
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 786.291,
+            "decision": 786.29,
+            "over": false
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 2,
+            "delay": 30.35,
+            "total": 30.953,
+            "decision": 0.603,
+            "over": false
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 3,
+            "delay": 54.128,
+            "total": 75.45,
+            "decision": 21.322,
+            "over": true
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 4,
+            "delay": 54.45,
+            "total": 75.706,
+            "decision": 21.256,
+            "over": true
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 5,
+            "delay": 54.079,
+            "total": 75.392,
+            "decision": 21.312,
+            "over": true
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 6,
+            "delay": 54.381,
+            "total": 75.858,
+            "decision": 21.476,
+            "over": true
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 7,
+            "delay": 54.359,
+            "total": 75.628,
+            "decision": 21.268,
+            "over": true
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 8,
+            "delay": 54.524,
+            "total": 75.866,
+            "decision": 21.342,
+            "over": true
+          }
+        ]
+      },
+      "candidate_54ms": {
+        "sha256": "04310571d1be1013b2a4204f5110ea232814313dfd901707776d6b17996f3f1c",
+        "stats": {
+          "count": 48,
+          "missed": 0,
+          "max_ms": 71.868,
+          "median_ms": 71.58699999999999,
+          "max_decision": 17.44
+        },
+        "rows": [
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 787.292,
+            "decision": 787.291,
+            "over": false
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 2,
+            "delay": 30.171,
+            "total": 30.669,
+            "decision": 0.498,
+            "over": false
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 3,
+            "delay": 54.534,
+            "total": 71.787,
+            "decision": 17.252,
+            "over": false
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 4,
+            "delay": 54.157,
+            "total": 71.401,
+            "decision": 17.244,
+            "over": false
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 5,
+            "delay": 54.281,
+            "total": 71.556,
+            "decision": 17.275,
+            "over": false
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 6,
+            "delay": 54.124,
+            "total": 71.398,
+            "decision": 17.275,
+            "over": false
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 7,
+            "delay": 54.317,
+            "total": 71.593,
+            "decision": 17.275,
+            "over": false
+          },
+          {
+            "file": "tape-1784485302-1.txt",
+            "turn": 8,
+            "delay": 54.115,
+            "total": 71.38,
+            "decision": 17.265,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 783.967,
+            "decision": 783.966,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 2,
+            "delay": 30.082,
+            "total": 30.686,
+            "decision": 0.603,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 3,
+            "delay": 54.054,
+            "total": 71.342,
+            "decision": 17.288,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 4,
+            "delay": 54.492,
+            "total": 71.748,
+            "decision": 17.256,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 5,
+            "delay": 54.347,
+            "total": 71.637,
+            "decision": 17.289,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 6,
+            "delay": 54.297,
+            "total": 71.589,
+            "decision": 17.293,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 7,
+            "delay": 54.217,
+            "total": 71.514,
+            "decision": 17.297,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-0.txt",
+            "turn": 8,
+            "delay": 54.333,
+            "total": 71.585,
+            "decision": 17.253,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 784.221,
+            "decision": 784.22,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 2,
+            "delay": 30.263,
+            "total": 30.798,
+            "decision": 0.535,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 3,
+            "delay": 54.514,
+            "total": 71.753,
+            "decision": 17.238,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 4,
+            "delay": 54.045,
+            "total": 71.356,
+            "decision": 17.311,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 5,
+            "delay": 54.147,
+            "total": 71.413,
+            "decision": 17.265,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 6,
+            "delay": 54.198,
+            "total": 71.473,
+            "decision": 17.275,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 7,
+            "delay": 54.396,
+            "total": 71.677,
+            "decision": 17.281,
+            "over": false
+          },
+          {
+            "file": "tape-1985499056-1.txt",
+            "turn": 8,
+            "delay": 54.355,
+            "total": 71.676,
+            "decision": 17.321,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 786.456,
+            "decision": 786.455,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 2,
+            "delay": 30.37,
+            "total": 30.866,
+            "decision": 0.495,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 3,
+            "delay": 54.516,
+            "total": 71.764,
+            "decision": 17.248,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 4,
+            "delay": 54.406,
+            "total": 71.671,
+            "decision": 17.265,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 5,
+            "delay": 54.189,
+            "total": 71.423,
+            "decision": 17.234,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 6,
+            "delay": 54.268,
+            "total": 71.708,
+            "decision": 17.44,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 7,
+            "delay": 54.24,
+            "total": 71.482,
+            "decision": 17.242,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-0.txt",
+            "turn": 8,
+            "delay": 54.485,
+            "total": 71.733,
+            "decision": 17.247,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 781.937,
+            "decision": 781.936,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 2,
+            "delay": 30.082,
+            "total": 30.751,
+            "decision": 0.669,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 3,
+            "delay": 54.241,
+            "total": 71.473,
+            "decision": 17.232,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 4,
+            "delay": 54.243,
+            "total": 71.511,
+            "decision": 17.268,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 5,
+            "delay": 54.242,
+            "total": 71.501,
+            "decision": 17.259,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 6,
+            "delay": 54.313,
+            "total": 71.634,
+            "decision": 17.321,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 7,
+            "delay": 54.361,
+            "total": 71.668,
+            "decision": 17.307,
+            "over": false
+          },
+          {
+            "file": "tape-26352647-1.txt",
+            "turn": 8,
+            "delay": 54.468,
+            "total": 71.868,
+            "decision": 17.4,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 784.075,
+            "decision": 784.075,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 2,
+            "delay": 30.447,
+            "total": 30.968,
+            "decision": 0.521,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 3,
+            "delay": 54.447,
+            "total": 71.673,
+            "decision": 17.226,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 4,
+            "delay": 54.498,
+            "total": 71.733,
+            "decision": 17.235,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 5,
+            "delay": 54.473,
+            "total": 71.692,
+            "decision": 17.22,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 6,
+            "delay": 54.465,
+            "total": 71.702,
+            "decision": 17.237,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 7,
+            "delay": 54.462,
+            "total": 71.717,
+            "decision": 17.255,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-0.txt",
+            "turn": 8,
+            "delay": 54.279,
+            "total": 71.523,
+            "decision": 17.244,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 1,
+            "delay": 0.001,
+            "total": 785.888,
+            "decision": 785.888,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 2,
+            "delay": 30.292,
+            "total": 30.793,
+            "decision": 0.501,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 3,
+            "delay": 54.347,
+            "total": 71.569,
+            "decision": 17.222,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 4,
+            "delay": 54.048,
+            "total": 71.247,
+            "decision": 17.199,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 5,
+            "delay": 54.358,
+            "total": 71.619,
+            "decision": 17.261,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 6,
+            "delay": 54.149,
+            "total": 71.416,
+            "decision": 17.267,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 7,
+            "delay": 54.458,
+            "total": 71.756,
+            "decision": 17.298,
+            "over": false
+          },
+          {
+            "file": "tape-560920412-1.txt",
+            "turn": 8,
+            "delay": 54.195,
+            "total": 71.441,
+            "decision": 17.246,
+            "over": false
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 1,
+            "delay": 0.0,
+            "total": 782.804,
+            "decision": 782.803,
+            "over": false
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 2,
+            "delay": 30.204,
+            "total": 30.761,
+            "decision": 0.557,
+            "over": false
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 3,
+            "delay": 54.143,
+            "total": 71.396,
+            "decision": 17.253,
+            "over": false
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 4,
+            "delay": 54.061,
+            "total": 71.341,
+            "decision": 17.28,
+            "over": false
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 5,
+            "delay": 54.411,
+            "total": 71.727,
+            "decision": 17.316,
+            "over": false
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 6,
+            "delay": 54.043,
+            "total": 71.328,
+            "decision": 17.285,
+            "over": false
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 7,
+            "delay": 54.258,
+            "total": 71.492,
+            "decision": 17.234,
+            "over": false
+          },
+          {
+            "file": "tape-67928518-0.txt",
+            "turn": 8,
+            "delay": 54.401,
+            "total": 71.638,
+            "decision": 17.238,
+            "over": false
+          }
+        ]
+      }
+    },
+    "observations": {
+      "source": 41975226,
+      "scope": "该次天梯结算时正常竞速或回合上限的败局。按回合开始时己方已通过更多检查点判定领先车，平手时两辆均不计入。重复接触逐次计数，不能推出因果关系。",
+      "games": 53,
+      "leader_contacts_against_shield": 660,
+      "shielded_responses": 153
+    }
+  },
+  "online": {
+    "submission_id": 41975457,
+    "checked_at": "2026-12-12T06:28:21.104013+00:00",
+    "games": 10,
+    "results": {
+      "win": 10
+    },
+    "sampled": 10,
+    "reasons": {
+      "opponent_timeout": 2,
+      "race_or_limit": 7,
+      "checkpoint": 1
+    },
+    "losses_reviewed": 0,
+    "progress": {
+      "submission_id": 41975457,
+      "league": "Legend",
+      "percentage": 4,
+      "in_progress": true,
+      "rank": 3,
+      "league_rank": 3,
+      "score": 49.53
+    }
+  },
+  "online_games": [
+    {
+      "game_id": 942399153,
+      "outcome": "win",
+      "seat": 0,
+      "turns": 2,
+      "reason": "opponent_timeout"
+    },
+    {
+      "game_id": 942399152,
+      "outcome": "win",
+      "seat": 1,
+      "turns": 2,
+      "reason": "opponent_timeout"
+    },
+    {
+      "game_id": 942399151,
+      "outcome": "win",
+      "seat": 1,
+      "turns": 82,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942399150,
+      "outcome": "win",
+      "seat": 0,
+      "turns": 82,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942399147,
+      "outcome": "win",
+      "seat": 1,
+      "turns": 187,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942399146,
+      "outcome": "win",
+      "seat": 0,
+      "turns": 159,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942399145,
+      "outcome": "win",
+      "seat": 0,
+      "turns": 122,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942399144,
+      "outcome": "win",
+      "seat": 1,
+      "turns": 112,
+      "reason": "race_or_limit"
+    },
+    {
+      "game_id": 942399143,
+      "outcome": "win",
+      "seat": 1,
+      "turns": 114,
+      "reason": "checkpoint"
+    },
+    {
+      "game_id": 942399142,
+      "outcome": "win",
+      "seat": 0,
+      "turns": 128,
+      "reason": "race_or_limit"
+    }
+  ],
+  "calibration": {
+    "source": "ridge28.cpp",
+    "sha256": "ef26e4738ccd254dcbf65ea53c55f560127d731723ce006a43f907e4952fc902",
+    "bytes": 248583,
+    "utf16": 99955,
+    "baseline_sha256": "ab566b0f6ab3ac04edc6446dcdd5476a9e33d5f23558dc74a1313fae8b47eeef",
+    "weights_sha256": "5cc682fa81b848f5e7a3d4969a76ceff92a37989b03cc501b8b86ce86a3bb315",
+    "moments_sha256": "b665593d012b2c74a4361651ef7ed2effa6878c7c96fb916c8db652b308838f0",
+    "codec_bit_exact_roundtrip": true,
+    "layers_1_to_8_unchanged": true,
+    "fine_columns": [
+      17,
+      24,
+      25,
+      40,
+      41,
+      48,
+      49,
+      65,
+      69,
+      72,
+      73,
+      88,
+      89,
+      96,
+      97,
+      122,
+      123,
+      171,
+      175,
+      180,
+      182,
+      188,
+      190,
+      196,
+      198,
+      204,
+      206,
+      211
+    ],
+    "quantized_weight_units": 64732,
+    "calibration": {
+      "seed": 67502,
+      "states": 65536,
+      "features": 224,
+      "labels": false,
+      "both_sides": true,
+      "inputs": [
+        {
+          "shard": "gen8-2048-fp16.f16",
+          "rows": 24576
+        },
+        {
+          "shard": "gen8-racing-standard-depth.f16",
+          "rows": 8192
+        }
+      ],
+      "end_rows_excluded": 15000
+    },
+    "code_changes": "Only the 16 UTF-16 unit mask and compressed model payload. The test translation unit separately forces GCC lambda inlining for Windows.",
+    "validation": {
+      "screen_ordinary": {
+        "shard": "gen8-validation-256-fp16.f16",
+        "sha256": "5ec84bc6f482f9d646d0889ff6c4b46243deebd17280ed77927a87b0776a12b6",
+        "n": 4096,
+        "low_timer": 890,
+        "cpp_load_exact": true,
+        "teacher": {
+          "value_rmse": 0.0,
+          "value_mae": 0.0,
+          "low_rmse": 0.0,
+          "value_mae_p99": 0.0,
+          "kl_policy": 0.0,
+          "kl_own": 0.0,
+          "kl_opp": 0.0,
+          "same_argmax": 1.0,
+          "value_mse": 0.5771550883027877,
+          "low_value_mse": 0.4963450702229439,
+          "ce_own": 2.046045333541446,
+          "ce_opp": 2.0448213124272003
+        },
+        "live": {
+          "value_rmse": 0.02827412867930487,
+          "value_mae": 0.018274461416957877,
+          "low_rmse": 0.03604734391045034,
+          "value_mae_p99": 0.10901717692613627,
+          "kl_policy": 0.04909585392629648,
+          "kl_own": 0.04827351435598616,
+          "kl_opp": 0.04991819349660679,
+          "same_argmax": 0.8309326171875,
+          "value_mse": 0.5797588995047298,
+          "low_value_mse": 0.5029685590854386,
+          "ce_own": 2.090377090947156,
+          "ce_opp": 2.0979434368937215
+        },
+        "calibrated": {
+          "value_rmse": 0.013783579700476471,
+          "value_mae": 0.008886378715580179,
+          "low_rmse": 0.017798331925159262,
+          "value_mae_p99": 0.051768708089366615,
+          "kl_policy": 0.005433688616689646,
+          "kl_own": 0.00609308022703181,
+          "kl_opp": 0.004774297006347481,
+          "same_argmax": 0.9296875,
+          "value_mse": 0.5770672107931203,
+          "low_value_mse": 0.4942249514817522,
+          "ce_own": 2.0529496550753543,
+          "ce_opp": 2.0487349712367435
+        }
+      },
+      "screen_events": {
+        "shard": "gen8-scenarios-validation.f16",
+        "sha256": "158d811ed4b862e5d353d127d63d14fe9fb4116835b969dc363255a49155c9b6",
+        "n": 4096,
+        "low_timer": 505,
+        "cpp_load_exact": true,
+        "teacher": {
+          "value_rmse": 0.0,
+          "value_mae": 0.0,
+          "low_rmse": 0.0,
+          "value_mae_p99": 0.0,
+          "kl_policy": 0.0,
+          "kl_own": 0.0,
+          "kl_opp": 0.0,
+          "same_argmax": 1.0,
+          "value_mse": 0.575738892445522,
+          "low_value_mse": 0.5954057471177034,
+          "ce_own": 2.0346115484832876,
+          "ce_opp": 2.0750574474060315
+        },
+        "live": {
+          "value_rmse": 0.03251169136840719,
+          "value_mae": 0.01861420530820368,
+          "low_rmse": 0.05850160803390655,
+          "value_mae_p99": 0.11402918845415125,
+          "kl_policy": 0.04695299135782271,
+          "kl_own": 0.044170777812232456,
+          "kl_opp": 0.04973520490341296,
+          "same_argmax": 0.8333740234375,
+          "value_mse": 0.5775207348867799,
+          "low_value_mse": 0.6072745564943628,
+          "ce_own": 2.0671057795231875,
+          "ce_opp": 2.1251830105044616
+        },
+        "calibrated": {
+          "value_rmse": 0.014443391152745922,
+          "value_mae": 0.009218522397908657,
+          "low_rmse": 0.02241275127263317,
+          "value_mae_p99": 0.0503970637917519,
+          "kl_policy": 0.005418684315669361,
+          "kl_own": 0.006055267074653179,
+          "kl_opp": 0.004782101556685543,
+          "same_argmax": 0.931640625,
+          "value_mse": 0.5771685920487597,
+          "low_value_mse": 0.5985935820749001,
+          "ce_own": 2.038685749657945,
+          "ce_opp": 2.0778743533853063
+        }
+      },
+      "independent": {
+        "shard": "gen8-racing-validation.f16",
+        "sha256": "e661d48d6af4874f9a9a612aa9fcf2c7d6c21c271af5761bc838e9ba0e537fb0",
+        "n": 38045,
+        "low_timer": 5359,
+        "cpp_load_exact": true,
+        "teacher": {
+          "value_rmse": 0.0,
+          "value_mae": 0.0,
+          "low_rmse": 0.0,
+          "value_mae_p99": 0.0,
+          "kl_policy": 0.0,
+          "kl_own": 0.0,
+          "kl_opp": 0.0,
+          "same_argmax": 1.0,
+          "value_mse": 0.6873941706108815,
+          "low_value_mse": 0.533115056308275,
+          "ce_own": 2.0279685555222473,
+          "ce_opp": 2.079913881028933
+        },
+        "live": {
+          "value_rmse": 0.027337951483302786,
+          "value_mae": 0.017867894564157473,
+          "low_rmse": 0.03336838721467117,
+          "value_mae_p99": 0.09649320483207696,
+          "kl_policy": 0.044706529837324364,
+          "kl_own": 0.04258795793890364,
+          "kl_opp": 0.0468251017357451,
+          "same_argmax": 0.8382047575239847,
+          "value_mse": 0.6880716044079597,
+          "low_value_mse": 0.534219242342304,
+          "ce_own": 2.0626464323778153,
+          "ce_opp": 2.1277254891527932
+        },
+        "calibrated": {
+          "value_rmse": 0.014087615893504627,
+          "value_mae": 0.009264855695962786,
+          "low_rmse": 0.01733138758489162,
+          "value_mae_p99": 0.050918206572532626,
+          "kl_policy": 0.005301635570086367,
+          "kl_own": 0.005924125661903473,
+          "kl_opp": 0.004679145478269261,
+          "same_argmax": 0.9319095807596267,
+          "value_mse": 0.6880212244028411,
+          "low_value_mse": 0.5336813294166156,
+          "ce_own": 2.031248745877154,
+          "ce_opp": 2.0836661609696248
+        }
+      }
+    },
+    "compiler_version": "g++ (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r7) 15.2.0",
+    "parser_check": "Compiled model payload produces bit-identical 98 logits and one value to the Python decoder first-layer override on each validation row.",
+    "score_note": "RMSE, KL and argmax compare to clean Gen-7b using the same SIMD inference. MSE and CE compare to recorded labels. These diagnostics do not establish match win rate."
+  }
+}
