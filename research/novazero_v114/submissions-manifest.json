@@ -215,5 +215,21 @@
     "status": "SUBMITTED, server source verified",
     "receipt": "research/novazero_v114/results/novapod_v117h_41974219_ladder_receipt.json",
     "reproduction": "research/novazero_v114/results/novapod_v117h_41974219_validation.json"
+  },
+  {
+    "file": "versions/novapod_v118s_41975031.cpp",
+    "utf16_code_units": 99680,
+    "bytes": 248087,
+    "sha256": "3f80b16f93cf68b6c49530601f6903588920b412dd036f96bbd8d69088d03db8",
+    "cg_submission_id": 41975031,
+    "source_baseline_submission_id": 41967502,
+    "version": "V118S 内外侧分开规划开局和扩展",
+    "budget_ms": [
+      820,
+      55
+    ],
+    "status": "SUBMITTED, server source verified",
+    "receipt": "research/novazero_v114/results/novapod_v118s_41975031_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/novapod_v118s_41975031_validation.json"
   }
 ]

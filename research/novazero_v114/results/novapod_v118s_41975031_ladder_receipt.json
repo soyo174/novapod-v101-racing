@@ -1,0 +1,42 @@
+{
+  "submission_id": 41975031,
+  "previous_submission_id": 41974219,
+  "source_baseline_submission_id": 41967502,
+  "language": "C++",
+  "puzzle": "mad-pod-racing",
+  "source_sha256": "3f80b16f93cf68b6c49530601f6903588920b412dd036f96bbd8d69088d03db8",
+  "server_source_sha256": "3f80b16f93cf68b6c49530601f6903588920b412dd036f96bbd8d69088d03db8",
+  "source_bytes": 248087,
+  "source_utf16": 99680,
+  "requested_at": "2026-12-12T05:13:40.042443+00:00",
+  "verified_at": "2026-12-12T05:13:47.313962+00:00",
+  "file": "versions/novapod_v118s_41975031.cpp",
+  "reproduction": "research/novazero_v114/results/novapod_v118s_41975031_validation.json",
+  "budget_ms": [
+    820,
+    55
+  ],
+  "online_verification": {
+    "submission_id": 41975031,
+    "checked_at": "2026-12-12T05:14:54.429009+00:00",
+    "games": 28,
+    "results": {
+      "win": 28
+    },
+    "sampled": 12,
+    "reasons": {
+      "race_or_limit": 8,
+      "opponent_timeout": 4
+    },
+    "losses_reviewed": 0,
+    "progress": {
+      "submission_id": 41975031,
+      "league": "Legend",
+      "percentage": 12,
+      "in_progress": true,
+      "rank": 880,
+      "league_rank": 880,
+      "score": 28.36
+    }
+  }
+}
