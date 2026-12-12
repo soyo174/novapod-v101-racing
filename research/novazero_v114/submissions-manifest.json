@@ -231,5 +231,21 @@
     "status": "SUBMITTED, server source verified",
     "receipt": "research/novazero_v114/results/novapod_v118s_41975031_ladder_receipt.json",
     "reproduction": "research/novazero_v114/results/novapod_v118s_41975031_validation.json"
+  },
+  {
+    "file": "versions/novapod_v119r_41975226.cpp",
+    "utf16_code_units": 99796,
+    "bytes": 248208,
+    "sha256": "4598c3d682fced00e8e52ac37f5b0a73de256a53a46b4a817aaf18d2462e1bb5",
+    "cg_submission_id": 41975226,
+    "source_baseline_submission_id": 41967502,
+    "version": "V119R 限时保护与副车过点",
+    "budget_ms": [
+      760,
+      40
+    ],
+    "status": "SUBMITTED, server source verified",
+    "receipt": "research/novazero_v114/results/novapod_v119r_41975226_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/novapod_v119r_41975226_validation.json"
   }
 ]
