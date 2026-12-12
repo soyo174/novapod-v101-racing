@@ -263,5 +263,21 @@
     "status": "SUBMITTED, server source verified",
     "receipt": "research/novazero_v114/results/novapod_v120f_41975457_ladder_receipt.json",
     "reproduction": "research/novazero_v114/results/novapod_v120f_41975457_validation.json"
+  },
+  {
+    "file": "versions/novapod_v122x_41975804.cpp",
+    "utf16_code_units": 99996,
+    "bytes": 248538,
+    "sha256": "ba892f7537d0a291632f3e7ced2515677ff3df3e76ceb14b59512a8c2e66c708",
+    "cg_submission_id": 41975804,
+    "source_baseline_submission_id": 41975457,
+    "version": "V122X 延迟策略评估与内部节点搜索优化",
+    "budget_ms": [
+      770,
+      38
+    ],
+    "status": "SUBMITTED, server source verified",
+    "receipt": "research/novazero_v114/results/novapod_v122x_41975804_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/novapod_v122x_41975804_validation.json"
   }
 ]
