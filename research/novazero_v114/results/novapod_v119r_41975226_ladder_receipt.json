@@ -18,25 +18,29 @@
   ],
   "online_verification": {
     "submission_id": 41975226,
-    "checked_at": "2026-12-12T05:43:23.548778+00:00",
-    "games": 4,
+    "checked_at": "2026-12-12T06:02:44.169317+00:00",
+    "games": 240,
     "results": {
-      "win": 4
+      "win": 177,
+      "loss": 61,
+      "draw": 2
     },
-    "sampled": 4,
+    "sampled": 84,
     "reasons": {
-      "checkpoint": 2,
-      "race_or_limit": 2
+      "checkpoint": 11,
+      "race_or_limit": 66,
+      "opponent_timeout": 3,
+      "runtime_timeout": 4
     },
-    "losses_reviewed": 0,
+    "losses_reviewed": 61,
     "progress": {
       "submission_id": 41975226,
       "league": "Legend",
-      "percentage": 0,
-      "in_progress": true,
+      "percentage": 100,
+      "in_progress": false,
       "rank": 3,
       "league_rank": 3,
-      "score": 49.67
+      "score": 49.68
     }
   }
 }
