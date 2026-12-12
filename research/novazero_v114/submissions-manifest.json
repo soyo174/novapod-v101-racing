@@ -199,5 +199,21 @@
     "status": "SUBMITTED, server source verified",
     "receipt": "research/novazero_v114/results/novapod_v117f_41974010_ladder_receipt.json",
     "reproduction": "research/novazero_v114/results/novapod_v117f_41974010_validation.json"
+  },
+  {
+    "file": "versions/novapod_v117h_41974219.cpp",
+    "utf16_code_units": 99778,
+    "bytes": 248156,
+    "sha256": "35d117ad20d37669a69b64f5d5e02f77027d2d33056d35d0b82c1d2b4a374f81",
+    "cg_submission_id": 41974219,
+    "source_baseline_submission_id": 41967502,
+    "version": "V117h 过点接力及搜索树修复",
+    "budget_ms": [
+      820,
+      49
+    ],
+    "status": "SUBMITTED, server source verified",
+    "receipt": "research/novazero_v114/results/novapod_v117h_41974219_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/novapod_v117h_41974219_validation.json"
   }
 ]
