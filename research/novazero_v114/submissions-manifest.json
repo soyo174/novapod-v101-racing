@@ -167,5 +167,21 @@
     "status": "SUBMITTED, server source verified and initial arena replays played",
     "receipt": "research/novazero_v114/results/v115b_lean_o3_ladder_receipt.json",
     "reproduction": "research/novazero_v114/results/v115b_lean_o3_validation.json"
+  },
+  {
+    "file": "versions/novapod_v117b_41973764.cpp",
+    "utf16_code_units": 99948,
+    "bytes": 248371,
+    "sha256": "98f64c2cbc62e33490fe7b5aba359951607f3c813d5584a1764bde4a280933fc",
+    "cg_submission_id": 41973764,
+    "source_baseline_submission_id": 41967502,
+    "version": "V117b Gen-7b 首层校准与过点救援",
+    "budget_ms": [
+      800,
+      51
+    ],
+    "status": "SUBMITTED, server source verified",
+    "receipt": "research/novazero_v114/results/novapod_v117b_41973764_ladder_receipt.json",
+    "reproduction": "research/novazero_v114/results/novapod_v117b_41973764_validation.json"
   }
 ]
